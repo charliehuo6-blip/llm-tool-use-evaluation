@@ -1,0 +1,49 @@
+{
+  "status": "development_diagnostic_not_original_pilot",
+  "created_utc": "2026-11-27T18:43:35.721724+00:00",
+  "scope": "Train-only GRPO learning signal recovery; no claims of generalization improvement",
+  "seed": 42,
+  "model_path": "../../work/models/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "initial_adapter": "experiments/development-sft-02/adapter",
+  "data_path": "data/generated/pilot-baseline",
+  "base_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "adapter_sha256": "62e2c0dc0ff18ade1cb1faeded6867ed2db5768a6d41c83630048fba5fe97bb3",
+  "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+  "train_digest": "873ef045a103acffe6d3cec2393425e52a77fe837194fb39c28eecb1afaa4eb6",
+  "training": {
+    "steps": 2,
+    "group_size": 2,
+    "lora_r": 8,
+    "model_tokens": 512,
+    "learning_rate": 1e-05,
+    "beta": 0.04,
+    "temperature": 1.4
+  },
+  "training_sources": {
+    "src/tooluse/train.py": "3c417564a585c0526d29a173ee1b2e369e748d025088b658e1b07ac955ed2428",
+    "src/tooluse/prepare.py": "3c98b0749cd4a5f371abf2456f6d37657f1a09c1df478781d59d7cc2308febac",
+    "src/tooluse/environment.py": "3d55597afb070985db33791ba8d6b5a1d01b2ea4da285cdc350c6992c93c9ff6",
+    "src/tooluse/tools.py": "530d5da5dda1c32bfdd33dbbbef2653896d0fd81e2f5b0d896a4beb19e3ede67",
+    "src/tooluse/qwen_protocol.py": "be431ffe715e69ff165f64e0d671dae3765b2a1e25459f9076294344360eab31",
+    "src/tooluse/rewards.py": "7be61b44fef81934db770a3b6e9b43f41501296342800e184387dfe628b63634",
+    "src/tooluse/scoring.py": "00fe318cef124513ddbf6ae7caf8fc144b71119af507b8c95da004f714c391be",
+    "src/tooluse/audit.py": "ce861f972adcdeea5e2dce96d35ba20f63ce685f544f2eb891663621004c8ed6"
+  },
+  "evaluation_sources": {
+    "src/tooluse/study_evaluate.py": "34e574b49bd125b2859f7ddc045330eb9b4caff6c6fd37e0e3446e32c8ae835a",
+    "src/tooluse/study_rollout.py": "aa1e94c3651b2a26e96813c2642780023cd5eb71f8a33fd4a3106398416106a1",
+    "src/tooluse/prepare.py": "3c98b0749cd4a5f371abf2456f6d37657f1a09c1df478781d59d7cc2308febac",
+    "src/tooluse/environment.py": "3d55597afb070985db33791ba8d6b5a1d01b2ea4da285cdc350c6992c93c9ff6",
+    "src/tooluse/tools.py": "530d5da5dda1c32bfdd33dbbbef2653896d0fd81e2f5b0d896a4beb19e3ede67",
+    "src/tooluse/qwen_protocol.py": "be431ffe715e69ff165f64e0d671dae3765b2a1e25459f9076294344360eab31",
+    "src/tooluse/rewards.py": "7be61b44fef81934db770a3b6e9b43f41501296342800e184387dfe628b63634",
+    "src/tooluse/scoring.py": "00fe318cef124513ddbf6ae7caf8fc144b71119af507b8c95da004f714c391be",
+    "src/tooluse/audit.py": "ce861f972adcdeea5e2dce96d35ba20f63ce685f544f2eb891663621004c8ed6"
+  },
+  "analysis_sources": {
+    "src/tooluse/statistics.py": "7dfd5481ab5ce5283dadbb7a63c9aaceae1975919d717cca1ba91fad26339e63",
+    "src/tooluse/metrics.py": "a21fc0e9fe7d3afa9b3a485703ac692d69761e16c3138359857a81dbaeb318f5"
+  },
+  "diagnostic_source_sha256": "94743483f8e9cf8e6f752601b8aefd9024112e2523c803c5b4e98c12c40c661b",
+  "hypothesis": "Control: same seed, initial adapter, first two prompts and temperature=1.4, restoring G=2; compare first group before any parameter update."
+}

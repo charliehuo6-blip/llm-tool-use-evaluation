@@ -1,0 +1,101 @@
+{
+  "run": "experiments\\grpo-recovery-control-01",
+  "replay": {
+    "kind": "independent_cpu_replay_of_actual_gpu_training",
+    "status": "passed",
+    "episodes_replayed": 16,
+    "groups_checked": 2,
+    "environment_tokens": 665,
+    "model_generated_tokens": 755,
+    "original_training_gate_status": "passed",
+    "scope": "event/scoring/group/mask accounting, not statistical model evaluation"
+  },
+  "groups": [
+    {
+      "step": 0,
+      "task_id": "train-00102",
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "expected_advantages": [
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        -2.474173932086831,
+        0.35345341886954723
+      ],
+      "reward_std": 0.3535533905932738,
+      "unique_texts": 2,
+      "actual_advantages": [
+        0.3534534275531769,
+        -2.4741740226745605,
+        0.3534534275531769,
+        0.3534534275531769,
+        0.3534534275531769,
+        0.3534534275531769,
+        0.3534534275531769,
+        0.3534534275531769
+      ]
+    },
+    {
+      "step": 1,
+      "task_id": "train-00068",
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reward_std": 0.0,
+      "unique_texts": 8,
+      "actual_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "informative_groups": 1,
+  "total_groups": 2,
+  "actual_advantages_verified": true,
+  "gradient_norms": [
+    0.999999825611107,
+    0.005509709449832373
+  ],
+  "nonzero_gradient_steps": 2,
+  "changed_adapter_tensors": 224,
+  "max_adapter_abs_change": 1.5004537999629974e-05,
+  "frozen_weights_unchanged": true,
+  "adapter_reload_exact": true,
+  "peak_allocated_mib": 3568.34326171875,
+  "elapsed_seconds": 134.69069720013067
+}

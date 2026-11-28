@@ -1,0 +1,122 @@
+[
+  {
+    "condition": "M0",
+    "category": "duplicates",
+    "eligible": 0
+  },
+  {
+    "condition": "M0",
+    "category": "parse_errors",
+    "eligible": 50
+  },
+  {
+    "condition": "M0",
+    "category": "execution_failure",
+    "eligible": 13
+  },
+  {
+    "condition": "M0",
+    "category": "wrong_answer",
+    "eligible": 33
+  },
+  {
+    "condition": "M0-SFT",
+    "category": "duplicates",
+    "eligible": 0
+  },
+  {
+    "condition": "M0-SFT",
+    "category": "parse_errors",
+    "eligible": 1
+  },
+  {
+    "condition": "M0-SFT",
+    "category": "execution_failure",
+    "eligible": 5
+  },
+  {
+    "condition": "M0-SFT",
+    "category": "wrong_answer",
+    "eligible": 18
+  },
+  {
+    "condition": "R1",
+    "category": "duplicates",
+    "eligible": 0
+  },
+  {
+    "condition": "R1",
+    "category": "parse_errors",
+    "eligible": 1
+  },
+  {
+    "condition": "R1",
+    "category": "execution_failure",
+    "eligible": 5
+  },
+  {
+    "condition": "R1",
+    "category": "wrong_answer",
+    "eligible": 18
+  },
+  {
+    "condition": "R2",
+    "category": "duplicates",
+    "eligible": 0
+  },
+  {
+    "condition": "R2",
+    "category": "parse_errors",
+    "eligible": 1
+  },
+  {
+    "condition": "R2",
+    "category": "execution_failure",
+    "eligible": 4
+  },
+  {
+    "condition": "R2",
+    "category": "wrong_answer",
+    "eligible": 17
+  },
+  {
+    "condition": "R3",
+    "category": "duplicates",
+    "eligible": 0
+  },
+  {
+    "condition": "R3",
+    "category": "parse_errors",
+    "eligible": 1
+  },
+  {
+    "condition": "R3",
+    "category": "execution_failure",
+    "eligible": 4
+  },
+  {
+    "condition": "R3",
+    "category": "wrong_answer",
+    "eligible": 17
+  },
+  {
+    "condition": "R4",
+    "category": "duplicates",
+    "eligible": 0
+  },
+  {
+    "condition": "R4",
+    "category": "parse_errors",
+    "eligible": 1
+  },
+  {
+    "condition": "R4",
+    "category": "execution_failure",
+    "eligible": 4
+  },
+  {
+    "condition": "R4",
+    "category": "wrong_answer",
+    "eligible": 17
+  }
+]

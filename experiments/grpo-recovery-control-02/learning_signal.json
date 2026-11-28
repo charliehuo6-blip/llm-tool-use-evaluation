@@ -1,0 +1,65 @@
+{
+  "run": "experiments\\grpo-recovery-control-02",
+  "replay": {
+    "kind": "independent_cpu_replay_of_actual_gpu_training",
+    "status": "passed",
+    "episodes_replayed": 4,
+    "groups_checked": 2,
+    "environment_tokens": 151,
+    "model_generated_tokens": 363,
+    "original_training_gate_status": "passed",
+    "scope": "event/scoring/group/mask accounting, not statistical model evaluation"
+  },
+  "groups": [
+    {
+      "step": 0,
+      "task_id": "train-00102",
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "expected_advantages": [
+        0.0,
+        0.0
+      ],
+      "reward_std": 0.0,
+      "unique_texts": 1,
+      "actual_advantages": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "step": 1,
+      "task_id": "train-00068",
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "expected_advantages": [
+        0.0,
+        0.0
+      ],
+      "reward_std": 0.0,
+      "unique_texts": 2,
+      "actual_advantages": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "informative_groups": 0,
+  "total_groups": 2,
+  "actual_advantages_verified": true,
+  "gradient_norms": [
+    0.0,
+    0.0
+  ],
+  "nonzero_gradient_steps": 0,
+  "changed_adapter_tensors": 0,
+  "max_adapter_abs_change": 0.0,
+  "frozen_weights_unchanged": true,
+  "adapter_reload_exact": true,
+  "peak_allocated_mib": 3643.77978515625,
+  "elapsed_seconds": 72.10027400008403
+}

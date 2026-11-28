@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "llm-tool-use-evaluation"
-version = "0.1.0"
+version = "0.2.0"
 description = "Auditable tool-use environments and a local Qwen/TRL reward-design pilot"
 requires-python = ">=3.11,<3.14"
 license = "Apache-2.0"

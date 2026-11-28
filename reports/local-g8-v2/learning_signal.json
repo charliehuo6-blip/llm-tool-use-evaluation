@@ -1,0 +1,38 @@
+[
+  {
+    "condition": "R1",
+    "groups": 20,
+    "zero_reward_variance_groups": 12,
+    "identical_model_text_groups": 6,
+    "nonzero_gradient_steps": 20,
+    "changed_adapter_tensors": 224,
+    "adapter_sha256": "24233ee9b980008fa3467214af5485a6508857a987ff291192250736ce5543fb"
+  },
+  {
+    "condition": "R2",
+    "groups": 20,
+    "zero_reward_variance_groups": 13,
+    "identical_model_text_groups": 7,
+    "nonzero_gradient_steps": 20,
+    "changed_adapter_tensors": 224,
+    "adapter_sha256": "b143b080091133629f9d770f7802cd939facec3dca5b57e4a6f58c4acdbd9745"
+  },
+  {
+    "condition": "R3",
+    "groups": 20,
+    "zero_reward_variance_groups": 11,
+    "identical_model_text_groups": 7,
+    "nonzero_gradient_steps": 20,
+    "changed_adapter_tensors": 224,
+    "adapter_sha256": "84deae5388180f17e8e069e432ac7ada5ec15523a1313587b587de9593e2a99e"
+  },
+  {
+    "condition": "R4",
+    "groups": 20,
+    "zero_reward_variance_groups": 12,
+    "identical_model_text_groups": 8,
+    "nonzero_gradient_steps": 20,
+    "changed_adapter_tensors": 224,
+    "adapter_sha256": "378f4e251e3f88e1f45fe44ec5e8760076bd011ffd69626fe5b4eedc3f8af959"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "overall": {
+    "episodes": 20,
+    "accuracy": 0.3,
+    "mean_calls": 1.1,
+    "mean_duplicates": 0.0,
+    "redundant_call_rate": 0.0,
+    "valid_call_rate": 1.0,
+    "success_rate": 0.7272727272727273,
+    "budget_exhaustion_rate": 0.0,
+    "denied_attempts": 0
+  },
+  "families": {
+    "A": {
+      "episodes": 4,
+      "accuracy": 0.75,
+      "mean_calls": 1.5,
+      "mean_duplicates": 0.0,
+      "redundant_call_rate": 0.0,
+      "valid_call_rate": 1.0,
+      "success_rate": 1.0,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    },
+    "B": {
+      "episodes": 4,
+      "accuracy": 0.0,
+      "mean_calls": 1.0,
+      "mean_duplicates": 0.0,
+      "redundant_call_rate": 0.0,
+      "valid_call_rate": 1.0,
+      "success_rate": 1.0,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    },
+    "C": {
+      "episodes": 4,
+      "accuracy": 0.75,
+      "mean_calls": 1.0,
+      "mean_duplicates": 0.0,
+      "redundant_call_rate": 0.0,
+      "valid_call_rate": 1.0,
+      "success_rate": 1.0,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    },
+    "D": {
+      "episodes": 4,
+      "accuracy": 0.0,
+      "mean_calls": 1.0,
+      "mean_duplicates": 0.0,
+      "redundant_call_rate": 0.0,
+      "valid_call_rate": 1.0,
+      "success_rate": 0.0,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    },
+    "E": {
+      "episodes": 4,
+      "accuracy": 0.0,
+      "mean_calls": 1.0,
+      "mean_duplicates": 0.0,
+      "redundant_call_rate": 0.0,
+      "valid_call_rate": 1.0,
+      "success_rate": 0.5,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    }
+  }
+}

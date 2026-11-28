@@ -1,0 +1,45 @@
+W1127 18:41:48.947000 45088 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<02:55,  1.92it/s]Loading weights:   3%|¨†         | 9/338 [00:00<00:22, 14.73it/s]Loading weights:   7%|¨ƒ         | 23/338 [00:00<00:10, 31.36it/s]Loading weights:   8%|¨‚         | 27/338 [00:01<00:10, 30.55it/s]Loading weights:  10%|¨€         | 35/338 [00:01<00:08, 37.04it/s]Loading weights:  12%|¨€¨‡        | 40/338 [00:01<00:07, 37.80it/s]Loading weights:  14%|¨€¨†        | 46/338 [00:01<00:08, 33.09it/s]Loading weights:  17%|¨€¨ƒ        | 57/338 [00:01<00:06, 43.65it/s]Loading weights:  18%|¨€¨‚        | 62/338 [00:01<00:06, 39.55it/s]Loading weights:  21%|¨€¨€        | 70/338 [00:02<00:07, 37.23it/s]Loading weights:  25%|¨€¨€¨…       | 83/338 [00:02<00:06, 38.38it/s]Loading weights:  28%|¨€¨€¨‚       | 95/338 [00:02<00:06, 36.91it/s]Loading weights:  32%|¨€¨€¨€¨‡      | 107/338 [00:03<00:05, 40.81it/s]Loading weights:  33%|¨€¨€¨€¨†      | 112/338 [00:03<00:05, 38.44it/s]Loading weights:  36%|¨€¨€¨€¨„      | 120/338 [00:03<00:05, 37.43it/s]Loading weights:  39%|¨€¨€¨€¨      | 131/338 [00:03<00:04, 46.99it/s]Loading weights:  41%|¨€¨€¨€¨€      | 137/338 [00:03<00:04, 43.23it/s]Loading weights:  42%|¨€¨€¨€¨€¨‡     | 142/338 [00:04<00:05, 36.61it/s]Loading weights:  46%|¨€¨€¨€¨€¨„     | 154/338 [00:04<00:04, 38.51it/s]Loading weights:  49%|¨€¨€¨€¨€¨     | 166/338 [00:04<00:03, 43.60it/s]Loading weights:  51%|¨€¨€¨€¨€¨€     | 171/338 [00:04<00:03, 42.93it/s]Loading weights:  53%|¨€¨€¨€¨€¨€¨†    | 179/338 [00:04<00:03, 42.99it/s]Loading weights:  54%|¨€¨€¨€¨€¨€¨…    | 184/338 [00:04<00:03, 42.49it/s]Loading weights:  56%|¨€¨€¨€¨€¨€¨„    | 190/338 [00:05<00:03, 40.86it/s]Loading weights:  58%|¨€¨€¨€¨€¨€¨‚    | 196/338 [00:05<00:03, 44.45it/s]Loading weights:  59%|¨€¨€¨€¨€¨€¨    | 201/338 [00:05<00:03, 39.16it/s]Loading weights:  61%|¨€¨€¨€¨€¨€¨€    | 206/338 [00:05<00:03, 41.04it/s]Loading weights:  63%|¨€¨€¨€¨€¨€¨€¨†   | 214/338 [00:05<00:02, 41.48it/s]Loading weights:  65%|¨€¨€¨€¨€¨€¨€¨…   | 219/338 [00:05<00:02, 41.27it/s]Loading weights:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 225/338 [00:06<00:03, 34.61it/s]Loading weights:  71%|¨€¨€¨€¨€¨€¨€¨€   | 239/338 [00:06<00:02, 44.85it/s]Loading weights:  72%|¨€¨€¨€¨€¨€¨€¨€¨‡  | 244/338 [00:06<00:02, 44.06it/s]Loading weights:  74%|¨€¨€¨€¨€¨€¨€¨€¨…  | 251/338 [00:06<00:02, 39.13it/s]Loading weights:  78%|¨€¨€¨€¨€¨€¨€¨€¨‚  | 262/338 [00:06<00:01, 50.15it/s]Loading weights:  79%|¨€¨€¨€¨€¨€¨€¨€¨  | 268/338 [00:06<00:01, 45.37it/s]Loading weights:  81%|¨€¨€¨€¨€¨€¨€¨€¨€  | 274/338 [00:07<00:01, 37.16it/s]Loading weights:  85%|¨€¨€¨€¨€¨€¨€¨€¨€¨… | 286/338 [00:07<00:01, 44.18it/s]Loading weights:  87%|¨€¨€¨€¨€¨€¨€¨€¨€¨ƒ | 293/338 [00:07<00:00, 48.29it/s]Loading weights:  88%|¨€¨€¨€¨€¨€¨€¨€¨€¨‚ | 299/338 [00:07<00:00, 46.47it/s]Loading weights:  90%|¨€¨€¨€¨€¨€¨€¨€¨€¨ | 304/338 [00:07<00:00, 45.30it/s]Loading weights:  92%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨‡| 311/338 [00:07<00:00, 39.45it/s]Loading weights:  95%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨„| 322/338 [00:08<00:00, 42.23it/s]Loading weights:  97%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨ƒ| 327/338 [00:08<00:00, 39.76it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 338/338 [00:08<00:00, 40.43it/s]
+<gpu-env>\Lib\site-packages\transformers\training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+<gpu-env>\Lib\site-packages\transformers\training_args.py:1541: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v6. Use `activation_checkpointing_kwargs` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+<project>\src\tooluse\train.py:249: UserWarning: You are using 'rollout_func', which is an experimental feature. This API may change or be removed at any time without prior notice. Silence this warning by setting environment variable TRL_EXPERIMENTAL_SILENCE=1.
+  super().__init__(*args, **kwargs)
+<gpu-env>\Lib\site-packages\transformers\modeling_utils.py:3312: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.
+  warnings.warn(
+<gpu-env>\Lib\site-packages\transformers\modeling_utils.py:3289: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+rollout 0: C=1 N=0 D=0 tokens=10
+rollout 1: C=1 N=0 D=0 tokens=10
+rollout 2: C=1 N=0 D=0 tokens=10
+rollout 3: C=1 N=0 D=0 tokens=10
+rollout 4: C=1 N=0 D=0 tokens=10
+rollout 5: C=1 N=0 D=0 tokens=10
+rollout 6: C=0 N=0 D=0 tokens=10
+rollout 7: C=1 N=0 D=0 tokens=10
+<gpu-env>\Lib\site-packages\transformers\modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+{'loss': '7.451e-09', 'grad_norm': '4.961', 'learning_rate': '1e-05', 'num_tokens': '2560', 'completions/mean_length': '10', 'completions/min_length': '10', 'completions/max_length': '10', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '10', 'completions/min_terminated_length': '10', 'completions/max_terminated_length': '10', 'rewards/terminal_reward/mean': '0.875', 'rewards/terminal_reward/std': '0.3536', 'reward': '0.875', 'reward_std': '0.3536', 'frac_reward_zero_std': '0', 'kl': '0', 'entropy': '0.005655', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '14.05', 'epoch': '0.007812'}
+rollout 8: C=0 N=2 D=0 tokens=83
+rollout 9: C=0 N=2 D=0 tokens=83
+rollout 10: C=0 N=2 D=0 tokens=83
+rollout 11: C=0 N=2 D=0 tokens=83
+rollout 12: C=0 N=2 D=0 tokens=83
+rollout 13: C=0 N=2 D=0 tokens=83
+rollout 14: C=0 N=1 D=0 tokens=94
+rollout 15: C=0 N=2 D=0 tokens=83
+{'loss': '1.955e-05', 'grad_norm': '0.00551', 'learning_rate': '5e-06', 'num_tokens': '5795', 'completions/mean_length': '84.38', 'completions/min_length': '83', 'completions/max_length': '94', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '84.38', 'completions/min_terminated_length': '83', 'completions/max_terminated_length': '94', 'rewards/terminal_reward/mean': '0', 'rewards/terminal_reward/std': '0', 'reward': '0', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '0.0004888', 'entropy': '0.2076', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '88.39', 'epoch': '0.01562'}
+{'train_runtime': '103.3', 'train_samples_per_second': '0.155', 'train_steps_per_second': '0.019', 'train_loss': '9.779e-06', 'epoch': '0.01562'}
+{
+  "status": "passed",
+  "actual_steps": 2,
+  "train_loss": 9.779158062883653e-06,
+  "adapter_tensors_changed": 224,
+  "max_adapter_abs_change": 1.5004537999629974e-05,
+  "peak_allocated_mib": 3568.34326171875,
+  "rollouts": 16,
+  "successful_tool_calls": 15,
+  "adapter_reload_exact": true,
+  "elapsed_seconds": 134.69069720013067
+}

@@ -1,0 +1,207 @@
+W1127 20:13:38.146000 84836 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<04:24,  1.27it/s]Loading weights:   3%|¨†         | 11/338 [00:00<00:21, 15.50it/s]Loading weights:   5%|¨…         | 16/338 [00:01<00:17, 18.30it/s]Loading weights:   7%|¨ƒ         | 22/338 [00:01<00:14, 22.43it/s]Loading weights:   8%|¨‚         | 27/338 [00:01<00:12, 25.10it/s]Loading weights:  10%|¨€         | 35/338 [00:01<00:09, 31.38it/s]Loading weights:  12%|¨€¨‡        | 40/338 [00:01<00:08, 33.18it/s]Loading weights:  14%|¨€¨…        | 47/338 [00:01<00:07, 39.58it/s]Loading weights:  15%|¨€¨„        | 52/338 [00:02<00:08, 32.78it/s]Loading weights:  18%|¨€¨‚        | 60/338 [00:02<00:07, 36.60it/s]Loading weights:  19%|¨€¨        | 65/338 [00:02<00:07, 37.28it/s]Loading weights:  21%|¨€¨€¨‡       | 72/338 [00:02<00:06, 38.10it/s]Loading weights:  23%|¨€¨€¨†       | 77/338 [00:02<00:06, 38.59it/s]Loading weights:  25%|¨€¨€¨…       | 83/338 [00:02<00:06, 36.44it/s]Loading weights:  26%|¨€¨€¨„       | 88/338 [00:02<00:06, 38.72it/s]Loading weights:  28%|¨€¨€¨‚       | 96/338 [00:03<00:05, 41.05it/s]Loading weights:  30%|¨€¨€¨       | 101/338 [00:03<00:05, 40.05it/s]Loading weights:  31%|¨€¨€¨€¨‡      | 106/338 [00:03<00:05, 41.07it/s]Loading weights:  33%|¨€¨€¨€¨†      | 113/338 [00:03<00:05, 43.54it/s]Loading weights:  35%|¨€¨€¨€¨…      | 118/338 [00:03<00:06, 35.43it/s]Loading weights:  37%|¨€¨€¨€¨ƒ      | 125/338 [00:03<00:05, 40.92it/s]Loading weights:  39%|¨€¨€¨€¨      | 132/338 [00:04<00:05, 39.11it/s]Loading weights:  41%|¨€¨€¨€¨€      | 137/338 [00:04<00:05, 39.72it/s]Loading weights:  42%|¨€¨€¨€¨€¨‡     | 143/338 [00:04<00:05, 36.83it/s]Loading weights:  44%|¨€¨€¨€¨€¨…     | 149/338 [00:04<00:04, 39.87it/s]Loading weights:  46%|¨€¨€¨€¨€¨„     | 154/338 [00:04<00:05, 34.61it/s]Loading weights:  48%|¨€¨€¨€¨€¨‚     | 161/338 [00:04<00:04, 40.15it/s]Loading weights:  49%|¨€¨€¨€¨€¨     | 166/338 [00:05<00:05, 31.40it/s]Loading weights:  53%|¨€¨€¨€¨€¨€¨†    | 179/338 [00:05<00:04, 38.48it/s]Loading weights:  55%|¨€¨€¨€¨€¨€¨…    | 185/338 [00:05<00:03, 41.21it/s]Loading weights:  57%|¨€¨€¨€¨€¨€¨ƒ    | 191/338 [00:05<00:03, 43.22it/s]Loading weights:  58%|¨€¨€¨€¨€¨€¨‚    | 197/338 [00:05<00:03, 43.65it/s]Loading weights:  60%|¨€¨€¨€¨€¨€¨€    | 204/338 [00:05<00:02, 45.61it/s]Loading weights:  62%|¨€¨€¨€¨€¨€¨€¨‡   | 209/338 [00:06<00:03, 42.49it/s]Loading weights:  64%|¨€¨€¨€¨€¨€¨€¨…   | 216/338 [00:06<00:02, 41.04it/s]Loading weights:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 227/338 [00:06<00:02, 50.71it/s]Loading weights:  69%|¨€¨€¨€¨€¨€¨€¨   | 233/338 [00:06<00:02, 40.18it/s]Loading weights:  70%|¨€¨€¨€¨€¨€¨€¨€   | 238/338 [00:06<00:02, 38.90it/s]Loading weights:  72%|¨€¨€¨€¨€¨€¨€¨€¨‡  | 243/338 [00:06<00:02, 36.71it/s]Loading weights:  74%|¨€¨€¨€¨€¨€¨€¨€¨…  | 251/338 [00:07<00:02, 36.13it/s]Loading weights:  77%|¨€¨€¨€¨€¨€¨€¨€¨ƒ  | 260/338 [00:07<00:02, 38.28it/s]Loading weights:  79%|¨€¨€¨€¨€¨€¨€¨€¨  | 268/338 [00:07<00:01, 40.40it/s]Loading weights:  82%|¨€¨€¨€¨€¨€¨€¨€¨€¨‡ | 276/338 [00:07<00:01, 38.31it/s]Loading weights:  83%|¨€¨€¨€¨€¨€¨€¨€¨€¨† | 280/338 [00:07<00:01, 38.53it/s]Loading weights:  85%|¨€¨€¨€¨€¨€¨€¨€¨€¨… | 287/338 [00:07<00:01, 44.18it/s]Loading weights:  86%|¨€¨€¨€¨€¨€¨€¨€¨€¨ƒ | 292/338 [00:08<00:01, 36.84it/s]Loading weights:  88%|¨€¨€¨€¨€¨€¨€¨€¨€¨‚ | 299/338 [00:08<00:00, 41.62it/s]Loading weights:  90%|¨€¨€¨€¨€¨€¨€¨€¨€¨ | 304/338 [00:08<00:01, 31.18it/s]Loading weights:  92%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨‡| 311/338 [00:08<00:00, 33.24it/s]Loading weights:  96%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨„| 323/338 [00:08<00:00, 45.10it/s]Loading weights:  97%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨ƒ| 329/338 [00:09<00:00, 41.64it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 338/338 [00:09<00:00, 37.26it/s]
+<gpu-env>\Lib\site-packages\transformers\training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+<gpu-env>\Lib\site-packages\transformers\training_args.py:1541: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v6. Use `activation_checkpointing_kwargs` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+<project>\src\tooluse\train.py:249: UserWarning: You are using 'rollout_func', which is an experimental feature. This API may change or be removed at any time without prior notice. Silence this warning by setting environment variable TRL_EXPERIMENTAL_SILENCE=1.
+  super().__init__(*args, **kwargs)
+<gpu-env>\Lib\site-packages\transformers\modeling_utils.py:3312: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.
+  warnings.warn(
+<gpu-env>\Lib\site-packages\transformers\modeling_utils.py:3289: FutureWarning: `gradient_checkpointing_disable` is deprecated and will be removed in v6. Use `activation_checkpointing_disable` instead.
+  warnings.warn(
+rollout 0: C=1 N=0 D=0 tokens=10
+rollout 1: C=1 N=0 D=0 tokens=10
+rollout 2: C=1 N=0 D=0 tokens=10
+rollout 3: C=1 N=0 D=0 tokens=10
+rollout 4: C=1 N=0 D=0 tokens=10
+rollout 5: C=1 N=0 D=0 tokens=10
+rollout 6: C=0 N=0 D=0 tokens=10
+rollout 7: C=1 N=0 D=0 tokens=10
+<gpu-env>\Lib\site-packages\transformers\modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+{'loss': '7.451e-09', 'grad_norm': '4.961', 'learning_rate': '1e-05', 'num_tokens': '2560', 'completions/mean_length': '10', 'completions/min_length': '10', 'completions/max_length': '10', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '10', 'completions/min_terminated_length': '10', 'completions/max_terminated_length': '10', 'rewards/terminal_reward/mean': '0.875', 'rewards/terminal_reward/std': '0.3536', 'reward': '0.875', 'reward_std': '0.3536', 'frac_reward_zero_std': '0', 'kl': '0', 'entropy': '0.005655', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '14.17', 'epoch': '0.007812'}
+rollout 8: C=0 N=2 D=0 tokens=83
+rollout 9: C=0 N=2 D=0 tokens=83
+rollout 10: C=0 N=2 D=0 tokens=83
+rollout 11: C=0 N=2 D=0 tokens=83
+rollout 12: C=0 N=2 D=0 tokens=83
+rollout 13: C=0 N=2 D=0 tokens=83
+rollout 14: C=0 N=1 D=0 tokens=94
+rollout 15: C=0 N=2 D=0 tokens=83
+{'loss': '1.955e-05', 'grad_norm': '1.498', 'learning_rate': '9.5e-06', 'num_tokens': '5795', 'completions/mean_length': '84.38', 'completions/min_length': '83', 'completions/max_length': '94', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '84.38', 'completions/min_terminated_length': '83', 'completions/max_terminated_length': '94', 'rewards/terminal_reward/mean': '-0.05625', 'rewards/terminal_reward/std': '0.01061', 'reward': '-0.05625', 'reward_std': '0.01061', 'frac_reward_zero_std': '0', 'kl': '0.0004888', 'entropy': '0.2076', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '65.75', 'epoch': '0.01562'}
+rollout 16: C=1 N=0 D=0 tokens=9
+rollout 17: C=1 N=0 D=0 tokens=9
+rollout 18: C=1 N=0 D=0 tokens=9
+rollout 19: C=1 N=0 D=0 tokens=9
+rollout 20: C=1 N=0 D=0 tokens=9
+rollout 21: C=1 N=0 D=0 tokens=9
+rollout 22: C=1 N=0 D=0 tokens=9
+rollout 23: C=1 N=0 D=0 tokens=9
+{'loss': '-5.298e-10', 'grad_norm': '6.219e-09', 'learning_rate': '9e-06', 'num_tokens': '8403', 'completions/mean_length': '9', 'completions/min_length': '9', 'completions/max_length': '9', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '9', 'completions/min_terminated_length': '9', 'completions/max_terminated_length': '9', 'rewards/terminal_reward/mean': '1', 'rewards/terminal_reward/std': '0', 'reward': '1', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '-1.325e-08', 'entropy': '0.002368', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '12.56', 'epoch': '0.02344'}
+rollout 24: C=1 N=0 D=0 tokens=10
+rollout 25: C=1 N=0 D=0 tokens=10
+rollout 26: C=1 N=0 D=0 tokens=10
+rollout 27: C=1 N=0 D=0 tokens=10
+rollout 28: C=1 N=0 D=0 tokens=10
+rollout 29: C=1 N=0 D=0 tokens=10
+rollout 30: C=1 N=0 D=0 tokens=10
+rollout 31: C=1 N=0 D=0 tokens=10
+{'loss': '-2.384e-10', 'grad_norm': '4.103e-09', 'learning_rate': '8.5e-06', 'num_tokens': '1.096e+04', 'completions/mean_length': '10', 'completions/min_length': '10', 'completions/max_length': '10', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '10', 'completions/min_terminated_length': '10', 'completions/max_terminated_length': '10', 'rewards/terminal_reward/mean': '1', 'rewards/terminal_reward/std': '0', 'reward': '1', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '-5.96e-09', 'entropy': '0.001092', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '14.69', 'epoch': '0.03125'}
+rollout 32: C=1 N=1 D=0 tokens=48
+rollout 33: C=1 N=1 D=0 tokens=48
+rollout 34: C=1 N=1 D=0 tokens=48
+rollout 35: C=1 N=1 D=0 tokens=48
+rollout 36: C=1 N=1 D=0 tokens=48
+rollout 37: C=1 N=1 D=0 tokens=48
+rollout 38: C=0 N=1 D=0 tokens=38
+rollout 39: C=1 N=1 D=0 tokens=48
+{'loss': '4.016e-06', 'grad_norm': '0.8402', 'learning_rate': '8e-06', 'num_tokens': '1.388e+04', 'completions/mean_length': '46.75', 'completions/min_length': '38', 'completions/max_length': '48', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '46.75', 'completions/min_terminated_length': '38', 'completions/max_terminated_length': '48', 'rewards/terminal_reward/mean': '0.845', 'rewards/terminal_reward/std': '0.3536', 'reward': '0.845', 'reward_std': '0.3536', 'frac_reward_zero_std': '0', 'kl': '9.998e-05', 'entropy': '0.01894', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '39.81', 'epoch': '0.03906'}
+rollout 40: C=1 N=1 D=0 tokens=48
+rollout 41: C=1 N=1 D=0 tokens=48
+rollout 42: C=1 N=1 D=0 tokens=48
+rollout 43: C=1 N=1 D=0 tokens=48
+rollout 44: C=1 N=1 D=0 tokens=48
+rollout 45: C=1 N=1 D=0 tokens=48
+rollout 46: C=1 N=1 D=0 tokens=48
+rollout 47: C=1 N=1 D=0 tokens=48
+{'loss': '1.49e-10', 'grad_norm': '6.867e-08', 'learning_rate': '7.5e-06', 'num_tokens': '1.68e+04', 'completions/mean_length': '48', 'completions/min_length': '48', 'completions/max_length': '48', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '48', 'completions/min_terminated_length': '48', 'completions/max_terminated_length': '48', 'rewards/terminal_reward/mean': '0.97', 'rewards/terminal_reward/std': '0', 'reward': '0.97', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '3.725e-09', 'entropy': '0.001896', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '43.06', 'epoch': '0.04688'}
+rollout 48: C=1 N=0 D=0 tokens=11
+rollout 49: C=1 N=0 D=0 tokens=11
+rollout 50: C=1 N=0 D=0 tokens=11
+rollout 51: C=0 N=0 D=0 tokens=11
+rollout 52: C=1 N=0 D=0 tokens=11
+rollout 53: C=1 N=0 D=0 tokens=11
+rollout 54: C=1 N=0 D=0 tokens=11
+rollout 55: C=0 N=0 D=0 tokens=11
+{'loss': '3.023e-05', 'grad_norm': '6.433', 'learning_rate': '7e-06', 'num_tokens': '1.937e+04', 'completions/mean_length': '11', 'completions/min_length': '11', 'completions/max_length': '11', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '11', 'completions/min_terminated_length': '11', 'completions/max_terminated_length': '11', 'rewards/terminal_reward/mean': '0.75', 'rewards/terminal_reward/std': '0.4629', 'reward': '0.75', 'reward_std': '0.4629', 'frac_reward_zero_std': '0', 'kl': '0.0007567', 'entropy': '0.01937', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '13.81', 'epoch': '0.05469'}
+rollout 56: C=0 N=2 D=0 tokens=87
+rollout 57: C=1 N=2 D=0 tokens=87
+rollout 58: C=1 N=3 D=0 tokens=172
+rollout 59: C=1 N=2 D=0 tokens=87
+rollout 60: C=0 N=2 D=0 tokens=87
+rollout 61: C=0 N=2 D=0 tokens=87
+rollout 62: C=1 N=2 D=0 tokens=87
+rollout 63: C=1 N=2 D=0 tokens=87
+{'loss': '6.75e-06', 'grad_norm': '0.4393', 'learning_rate': '6.5e-06', 'num_tokens': '2.273e+04', 'completions/mean_length': '97.62', 'completions/min_length': '87', 'completions/max_length': '172', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '97.62', 'completions/min_terminated_length': '87', 'completions/max_terminated_length': '172', 'rewards/terminal_reward/mean': '0.5612', 'rewards/terminal_reward/std': '0.5145', 'reward': '0.5612', 'reward_std': '0.5145', 'frac_reward_zero_std': '0', 'kl': '0.0001682', 'entropy': '0.09795', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '78.01', 'epoch': '0.0625'}
+rollout 64: C=1 N=2 D=0 tokens=87
+rollout 65: C=0 N=2 D=0 tokens=87
+rollout 66: C=0 N=2 D=0 tokens=87
+rollout 67: C=0 N=2 D=0 tokens=87
+rollout 68: C=0 N=1 D=0 tokens=86
+rollout 69: C=0 N=2 D=0 tokens=87
+rollout 70: C=0 N=2 D=0 tokens=87
+rollout 71: C=0 N=2 D=0 tokens=87
+{'loss': '3.394e-06', 'grad_norm': '0.1368', 'learning_rate': '6e-06', 'num_tokens': '2.6e+04', 'completions/mean_length': '86.88', 'completions/min_length': '86', 'completions/max_length': '87', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '86.88', 'completions/min_terminated_length': '86', 'completions/max_terminated_length': '87', 'rewards/terminal_reward/mean': '0.06875', 'rewards/terminal_reward/std': '0.3522', 'reward': '0.06875', 'reward_std': '0.3522', 'frac_reward_zero_std': '0', 'kl': '8.52e-05', 'entropy': '0.07781', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '64.87', 'epoch': '0.07031'}
+rollout 72: C=1 N=0 D=0 tokens=9
+rollout 73: C=1 N=0 D=0 tokens=9
+rollout 74: C=1 N=0 D=0 tokens=9
+rollout 75: C=1 N=0 D=0 tokens=9
+rollout 76: C=1 N=0 D=0 tokens=9
+rollout 77: C=1 N=0 D=0 tokens=9
+rollout 78: C=1 N=0 D=0 tokens=9
+rollout 79: C=1 N=0 D=0 tokens=9
+{'loss': '-2.649e-10', 'grad_norm': '6.396e-09', 'learning_rate': '5.5e-06', 'num_tokens': '2.86e+04', 'completions/mean_length': '9', 'completions/min_length': '9', 'completions/max_length': '9', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '9', 'completions/min_terminated_length': '9', 'completions/max_terminated_length': '9', 'rewards/terminal_reward/mean': '1', 'rewards/terminal_reward/std': '0', 'reward': '1', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '-6.623e-09', 'entropy': '0.001126', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '12.17', 'epoch': '0.07812'}
+rollout 80: C=1 N=2 D=0 tokens=82
+rollout 81: C=1 N=2 D=0 tokens=82
+rollout 82: C=1 N=2 D=0 tokens=82
+rollout 83: C=1 N=2 D=0 tokens=82
+rollout 84: C=1 N=2 D=0 tokens=82
+rollout 85: C=1 N=2 D=0 tokens=82
+rollout 86: C=1 N=2 D=0 tokens=82
+rollout 87: C=1 N=2 D=0 tokens=82
+{'loss': '5.234e-10', 'grad_norm': '6.11e-08', 'learning_rate': '5e-06', 'num_tokens': '3.2e+04', 'completions/mean_length': '82', 'completions/min_length': '82', 'completions/max_length': '82', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '82', 'completions/min_terminated_length': '82', 'completions/max_terminated_length': '82', 'rewards/terminal_reward/mean': '0.94', 'rewards/terminal_reward/std': '0', 'reward': '0.94', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '1.308e-08', 'entropy': '0.004586', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '63.39', 'epoch': '0.08594'}
+rollout 88: C=0 N=2 D=0 tokens=83
+rollout 89: C=0 N=2 D=0 tokens=85
+rollout 90: C=0 N=2 D=0 tokens=85
+rollout 91: C=0 N=2 D=0 tokens=85
+rollout 92: C=0 N=2 D=0 tokens=85
+rollout 93: C=0 N=2 D=0 tokens=85
+rollout 94: C=0 N=2 D=0 tokens=85
+rollout 95: C=0 N=2 D=0 tokens=85
+{'loss': '1.274e-05', 'grad_norm': '0.004415', 'learning_rate': '4.5e-06', 'num_tokens': '3.524e+04', 'completions/mean_length': '84.75', 'completions/min_length': '83', 'completions/max_length': '85', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '84.75', 'completions/min_terminated_length': '83', 'completions/max_terminated_length': '85', 'rewards/terminal_reward/mean': '-0.06', 'rewards/terminal_reward/std': '0', 'reward': '-0.06', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '0.0003185', 'entropy': '0.09494', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '68.22', 'epoch': '0.09375'}
+rollout 96: C=1 N=2 D=0 tokens=87
+rollout 97: C=1 N=2 D=0 tokens=87
+rollout 98: C=1 N=2 D=0 tokens=87
+rollout 99: C=1 N=2 D=0 tokens=87
+rollout 100: C=1 N=2 D=0 tokens=87
+rollout 101: C=1 N=2 D=0 tokens=87
+rollout 102: C=1 N=2 D=0 tokens=87
+rollout 103: C=1 N=2 D=0 tokens=87
+{'loss': '5.015e-09', 'grad_norm': '1.775e-06', 'learning_rate': '4e-06', 'num_tokens': '3.852e+04', 'completions/mean_length': '87', 'completions/min_length': '87', 'completions/max_length': '87', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '87', 'completions/min_terminated_length': '87', 'completions/max_terminated_length': '87', 'rewards/terminal_reward/mean': '0.94', 'rewards/terminal_reward/std': '0', 'reward': '0.94', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '1.254e-07', 'entropy': '0.005999', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '68.59', 'epoch': '0.1016'}
+rollout 104: C=0 N=0 D=0 tokens=15
+rollout 105: C=0 N=0 D=0 tokens=15
+rollout 106: C=0 N=0 D=0 tokens=15
+rollout 107: C=0 N=0 D=0 tokens=15
+rollout 108: C=0 N=0 D=0 tokens=15
+rollout 109: C=0 N=0 D=0 tokens=15
+rollout 110: C=0 N=0 D=0 tokens=15
+rollout 111: C=0 N=0 D=0 tokens=15
+{'loss': '3.493e-05', 'grad_norm': '0.01085', 'learning_rate': '3.5e-06', 'num_tokens': '4.115e+04', 'completions/mean_length': '15', 'completions/min_length': '15', 'completions/max_length': '15', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '15', 'completions/min_terminated_length': '15', 'completions/max_terminated_length': '15', 'rewards/terminal_reward/mean': '0', 'rewards/terminal_reward/std': '0', 'reward': '0', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '0.0008734', 'entropy': '0.4368', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '15.57', 'epoch': '0.1094'}
+rollout 112: C=0 N=0 D=0 tokens=15
+rollout 113: C=0 N=0 D=0 tokens=15
+rollout 114: C=0 N=0 D=0 tokens=15
+rollout 115: C=0 N=0 D=0 tokens=15
+rollout 116: C=0 N=0 D=0 tokens=15
+rollout 117: C=0 N=0 D=0 tokens=15
+rollout 118: C=0 N=0 D=0 tokens=15
+rollout 119: C=0 N=0 D=0 tokens=15
+{'loss': '4.383e-05', 'grad_norm': '0.01991', 'learning_rate': '3e-06', 'num_tokens': '4.378e+04', 'completions/mean_length': '15', 'completions/min_length': '15', 'completions/max_length': '15', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '15', 'completions/min_terminated_length': '15', 'completions/max_terminated_length': '15', 'rewards/terminal_reward/mean': '0', 'rewards/terminal_reward/std': '0', 'reward': '0', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '0.001096', 'entropy': '0.3724', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '17.03', 'epoch': '0.1172'}
+rollout 120: C=0 N=2 D=0 tokens=87
+rollout 121: C=0 N=2 D=0 tokens=87
+rollout 122: C=0 N=2 D=0 tokens=86
+rollout 123: C=0 N=2 D=0 tokens=87
+rollout 124: C=0 N=2 D=0 tokens=87
+rollout 125: C=0 N=2 D=0 tokens=87
+rollout 126: C=0 N=2 D=0 tokens=87
+rollout 127: C=0 N=2 D=0 tokens=87
+{'loss': '7.799e-06', 'grad_norm': '0.002458', 'learning_rate': '2.5e-06', 'num_tokens': '4.705e+04', 'completions/mean_length': '86.88', 'completions/min_length': '86', 'completions/max_length': '87', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '86.88', 'completions/min_terminated_length': '86', 'completions/max_terminated_length': '87', 'rewards/terminal_reward/mean': '-0.06', 'rewards/terminal_reward/std': '0', 'reward': '-0.06', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '0.000195', 'entropy': '0.07409', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '70.2', 'epoch': '0.125'}
+rollout 128: C=0 N=2 D=0 tokens=87
+rollout 129: C=0 N=2 D=0 tokens=87
+rollout 130: C=0 N=2 D=0 tokens=87
+rollout 131: C=0 N=1 D=0 tokens=84
+rollout 132: C=0 N=2 D=0 tokens=87
+rollout 133: C=0 N=2 D=0 tokens=87
+rollout 134: C=0 N=2 D=0 tokens=87
+rollout 135: C=0 N=2 D=0 tokens=87
+{'loss': '8.069e-06', 'grad_norm': '0.3226', 'learning_rate': '2e-06', 'num_tokens': '5.048e+04', 'completions/mean_length': '86.62', 'completions/min_length': '84', 'completions/max_length': '87', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '86.62', 'completions/min_terminated_length': '84', 'completions/max_terminated_length': '87', 'rewards/terminal_reward/mean': '-0.05625', 'rewards/terminal_reward/std': '0.01061', 'reward': '-0.05625', 'reward_std': '0.01061', 'frac_reward_zero_std': '0', 'kl': '0.0002011', 'entropy': '0.07479', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '92.05', 'epoch': '0.1328'}
+rollout 136: C=1 N=0 D=0 tokens=11
+rollout 137: C=1 N=0 D=0 tokens=11
+rollout 138: C=1 N=0 D=0 tokens=11
+rollout 139: C=1 N=0 D=0 tokens=11
+rollout 140: C=1 N=0 D=0 tokens=11
+rollout 141: C=1 N=0 D=0 tokens=11
+rollout 142: C=1 N=0 D=0 tokens=11
+rollout 143: C=1 N=0 D=0 tokens=11
+{'loss': '0', 'grad_norm': '6.584e-09', 'learning_rate': '1.5e-06', 'num_tokens': '5.305e+04', 'completions/mean_length': '11', 'completions/min_length': '11', 'completions/max_length': '11', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '11', 'completions/min_terminated_length': '11', 'completions/max_terminated_length': '11', 'rewards/terminal_reward/mean': '1', 'rewards/terminal_reward/std': '0', 'reward': '1', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '0', 'entropy': '0.0009847', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '13.36', 'epoch': '0.1406'}
+rollout 144: C=1 N=0 D=0 tokens=10
+rollout 145: C=1 N=0 D=0 tokens=10
+rollout 146: C=1 N=0 D=0 tokens=10
+rollout 147: C=1 N=0 D=0 tokens=10
+rollout 148: C=1 N=0 D=0 tokens=10
+rollout 149: C=1 N=0 D=0 tokens=10
+rollout 150: C=1 N=0 D=0 tokens=10
+rollout 151: C=1 N=0 D=0 tokens=10
+{'loss': '9.537e-10', 'grad_norm': '8.372e-09', 'learning_rate': '1e-06', 'num_tokens': '5.568e+04', 'completions/mean_length': '10', 'completions/min_length': '10', 'completions/max_length': '10', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '10', 'completions/min_terminated_length': '10', 'completions/max_terminated_length': '10', 'rewards/terminal_reward/mean': '1', 'rewards/terminal_reward/std': '0', 'reward': '1', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '2.384e-08', 'entropy': '0.0007128', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '14.48', 'epoch': '0.1484'}
+rollout 152: C=1 N=2 D=0 tokens=81
+rollout 153: C=1 N=2 D=0 tokens=81
+rollout 154: C=1 N=2 D=0 tokens=81
+rollout 155: C=1 N=2 D=0 tokens=81
+rollout 156: C=1 N=2 D=0 tokens=81
+rollout 157: C=1 N=2 D=0 tokens=81
+rollout 158: C=1 N=2 D=0 tokens=81
+rollout 159: C=0 N=0 D=0 tokens=19
+{'loss': '2.147e-05', 'grad_norm': '3.472', 'learning_rate': '5e-07', 'num_tokens': '5.898e+04', 'completions/mean_length': '73.25', 'completions/min_length': '19', 'completions/max_length': '81', 'completions/clipped_ratio': '0', 'completions/mean_terminated_length': '73.25', 'completions/min_terminated_length': '19', 'completions/max_terminated_length': '81', 'rewards/terminal_reward/mean': '0.8225', 'rewards/terminal_reward/std': '0.3323', 'reward': '0.8225', 'reward_std': '0.3323', 'frac_reward_zero_std': '0', 'kl': '0.000537', 'entropy': '0.1364', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '56.32', 'epoch': '0.1562'}
+{'train_runtime': '846.2', 'train_samples_per_second': '0.189', 'train_steps_per_second': '0.024', 'train_loss': '9.639e-06', 'epoch': '0.1562'}
+{
+  "status": "passed",
+  "actual_steps": 20,
+  "train_loss": 9.639260313621528e-06,
+  "adapter_tensors_changed": 224,
+  "max_adapter_abs_change": 7.779896259307861e-05,
+  "peak_allocated_mib": 3661.04541015625,
+  "rollouts": 160,
+  "successful_tool_calls": 152,
+  "adapter_reload_exact": true,
+  "elapsed_seconds": 877.4211331999395
+}

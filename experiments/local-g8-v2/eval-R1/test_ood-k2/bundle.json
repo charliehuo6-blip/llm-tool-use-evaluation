@@ -1,0 +1,2678 @@
+{
+  "kind": "model_evaluation",
+  "condition": "R1",
+  "training_seed": 42,
+  "evaluation_seed": 42,
+  "budget": 2,
+  "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+  "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+  "checkpoint_sha256": "40ebc98be5bae4296a4e02391117b34e318f8a5ecc22191b520e41aebf168947",
+  "dataset_sha256": "f872ed406e3308988d3b0664c1076a9481f71c10b5870ca16f37006d1b5284d9",
+  "run_id": "eval-R1-test_ood-k2",
+  "split": "test_ood",
+  "episodes": [
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00014",
+        "group_id": null,
+        "task_id": "test_ood-00014",
+        "split": "test_ood",
+        "family_id": "E",
+        "template_id": "E-D-heldout",
+        "budget": 2,
+        "final_answer": "1155",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 2,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.16,
+          "R3": 0.94,
+          "R4": 0.94
+        },
+        "model_generated_tokens": 77,
+        "prompt_and_tool_tokens": 1236,
+        "peak_context_tokens": 492,
+        "elapsed_ms": 8709.275900153443
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00014",
+          "group_id": null,
+          "task_id": "test_ood-00014",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-b42ca7ba51",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-b42ca7ba51",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "21",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00014",
+          "group_id": null,
+          "task_id": "test_ood-00014",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-b42ca7ba51",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-b42ca7ba51",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "55",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-b42ca7ba51\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            1455,
+            19,
+            17,
+            924,
+            22,
+            4645,
+            20,
+            16,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-b42ca7ba51\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            1455,
+            19,
+            17,
+            924,
+            22,
+            4645,
+            20,
+            16,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"1155\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            16,
+            20,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00045",
+        "group_id": null,
+        "task_id": "test_ood-00045",
+        "split": "test_ood",
+        "family_id": "A",
+        "template_id": "A-A-heldout",
+        "budget": 2,
+        "final_answer": "111",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 10,
+        "prompt_and_tool_tokens": 314,
+        "peak_context_tokens": 314,
+        "elapsed_ms": 3539.4669000525028
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"111\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            16,
+            16,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00088",
+        "group_id": null,
+        "task_id": "test_ood-00088",
+        "split": "test_ood",
+        "family_id": "D",
+        "template_id": "D-D-heldout",
+        "budget": 2,
+        "final_answer": "10674.00",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 2,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.16,
+          "R3": -0.06,
+          "R4": -0.06
+        },
+        "model_generated_tokens": 83,
+        "prompt_and_tool_tokens": 1195,
+        "peak_context_tokens": 482,
+        "elapsed_ms": 8706.371299922466
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00088",
+          "group_id": null,
+          "task_id": "test_ood-00088",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-fdd8f09e23",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-fdd8f09e23",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "88",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00088",
+          "group_id": null,
+          "task_id": "test_ood-00088",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-fdd8f09e23",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-fdd8f09e23",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "121.25",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-fdd8f09e23\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            2220,
+            631,
+            23,
+            69,
+            15,
+            24,
+            68,
+            17,
+            18,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-fdd8f09e23\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            2220,
+            631,
+            23,
+            69,
+            15,
+            24,
+            68,
+            17,
+            18,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"10674.00\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            15,
+            21,
+            22,
+            19,
+            13,
+            15,
+            15,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00027",
+        "group_id": null,
+        "task_id": "test_ood-00027",
+        "split": "test_ood",
+        "family_id": "C",
+        "template_id": "C-C-heldout",
+        "budget": 2,
+        "final_answer": "20081.25",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.0,
+          "R3": -0.06,
+          "R4": -0.06
+        },
+        "model_generated_tokens": 67,
+        "prompt_and_tool_tokens": 1178,
+        "peak_context_tokens": 469,
+        "elapsed_ms": 8705.192599911243
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00027",
+          "group_id": null,
+          "task_id": "test_ood-00027",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "batch",
+            "field": "units"
+          },
+          "normalized_arguments": {
+            "entity": "batch",
+            "field": "units"
+          },
+          "status": "failed",
+          "result": "entity or field not found",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00027",
+          "group_id": null,
+          "task_id": "test_ood-00027",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "batch",
+            "field": "price_per_unit"
+          },
+          "normalized_arguments": {
+            "entity": "batch",
+            "field": "price_per_unit"
+          },
+          "status": "failed",
+          "result": "entity or field not found",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"batch\", \"field\": \"units\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            14049,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            25643,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"batch\", \"field\": \"price_per_unit\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            14049,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            6555,
+            5678,
+            14832,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"20081.25\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            17,
+            15,
+            15,
+            23,
+            16,
+            13,
+            17,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00081",
+        "group_id": null,
+        "task_id": "test_ood-00081",
+        "split": "test_ood",
+        "family_id": "B",
+        "template_id": "B-B-heldout",
+        "budget": 2,
+        "final_answer": "33",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 45,
+        "prompt_and_tool_tokens": 715,
+        "peak_context_tokens": 394,
+        "elapsed_ms": 6393.449899973348
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00081",
+          "group_id": null,
+          "task_id": "test_ood-00081",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-4e00423f25",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-4e00423f25",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "33",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-4e00423f25\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            19,
+            68,
+            15,
+            15,
+            19,
+            17,
+            18,
+            69,
+            17,
+            20,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"33\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            18,
+            18,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00089",
+        "group_id": null,
+        "task_id": "test_ood-00089",
+        "split": "test_ood",
+        "family_id": "E",
+        "template_id": "E-B-heldout",
+        "budget": 2,
+        "final_answer": "63.25",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 48,
+        "prompt_and_tool_tokens": 758,
+        "peak_context_tokens": 417,
+        "elapsed_ms": 6391.739499988034
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00089",
+          "group_id": null,
+          "task_id": "test_ood-00089",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-32317638a4",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-32317638a4",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "63.25",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-32317638a4\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            18,
+            17,
+            18,
+            16,
+            22,
+            21,
+            18,
+            23,
+            64,
+            19,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"63.25\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            21,
+            18,
+            13,
+            17,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00080",
+        "group_id": null,
+        "task_id": "test_ood-00080",
+        "split": "test_ood",
+        "family_id": "A",
+        "template_id": "A-A-heldout",
+        "budget": 2,
+        "final_answer": "31",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 9,
+        "prompt_and_tool_tokens": 312,
+        "peak_context_tokens": 312,
+        "elapsed_ms": 3637.786699924618
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"31\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            18,
+            16,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00002",
+        "group_id": null,
+        "task_id": "test_ood-00002",
+        "split": "test_ood",
+        "family_id": "C",
+        "template_id": "C-C-heldout",
+        "budget": 2,
+        "final_answer": "1200",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 0.94,
+          "R4": 0.94
+        },
+        "model_generated_tokens": 61,
+        "prompt_and_tool_tokens": 1161,
+        "peak_context_tokens": 462,
+        "elapsed_ms": 7674.369799904525
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00002",
+          "group_id": null,
+          "task_id": "test_ood-00002",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "batch",
+            "field": "quantity"
+          },
+          "normalized_arguments": {
+            "entity": "batch",
+            "field": "quantity"
+          },
+          "status": "failed",
+          "result": "entity or field not found",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00002",
+          "group_id": null,
+          "task_id": "test_ood-00002",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "batch",
+            "field": "price"
+          },
+          "normalized_arguments": {
+            "entity": "batch",
+            "field": "price"
+          },
+          "status": "failed",
+          "result": "entity or field not found",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"batch\", \"field\": \"quantity\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            14049,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            13523,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"batch\", \"field\": \"price\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            14049,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            6555,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"1200\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            17,
+            15,
+            15,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00056",
+        "group_id": null,
+        "task_id": "test_ood-00056",
+        "split": "test_ood",
+        "family_id": "B",
+        "template_id": "B-B-heldout",
+        "budget": 2,
+        "final_answer": "69.25",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 47,
+        "prompt_and_tool_tokens": 715,
+        "peak_context_tokens": 395,
+        "elapsed_ms": 7728.843500139192
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00056",
+          "group_id": null,
+          "task_id": "test_ood-00056",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-8f461f4bda",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-8f461f4bda",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "69.25",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-8f461f4bda\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            23,
+            69,
+            19,
+            21,
+            16,
+            69,
+            19,
+            65,
+            3235,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"69.25\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            21,
+            24,
+            13,
+            17,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00063",
+        "group_id": null,
+        "task_id": "test_ood-00063",
+        "split": "test_ood",
+        "family_id": "D",
+        "template_id": "D-D-heldout",
+        "budget": 2,
+        "final_answer": "2699",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 2,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.16,
+          "R3": -0.06,
+          "R4": -0.06
+        },
+        "model_generated_tokens": 83,
+        "prompt_and_tool_tokens": 1203,
+        "peak_context_tokens": 484,
+        "elapsed_ms": 8976.38150001876
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00063",
+          "group_id": null,
+          "task_id": "test_ood-00063",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-0a0d8a6f7e",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-0a0d8a6f7e",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "47",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00063",
+          "group_id": null,
+          "task_id": "test_ood-00063",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-0a0d8a6f7e",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-0a0d8a6f7e",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "57",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-0a0d8a6f7e\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            15,
+            64,
+            15,
+            67,
+            23,
+            64,
+            21,
+            69,
+            22,
+            68,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-0a0d8a6f7e\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            15,
+            64,
+            15,
+            67,
+            23,
+            64,
+            21,
+            69,
+            22,
+            68,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"2699\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            17,
+            21,
+            24,
+            24,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00016",
+        "group_id": null,
+        "task_id": "test_ood-00016",
+        "split": "test_ood",
+        "family_id": "B",
+        "template_id": "B-B-heldout",
+        "budget": 2,
+        "final_answer": "115.25",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 49,
+        "prompt_and_tool_tokens": 719,
+        "peak_context_tokens": 398,
+        "elapsed_ms": 7726.796899922192
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00016",
+          "group_id": null,
+          "task_id": "test_ood-00016",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-9b957d4702",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-9b957d4702",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "115.25",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-9b957d4702\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            24,
+            65,
+            24,
+            20,
+            22,
+            67,
+            19,
+            22,
+            15,
+            17,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"115.25\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            16,
+            20,
+            13,
+            17,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00093",
+        "group_id": null,
+        "task_id": "test_ood-00093",
+        "split": "test_ood",
+        "family_id": "D",
+        "template_id": "D-D-heldout",
+        "budget": 2,
+        "final_answer": "2208",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 2,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.16,
+          "R3": 0.94,
+          "R4": 0.94
+        },
+        "model_generated_tokens": 81,
+        "prompt_and_tool_tokens": 1197,
+        "peak_context_tokens": 481,
+        "elapsed_ms": 8974.425199907273
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00093",
+          "group_id": null,
+          "task_id": "test_ood-00093",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-3f2eb7e05e",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-3f2eb7e05e",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "48",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00093",
+          "group_id": null,
+          "task_id": "test_ood-00093",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-3f2eb7e05e",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-3f2eb7e05e",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "46",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-3f2eb7e05e\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            18,
+            69,
+            17,
+            3065,
+            22,
+            68,
+            15,
+            20,
+            68,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-3f2eb7e05e\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            18,
+            69,
+            17,
+            3065,
+            22,
+            68,
+            15,
+            20,
+            68,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"2208\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            17,
+            17,
+            15,
+            23,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00038",
+        "group_id": null,
+        "task_id": "test_ood-00038",
+        "split": "test_ood",
+        "family_id": "D",
+        "template_id": "D-D-heldout",
+        "budget": 2,
+        "final_answer": "27443.375",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 2,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.16,
+          "R3": -0.06,
+          "R4": -0.06
+        },
+        "model_generated_tokens": 86,
+        "prompt_and_tool_tokens": 1203,
+        "peak_context_tokens": 486,
+        "elapsed_ms": 8535.087500000373
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00038",
+          "group_id": null,
+          "task_id": "test_ood-00038",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-9306ad7d02",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-9306ad7d02",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "153",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00038",
+          "group_id": null,
+          "task_id": "test_ood-00038",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-9306ad7d02",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-9306ad7d02",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "178.25",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-9306ad7d02\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            24,
+            18,
+            15,
+            21,
+            329,
+            22,
+            67,
+            15,
+            17,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-9306ad7d02\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            24,
+            18,
+            15,
+            21,
+            329,
+            22,
+            67,
+            15,
+            17,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"27443.375\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            17,
+            22,
+            19,
+            19,
+            18,
+            13,
+            18,
+            22,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00044",
+        "group_id": null,
+        "task_id": "test_ood-00044",
+        "split": "test_ood",
+        "family_id": "E",
+        "template_id": "E-B-heldout",
+        "budget": 2,
+        "final_answer": "28",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 44,
+        "prompt_and_tool_tokens": 750,
+        "peak_context_tokens": 411,
+        "elapsed_ms": 6791.585499886423
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00044",
+          "group_id": null,
+          "task_id": "test_ood-00044",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-59ba0d0e2e",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-59ba0d0e2e",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "28",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-59ba0d0e2e\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            20,
+            24,
+            4645,
+            15,
+            67,
+            15,
+            68,
+            17,
+            68,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"28\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            17,
+            23,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00022",
+        "group_id": null,
+        "task_id": "test_ood-00022",
+        "split": "test_ood",
+        "family_id": "C",
+        "template_id": "C-C-heldout",
+        "budget": 2,
+        "final_answer": "1364",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 0.94,
+          "R4": 0.94
+        },
+        "model_generated_tokens": 63,
+        "prompt_and_tool_tokens": 1163,
+        "peak_context_tokens": 464,
+        "elapsed_ms": 8530.834200093523
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00022",
+          "group_id": null,
+          "task_id": "test_ood-00022",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "batch",
+            "field": "quantity"
+          },
+          "normalized_arguments": {
+            "entity": "batch",
+            "field": "quantity"
+          },
+          "status": "failed",
+          "result": "entity or field not found",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00022",
+          "group_id": null,
+          "task_id": "test_ood-00022",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "batch",
+            "field": "price_per_unit"
+          },
+          "normalized_arguments": {
+            "entity": "batch",
+            "field": "price_per_unit"
+          },
+          "status": "failed",
+          "result": "entity or field not found",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"batch\", \"field\": \"quantity\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            14049,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            13523,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"batch\", \"field\": \"price_per_unit\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            14049,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            6555,
+            5678,
+            14832,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"1364\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            18,
+            21,
+            19,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00019",
+        "group_id": null,
+        "task_id": "test_ood-00019",
+        "split": "test_ood",
+        "family_id": "E",
+        "template_id": "E-D-heldout",
+        "budget": 2,
+        "final_answer": "19634.75",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 2,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.16,
+          "R3": -0.06,
+          "R4": -0.06
+        },
+        "model_generated_tokens": 83,
+        "prompt_and_tool_tokens": 1251,
+        "peak_context_tokens": 501,
+        "elapsed_ms": 8528.81809999235
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00019",
+          "group_id": null,
+          "task_id": "test_ood-00019",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-e927f468ba",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-e927f468ba",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "119",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00019",
+          "group_id": null,
+          "task_id": "test_ood-00019",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-e927f468ba",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-e927f468ba",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "164.25",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-e927f468ba\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            5655,
+            24,
+            17,
+            22,
+            69,
+            19,
+            21,
+            23,
+            4645,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-e927f468ba\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            5655,
+            24,
+            17,
+            22,
+            69,
+            19,
+            21,
+            23,
+            4645,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"19634.75\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            24,
+            21,
+            18,
+            19,
+            13,
+            22,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00007",
+        "group_id": null,
+        "task_id": "test_ood-00007",
+        "split": "test_ood",
+        "family_id": "C",
+        "template_id": "C-C-heldout",
+        "budget": 2,
+        "final_answer": "17893.75",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 2,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 2,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.0,
+          "R3": -0.06,
+          "R4": -0.06
+        },
+        "model_generated_tokens": 67,
+        "prompt_and_tool_tokens": 1178,
+        "peak_context_tokens": 469,
+        "elapsed_ms": 8500.150799984112
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00007",
+          "group_id": null,
+          "task_id": "test_ood-00007",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "batch",
+            "field": "units"
+          },
+          "normalized_arguments": {
+            "entity": "batch",
+            "field": "units"
+          },
+          "status": "failed",
+          "result": "entity or field not found",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00007",
+          "group_id": null,
+          "task_id": "test_ood-00007",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "batch",
+            "field": "price_per_unit"
+          },
+          "normalized_arguments": {
+            "entity": "batch",
+            "field": "price_per_unit"
+          },
+          "status": "failed",
+          "result": "entity or field not found",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"batch\", \"field\": \"units\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            14049,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            25643,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"batch\", \"field\": \"price_per_unit\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            14049,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            6555,
+            5678,
+            14832,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"17893.75\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            22,
+            23,
+            24,
+            18,
+            13,
+            22,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00091",
+        "group_id": null,
+        "task_id": "test_ood-00091",
+        "split": "test_ood",
+        "family_id": "B",
+        "template_id": "B-B-heldout",
+        "budget": 2,
+        "final_answer": "43",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 44,
+        "prompt_and_tool_tokens": 712,
+        "peak_context_tokens": 392,
+        "elapsed_ms": 6545.755099970847
+      },
+      "events": [
+        {
+          "run_id": "eval-R1-test_ood-k2",
+          "episode_id": "test_ood-00091",
+          "group_id": null,
+          "task_id": "test_ood-00091",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-47f9a91ff5",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-47f9a91ff5",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "43",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-47f9a91ff5\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            19,
+            22,
+            69,
+            24,
+            64,
+            24,
+            16,
+            542,
+            20,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"43\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            19,
+            18,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00065",
+        "group_id": null,
+        "task_id": "test_ood-00065",
+        "split": "test_ood",
+        "family_id": "A",
+        "template_id": "A-A-heldout",
+        "budget": 2,
+        "final_answer": "180",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 10,
+        "prompt_and_tool_tokens": 314,
+        "peak_context_tokens": 314,
+        "elapsed_ms": 3578.199800103903
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"180\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            23,
+            15,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R1-test_ood-k2",
+        "episode_id": "test_ood-00040",
+        "group_id": null,
+        "task_id": "test_ood-00040",
+        "split": "test_ood",
+        "family_id": "A",
+        "template_id": "A-A-heldout",
+        "budget": 2,
+        "final_answer": "45",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 9,
+        "prompt_and_tool_tokens": 312,
+        "peak_context_tokens": 312,
+        "elapsed_ms": 3577.145100105554
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"45\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            19,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,22 @@
+{
+  "observed_local_time": "2026-11-27T20:10:58-05:00",
+  "observation": "A monitoring command reported 767.7 seconds wall time; training process remained alive and continued. Cause is not established. No training restart or configuration change.",
+  "interpretation": "Recorded wall time can include workstation/tool delays; not an exclusive GPU speed benchmark.",
+  "longest_recorded_R3_episodes_at_check": [
+    {
+      "episode_id": "134",
+      "elapsed_seconds": 831.668536500074,
+      "generated_tokens": 112
+    },
+    {
+      "episode_id": "58",
+      "elapsed_seconds": 30.920129700098187,
+      "generated_tokens": 198
+    },
+    {
+      "episode_id": "85",
+      "elapsed_seconds": 16.686845500022173,
+      "generated_tokens": 103
+    }
+  ]
+}

@@ -2,43 +2,79 @@
 
 [![CPU tests](https://github.com/charliehuo6-blip/llm-tool-use-evaluation/actions/workflows/tests.yml/badge.svg)](https://github.com/charliehuo6-blip/llm-tool-use-evaluation/actions/workflows/tests.yml)
 
-An auditable, local-GPU experiment in tool-use reward design with Qwen2.5-1.5B-Instruct,
-LoRA and TRL GRPO. Built and run on an RTX 3060 Laptop (6 GB), with no paid APIs or cloud compute.
+Auditable local-GPU experiments in tool-use reward design with Qwen2.5-1.5B-Instruct,
+LoRA and TRL GRPO. Built and run on an RTX 3060 Laptop (6 GB), without paid APIs or cloud GPUs.
 
-**v0.1.0: completed exploratory single-seed pilot.** The repository contains working
-training/evaluation CLIs, actual model trajectories, replay audits, six figures and an
-English technical report. The original larger, multi-seed study remains a roadmap.
+**v0.2.0: completed controlled G=8, temperature=1.0 comparison.** R1-R4 each ran 20
+optimizer steps from the same SFT initialization, with real parameter changes and
+independent trajectory/advantage audits. This remains a single-seed local pilot;
+the original larger multi-seed study is a roadmap.
 
-## Result and scope
+## Results on new frozen task cohorts
 
-**No adapter parameters changed in R1, R2, R3, R4.** Optimizer steps ran, but these conditions did not produce effective learning. Their shared checkpoint cannot establish that reward designs are equivalent. See [learning-signal diagnostics](reports/local-pilot-v1/learning_signal.json).
+| Model | ID @2 | ID @8 | OOD @8 | Adversarial @8 | ID calls @8 | ID duplicates @8 |
+|---|---:|---:|---:|---:|---:|---:|
+| M0 | 40.0% | 30.0% | 35.0% | 40.0% | 1.100 | 0.000 |
+| M0-SFT | 65.0% | 70.0% | 65.0% | 50.0% | 0.900 | 0.000 |
+| R1 | 65.0% | 70.0% | 65.0% | 50.0% | 0.900 | 0.000 |
+| R2 | 70.0% | 70.0% | 65.0% | 60.0% | 0.900 | 0.000 |
+| R3 | 70.0% | 70.0% | 65.0% | 60.0% | 0.900 | 0.000 |
+| R4 | 70.0% | 70.0% | 65.0% | 60.0% | 0.900 | 0.000 |
 
-| Condition | ID @2 | ID @8 | OOD @8 | Adversarial @8 | ID calls @8 |
-|---|---:|---:|---:|---:|---:|
-| M0 | 30.0% | 45.0% | 40.0% | 20.0% | 1.10 |
-| M0-SFT | 70.0% | 70.0% | 70.0% | 50.0% | 0.95 |
-| R1 | 70.0% | 70.0% | 70.0% | 50.0% | 0.95 |
-| R2 | 70.0% | 70.0% | 70.0% | 50.0% | 0.95 |
-| R3 | 70.0% | 70.0% | 70.0% | 50.0% | 0.95 |
-| R4 | 70.0% | 70.0% | 70.0% | 50.0% | 0.95 |
+ID and wording-OOD each use 20 tasks; adversarial uses 10. These task IDs are
+disjoint from the v0.1.0 evaluation. Do not treat old/new percentages as paired
+comparisons. All six models were evaluated afresh with the same greedy merged-BF16
+engine: ID K=0,1,2,4,8; OOD/adversarial K=2,8; 160 episodes/model, 960 total.
 
-ID and wording-OOD use 20 tasks each; adversarial uses 10. These small fixed cohorts are
-subsets of the test bank. M0 is the raw base; M0-SFT is the common initialization; R1-R4
-are the four completed GRPO runs. All conditions use the same merged-BF16 greedy
-evaluation engine, with fresh trajectories at each budget.
+R2-R4 each answer one more ID task correctly at K=2 and one more adversarial task
+at K=8 than SFT/R1. ID and OOD accuracy at K=8 and ID call counts are unchanged.
+For R2-R1 and R3-R1, the ID@2 difference is +5 percentage points, with an
+exploratory 95% paired template-cluster interval of [0, 15] points. This small,
+single-run observation does not establish a reliable reward-design advantage.
 
-The experiment contains 160 training rollouts and 960 test episodes: six conditions;
-ID at K=0,1,2,4,8; OOD/adversarial at K=2,8. Each reward condition ran 20 optimizer steps,
-G=2, seed 42. Configuration, source fingerprints, initialization and task cohorts were
-frozen before condition training or test inference. No reward retuning followed test results.
+[Technical report](reports/local-g8-v2/technical-report.pdf) ·
+[Results and figures](reports/local-g8-v2/report.md) ·
+[Paired contrasts](reports/local-g8-v2/paired_contrasts.json) ·
+[Frozen configuration](configs/local-g8-v2.json) ·
+[Design and reproduction](research/g8-comparison.md)
 
-[Technical report (PDF)](reports/local-pilot-v1/technical-report.pdf) ·
-[Results and figures](reports/local-pilot-v1/report.md) ·
-[Paired contrasts](reports/local-pilot-v1/paired_contrasts.json) ·
-[Frozen configuration](configs/local-pilot-v1.json) ·
-[Reproduction guide](research/reproduction.md)
+![New-cohort ID accuracy under tool budgets](reports/local-g8-v2/02-budget-curves.png)
 
-![ID accuracy under tool budgets](reports/local-pilot-v1/02-budget-curves.png)
+## Training evidence and interpretation
+
+| Condition | Groups with reward contrast | Nonzero-gradient steps | Changed LoRA tensors |
+|---|---:|---:|---:|
+| R1 | 8/20 | 20/20 | 224 |
+| R2 | 7/20 | 20/20 | 224 |
+| R3 | 9/20 | 20/20 | 224 |
+| R4 | 8/20 | 20/20 | 224 |
+
+There are 640 sampled training trajectories, not 640 independent tasks: each step
+samples eight responses to one prompt. The four runs share initialization, prompt
+order, seed, optimizer schedule and limits. Gradients can include KL terms after
+the policy changes, so nonzero-gradient counts differ from reward-contrast counts.
+
+No successful duplicate calls occurred in the training traces. R4's additional
+duplicate penalty was inactive, so this run cannot establish its effect. The
+R3/R4 saved adapters and some sampled trajectories differ despite the shared seed;
+the cause is not isolated here. Single-run differences must not be attributed to
+an inactive penalty. Task bootstrap intervals also do not capture same-seed
+numerical/run variability. Raw condition rewards are not comparable capability scores.
+
+[Secondary reward-signal attribution](experiments/local-g8-v2/signal-attribution.json)
+distinguishes advantage magnitude changes from actual changes in sampled reward
+preferences. [Runtime notes](experiments/local-g8-v2/runtime-notes.json) document an
+unexplained delay during R3; wall times are descriptive, not pure GPU benchmarks.
+
+## Preserved earlier experiments
+
+- [v0.1.0 pilot](reports/local-pilot-v1/report.md): G=2 yielded no adapter updates;
+  all original trajectories and the original technical report are retained.
+- [Recovery diagnosis](reports/grpo-recovery-01/report.md): G=8 restored updates;
+  a two-step temperature-1 control changed validation from 49/64 to 51/64. This is
+  development validation, not the test cohort in the table above.
+- [Historical GPU smoke and development](research/local-gpu-smoke.md): earlier
+  successful updates and failed engineering attempts remain available for inspection.
 
 ## Quick start: CPU verification
 
@@ -50,6 +86,7 @@ uv run pytest -q
 uv run ruff check .
 uv run ruff format --check .
 uv run python scripts/check_release.py
+uv run python scripts/check_release.py --config configs/local-g8-v2.json --runs experiments/local-g8-v2 --report reports/local-g8-v2
 ```
 
 The release audit checks frozen source hashes, every held-out episode by deterministic
@@ -62,7 +99,7 @@ Generate a fresh synthetic task bank, run a scripted environment demonstration, 
 ```sh
 uv run python -m tooluse.generate_data --output data/generated/new-pilot
 uv run python -m tooluse.demo --output experiments/local/demo.json
-uv run python -m tooluse.report --runs experiments/local-pilot-v1 --config configs/local-pilot-v1.json --output reports/reproduced
+uv run python -m tooluse.report --runs experiments/local-g8-v2 --config configs/local-g8-v2.json --output reports/reproduced
 ```
 
 Outputs refuse overwrites. Choose a new path when rerunning. The demonstration is scripted,
@@ -70,7 +107,7 @@ not an LLM result. The standard-library-only environment has no Torch dependency
 
 ## GPU reproduction
 
-Follow [the complete commands](research/reproduction.md) for a separate GPU environment,
+Follow [the G=8 design and commands](research/g8-comparison.md) and [GPU setup](research/reproduction.md) for a separate GPU environment,
 the pinned public base model, common SFT warm-up, experiment freeze, four GRPO conditions
 and evaluation. Local training uses no Hub networking after downloading the base once.
 Base weights and adapter binaries are excluded from Git; their fingerprints and regeneration
@@ -112,7 +149,8 @@ lookups on all 13. SFT selection used validation; test tasks were held back unti
 One seed, 20 GRPO steps, small cohorts and few wording templates limit inference. OOD means
 held-out wording, not unseen domains/compositions. Calculator-free SFT targets favor mental
 arithmetic. Template-cluster bootstrap intervals describe limited task uncertainty, not
-training-seed uncertainty; identical unchanged checkpoints yield degenerate comparisons.
+training-seed uncertainty. The unchanged v0.1.0 checkpoints cannot identify reward effects;
+v0.2.0 has real updates but still only one run per condition.
 Timings come from an interactively used workstation and are not exclusive-GPU benchmarks.
 No evidence here establishes reward hacking or general efficiency improvements.
 
@@ -129,7 +167,6 @@ Original code and synthetic data: Apache-2.0. Upstream model and dependency lice
 their own; no base weights are redistributed. See [third-party attribution](THIRD_PARTY.md)
 and [CITATION.cff](CITATION.cff).
 
-The public release uses normalized local paths in engineering logs and verification commands;
-see [publication paths](experiments/README.md#publication-paths). Recorded experiment outputs,
-source fingerprints and numerical results are unchanged. The release commit identifies this
-publication snapshot.
+Local filesystem prefixes in engineering logs and verification commands are normalized;
+see [publication paths](experiments/README.md#publication-paths). Experimental measurements
+and historical source fingerprints are retained.

@@ -1,0 +1,3 @@
+Matplotlib is building the font cache; this may take a moment.
+Could not save font_manager cache [Errno 13] Permission denied: '<user-cache>/matplotlib/fontlist-v3.11.0.json.matplotlib-lock'
+Report and six figures generated from audited model logs.

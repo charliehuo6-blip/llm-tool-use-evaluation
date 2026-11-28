@@ -226,7 +226,8 @@ def main():
     all_groups = sum(r["groups"] for r in learning_signal)
     text += (
         f"\n{zero_groups}/{all_groups} sampled groups had identical terminal rewards within "
-        "the group. With G=2, equal returns give zero relative reward advantages. "
+        f"the group. With G={config['training']['group_size']}, equal returns give zero "
+        "relative reward advantages. "
         "The saved diagnostics also distinguish identical text from different text with "
         "equal rewards; see learning_signal.json.\n"
     )

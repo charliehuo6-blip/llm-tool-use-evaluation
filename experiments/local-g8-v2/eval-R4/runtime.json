@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "condition": "R4",
+  "base_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "adapter_sha256": "378f4e251e3f88e1f45fe44ec5e8760076bd011ffd69626fe5b4eedc3f8af959",
+  "checkpoint_sha256": "135ee4e7be23ec4d93e5dd9f419732703ed263a609b7c38dbe1e69d22fb9e1a0",
+  "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.1",
+    "peft": "0.22.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "elapsed_seconds": 306.06078300019726,
+  "peak_allocated_mib": 3103.53369140625
+}

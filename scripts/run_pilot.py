@@ -30,7 +30,7 @@ def main():
                 [
                     sys.executable,
                     "-m",
-                    "tooluse.train",
+                    config.get("training_entrypoint", "tooluse.train"),
                     "--config",
                     str(args.config),
                     "--condition",
@@ -46,7 +46,11 @@ def main():
                 [
                     sys.executable,
                     "-m",
-                    "tooluse.training_audit",
+                    (
+                        "tooluse.learning_signal"
+                        if "diagnostic_source_sha256" in config
+                        else "tooluse.training_audit"
+                    ),
                     str(run),
                     "--output",
                     str(run / "independent_replay.json"),

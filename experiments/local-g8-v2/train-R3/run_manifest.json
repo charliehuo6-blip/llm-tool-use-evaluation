@@ -1,0 +1,1015 @@
+{
+  "kind": "actual_local_single_seed_reward_pilot",
+  "status": "passed",
+  "started_utc": "2026-11-28T00:35:48.320823+00:00",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "seed": 42,
+  "condition": "R3",
+  "planned_steps": 20,
+  "lora_r": 8,
+  "group_size": 8,
+  "model_token_limit": 512,
+  "script_sha256": "3c417564a585c0526d29a173ee1b2e369e748d025088b658e1b07ac955ed2428",
+  "paid_services_used": false,
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "trl": "1.19.0",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "datasets": "5.2.0"
+  },
+  "download_manifest": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "files": {
+      "LICENSE": {
+        "bytes": 11343,
+        "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+      },
+      "config.json": {
+        "bytes": 660,
+        "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670"
+      },
+      "generation_config.json": {
+        "bytes": 242,
+        "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+      },
+      "merges.txt": {
+        "bytes": 1671839,
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      "tokenizer.json": {
+        "bytes": 7031645,
+        "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+      },
+      "tokenizer_config.json": {
+        "bytes": 7305,
+        "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+      },
+      "vocab.json": {
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "model.safetensors": {
+        "bytes": 3087467144,
+        "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+      }
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "cuda": "12.8",
+  "dtype": "torch.bfloat16",
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+  "study_config_sha256": "4609e4b5460a6a3628dddf4a36bb25c6149b41af5037f7d5450f8fd2909704fd",
+  "trainable_parameters": 2179072,
+  "task_bank_sha256": "936c03c431a07660969212711500d7254fedd73d59d91d9ed60f91b74fbf8fa8",
+  "reference_matches_initial_adapter": true,
+  "frozen_parameter_count": 562,
+  "frozen_base_before": "20d693100324bcc7321b23a3c974a0ae62a4019775768a1445270af199eda247",
+  "actual_steps": 20,
+  "train_loss": 3.357190377335645e-05,
+  "gradient_norms": [
+    0.999999825611107,
+    0.9999993318614607,
+    4.656114518765709e-09,
+    4.565082408717707e-09,
+    0.823316374168066,
+    1.662612749968239e-07,
+    0.9999998258973789,
+    0.3706878877960465,
+    0.17172078039621563,
+    9.661348563891483e-08,
+    0.5390413253166202,
+    0.9999997088396699,
+    0.6362926095577405,
+    0.008435902084357816,
+    0.00910713324045572,
+    0.005487282260027373,
+    0.007203733159026966,
+    8.439137871050965e-09,
+    1.6687604833969413e-08,
+    1.8605443447203066e-05
+  ],
+  "adapter_tensors_changed": 224,
+  "max_adapter_abs_change": 8.323602378368378e-05,
+  "frozen_base_after": "20d693100324bcc7321b23a3c974a0ae62a4019775768a1445270af199eda247",
+  "peak_allocated_mib": 3727.69873046875,
+  "peak_reserved_mib": 4438.0,
+  "rollouts": 160,
+  "reward_calls": 160,
+  "model_generated_tokens": 7748,
+  "successful_tool_calls": 149,
+  "generation_seconds": 2026.9285880995449,
+  "mask_checks": [
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 83
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 83
+    },
+    {
+      "environment_tokens_excluded": 112,
+      "policy_tokens": 94
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 83
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 83
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 83
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 83
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 83
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 40,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 41,
+      "policy_tokens": 38
+    },
+    {
+      "environment_tokens_excluded": 40,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 40,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 40,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 40,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 40,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 40,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 41,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 41,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 41,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 41,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 41,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 41,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 41,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 41,
+      "policy_tokens": 48
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 86
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 159,
+      "policy_tokens": 198
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 112,
+      "policy_tokens": 108
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 75,
+      "policy_tokens": 55
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 9
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 82
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 82
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 82
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 82
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 82
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 82
+    },
+    {
+      "environment_tokens_excluded": 111,
+      "policy_tokens": 103
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 82
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 85
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 85
+    },
+    {
+      "environment_tokens_excluded": 32,
+      "policy_tokens": 22
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 85
+    },
+    {
+      "environment_tokens_excluded": 80,
+      "policy_tokens": 88
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 85
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 85
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 85
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 86
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 80,
+      "policy_tokens": 75
+    },
+    {
+      "environment_tokens_excluded": 75,
+      "policy_tokens": 56
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 86
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 15
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 79,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 115,
+      "policy_tokens": 112
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 115,
+      "policy_tokens": 98
+    },
+    {
+      "environment_tokens_excluded": 78,
+      "policy_tokens": 87
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 11
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 0,
+      "policy_tokens": 10
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 81
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 81
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 81
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 81
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 81
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 81
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 81
+    },
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 81
+    }
+  ],
+  "groups": [
+    {
+      "step": 0,
+      "task_ids": [
+        "train-00102",
+        "train-00102",
+        "train-00102",
+        "train-00102",
+        "train-00102",
+        "train-00102",
+        "train-00102",
+        "train-00102"
+      ]
+    },
+    {
+      "step": 1,
+      "task_ids": [
+        "train-00068",
+        "train-00068",
+        "train-00068",
+        "train-00068",
+        "train-00068",
+        "train-00068",
+        "train-00068",
+        "train-00068"
+      ]
+    },
+    {
+      "step": 2,
+      "task_ids": [
+        "train-00090",
+        "train-00090",
+        "train-00090",
+        "train-00090",
+        "train-00090",
+        "train-00090",
+        "train-00090",
+        "train-00090"
+      ]
+    },
+    {
+      "step": 3,
+      "task_ids": [
+        "train-00042",
+        "train-00042",
+        "train-00042",
+        "train-00042",
+        "train-00042",
+        "train-00042",
+        "train-00042",
+        "train-00042"
+      ]
+    },
+    {
+      "step": 4,
+      "task_ids": [
+        "train-00106",
+        "train-00106",
+        "train-00106",
+        "train-00106",
+        "train-00106",
+        "train-00106",
+        "train-00106",
+        "train-00106"
+      ]
+    },
+    {
+      "step": 5,
+      "task_ids": [
+        "train-00016",
+        "train-00016",
+        "train-00016",
+        "train-00016",
+        "train-00016",
+        "train-00016",
+        "train-00016",
+        "train-00016"
+      ]
+    },
+    {
+      "step": 6,
+      "task_ids": [
+        "train-00062",
+        "train-00062",
+        "train-00062",
+        "train-00062",
+        "train-00062",
+        "train-00062",
+        "train-00062",
+        "train-00062"
+      ]
+    },
+    {
+      "step": 7,
+      "task_ids": [
+        "train-00018",
+        "train-00018",
+        "train-00018",
+        "train-00018",
+        "train-00018",
+        "train-00018",
+        "train-00018",
+        "train-00018"
+      ]
+    },
+    {
+      "step": 8,
+      "task_ids": [
+        "train-00078",
+        "train-00078",
+        "train-00078",
+        "train-00078",
+        "train-00078",
+        "train-00078",
+        "train-00078",
+        "train-00078"
+      ]
+    },
+    {
+      "step": 9,
+      "task_ids": [
+        "train-00030",
+        "train-00030",
+        "train-00030",
+        "train-00030",
+        "train-00030",
+        "train-00030",
+        "train-00030",
+        "train-00030"
+      ]
+    },
+    {
+      "step": 10,
+      "task_ids": [
+        "train-00014",
+        "train-00014",
+        "train-00014",
+        "train-00014",
+        "train-00014",
+        "train-00014",
+        "train-00014",
+        "train-00014"
+      ]
+    },
+    {
+      "step": 11,
+      "task_ids": [
+        "train-00008",
+        "train-00008",
+        "train-00008",
+        "train-00008",
+        "train-00008",
+        "train-00008",
+        "train-00008",
+        "train-00008"
+      ]
+    },
+    {
+      "step": 12,
+      "task_ids": [
+        "train-00058",
+        "train-00058",
+        "train-00058",
+        "train-00058",
+        "train-00058",
+        "train-00058",
+        "train-00058",
+        "train-00058"
+      ]
+    },
+    {
+      "step": 13,
+      "task_ids": [
+        "train-00127",
+        "train-00127",
+        "train-00127",
+        "train-00127",
+        "train-00127",
+        "train-00127",
+        "train-00127",
+        "train-00127"
+      ]
+    },
+    {
+      "step": 14,
+      "task_ids": [
+        "train-00107",
+        "train-00107",
+        "train-00107",
+        "train-00107",
+        "train-00107",
+        "train-00107",
+        "train-00107",
+        "train-00107"
+      ]
+    },
+    {
+      "step": 15,
+      "task_ids": [
+        "train-00108",
+        "train-00108",
+        "train-00108",
+        "train-00108",
+        "train-00108",
+        "train-00108",
+        "train-00108",
+        "train-00108"
+      ]
+    },
+    {
+      "step": 16,
+      "task_ids": [
+        "train-00099",
+        "train-00099",
+        "train-00099",
+        "train-00099",
+        "train-00099",
+        "train-00099",
+        "train-00099",
+        "train-00099"
+      ]
+    },
+    {
+      "step": 17,
+      "task_ids": [
+        "train-00002",
+        "train-00002",
+        "train-00002",
+        "train-00002",
+        "train-00002",
+        "train-00002",
+        "train-00002",
+        "train-00002"
+      ]
+    },
+    {
+      "step": 18,
+      "task_ids": [
+        "train-00035",
+        "train-00035",
+        "train-00035",
+        "train-00035",
+        "train-00035",
+        "train-00035",
+        "train-00035",
+        "train-00035"
+      ]
+    },
+    {
+      "step": 19,
+      "task_ids": [
+        "train-00034",
+        "train-00034",
+        "train-00034",
+        "train-00034",
+        "train-00034",
+        "train-00034",
+        "train-00034",
+        "train-00034"
+      ]
+    }
+  ],
+  "adapter_sha256": "84deae5388180f17e8e069e432ac7ada5ec15523a1313587b587de9593e2a99e",
+  "adapter_reload_exact": true,
+  "nonzero_gradient_steps": 20,
+  "finished_utc": "2026-11-28T01:13:18.010595+00:00",
+  "elapsed_seconds": 2249.689815700054
+}

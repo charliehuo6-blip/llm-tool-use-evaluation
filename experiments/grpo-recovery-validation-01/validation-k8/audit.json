@@ -1,0 +1,8 @@
+{
+  "expected": 64,
+  "observed": 64,
+  "missing": 0,
+  "complete": true,
+  "kind": "model_evaluation",
+  "event_replay_passed": true
+}

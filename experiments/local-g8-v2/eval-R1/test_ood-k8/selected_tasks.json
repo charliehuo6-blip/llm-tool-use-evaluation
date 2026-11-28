@@ -1,0 +1,726 @@
+[
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 0,
+    "distractor_type": "similar_entity",
+    "domain": "synthetic_payroll",
+    "family_id": "E",
+    "ground_truth": "1155",
+    "operands": [
+      "21",
+      "55"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-b42ca7ba51",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-b42ca7ba51",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "Find hours and rate for emp-b42ca7ba51, then return their product. Record emp-b42ca7ba51-other is unrelated to this request.",
+    "split": "test_ood",
+    "task_id": "test_ood-00014",
+    "template_id": "E-D-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-b42ca7ba51": {
+        "department": "synthetic",
+        "hours": "21",
+        "rate": "55"
+      },
+      "emp-b42ca7ba51-other": {
+        "hours": "24",
+        "rate": "59"
+      }
+    },
+    "world_id": "b42ca7ba516b14feb2dc95a5"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "A",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "A",
+    "ground_truth": "111",
+    "operands": [
+      "104",
+      "111"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Return the maximum of 104 and 111.",
+    "split": "test_ood",
+    "task_id": "test_ood-00045",
+    "template_id": "A-A-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-994dfa7f92": {
+        "department": "synthetic",
+        "hours": "104",
+        "rate": "111.25"
+      },
+      "emp-994dfa7f92-other": {
+        "hours": "107",
+        "rate": "115"
+      }
+    },
+    "world_id": "994dfa7f92695c61a66f6950"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "D",
+    "ground_truth": "10670.00",
+    "operands": [
+      "88",
+      "121"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-fdd8f09e23",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-fdd8f09e23",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "Find hours and rate for emp-fdd8f09e23, then return their product.",
+    "split": "test_ood",
+    "task_id": "test_ood-00088",
+    "template_id": "D-D-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-fdd8f09e23": {
+        "department": "synthetic",
+        "hours": "88",
+        "rate": "121.25"
+      },
+      "emp-fdd8f09e23-other": {
+        "hours": "91",
+        "rate": "125"
+      }
+    },
+    "world_id": "fdd8f09e23b3ceb52e9e010b"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "C",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "C",
+    "ground_truth": "19633.75",
+    "operands": [
+      "139",
+      "141.25"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "A batch contains 139 units at 141.25 each. Give the total.",
+    "split": "test_ood",
+    "task_id": "test_ood-00027",
+    "template_id": "C-C-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-f828ca6e9e": {
+        "department": "synthetic",
+        "hours": "139",
+        "rate": "141.25"
+      },
+      "emp-f828ca6e9e-other": {
+        "hours": "142",
+        "rate": "145"
+      }
+    },
+    "world_id": "f828ca6e9e1eabbcd8d237fb"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "B",
+    "ground_truth": "33",
+    "operands": [
+      "48",
+      "33"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-4e00423f25",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "For emp-4e00423f25, retrieve the value stored in rate.",
+    "split": "test_ood",
+    "task_id": "test_ood-00081",
+    "template_id": "B-B-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-4e00423f25": {
+        "department": "synthetic",
+        "hours": "48",
+        "rate": "33"
+      },
+      "emp-4e00423f25-other": {
+        "hours": "51",
+        "rate": "37"
+      }
+    },
+    "world_id": "4e00423f25494a0450589222"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 1,
+    "distractor_type": "similar_entity",
+    "domain": "synthetic_payroll",
+    "family_id": "E",
+    "ground_truth": "63.25",
+    "operands": [
+      "111",
+      "63"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-32317638a4",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "For emp-32317638a4, retrieve the value stored in rate. Record emp-32317638a4-other is unrelated to this request.",
+    "split": "test_ood",
+    "task_id": "test_ood-00089",
+    "template_id": "E-B-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-32317638a4": {
+        "department": "synthetic",
+        "hours": "111",
+        "rate": "63.25"
+      },
+      "emp-32317638a4-other": {
+        "hours": "114",
+        "rate": "67"
+      }
+    },
+    "world_id": "32317638a443ab522237c2d0"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "A",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "A",
+    "ground_truth": "31",
+    "operands": [
+      "22",
+      "31"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Return the maximum of 22 and 31.",
+    "split": "test_ood",
+    "task_id": "test_ood-00080",
+    "template_id": "A-A-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-b29e5078a9": {
+        "department": "synthetic",
+        "hours": "22",
+        "rate": "31"
+      },
+      "emp-b29e5078a9-other": {
+        "hours": "25",
+        "rate": "35"
+      }
+    },
+    "world_id": "b29e5078a932be74e398a016"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "C",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "C",
+    "ground_truth": "1200",
+    "operands": [
+      "40",
+      "30"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "A batch contains 40 units at 30 each. Give the total.",
+    "split": "test_ood",
+    "task_id": "test_ood-00002",
+    "template_id": "C-C-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-fe36176cda": {
+        "department": "synthetic",
+        "hours": "40",
+        "rate": "30"
+      },
+      "emp-fe36176cda-other": {
+        "hours": "43",
+        "rate": "34"
+      }
+    },
+    "world_id": "fe36176cdadca42b6ccf7bc6"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "B",
+    "ground_truth": "69.25",
+    "operands": [
+      "76",
+      "69"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-8f461f4bda",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "For emp-8f461f4bda, retrieve the value stored in rate.",
+    "split": "test_ood",
+    "task_id": "test_ood-00056",
+    "template_id": "B-B-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-8f461f4bda": {
+        "department": "synthetic",
+        "hours": "76",
+        "rate": "69.25"
+      },
+      "emp-8f461f4bda-other": {
+        "hours": "79",
+        "rate": "73"
+      }
+    },
+    "world_id": "8f461f4bdad7ddaf9ffdf045"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "D",
+    "ground_truth": "2679",
+    "operands": [
+      "47",
+      "57"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-0a0d8a6f7e",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-0a0d8a6f7e",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "Find hours and rate for emp-0a0d8a6f7e, then return their product.",
+    "split": "test_ood",
+    "task_id": "test_ood-00063",
+    "template_id": "D-D-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-0a0d8a6f7e": {
+        "department": "synthetic",
+        "hours": "47",
+        "rate": "57"
+      },
+      "emp-0a0d8a6f7e-other": {
+        "hours": "50",
+        "rate": "61"
+      }
+    },
+    "world_id": "0a0d8a6f7e4d0e637c0725c7"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "B",
+    "ground_truth": "115.25",
+    "operands": [
+      "79",
+      "115"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-9b957d4702",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "For emp-9b957d4702, retrieve the value stored in rate.",
+    "split": "test_ood",
+    "task_id": "test_ood-00016",
+    "template_id": "B-B-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-9b957d4702": {
+        "department": "synthetic",
+        "hours": "79",
+        "rate": "115.25"
+      },
+      "emp-9b957d4702-other": {
+        "hours": "82",
+        "rate": "119"
+      }
+    },
+    "world_id": "9b957d470231cdb375ec3b0d"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "D",
+    "ground_truth": "2208",
+    "operands": [
+      "48",
+      "46"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-3f2eb7e05e",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-3f2eb7e05e",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "Find hours and rate for emp-3f2eb7e05e, then return their product.",
+    "split": "test_ood",
+    "task_id": "test_ood-00093",
+    "template_id": "D-D-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-3f2eb7e05e": {
+        "department": "synthetic",
+        "hours": "48",
+        "rate": "46"
+      },
+      "emp-3f2eb7e05e-other": {
+        "hours": "51",
+        "rate": "50"
+      }
+    },
+    "world_id": "3f2eb7e05e04e0db19e05852"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "D",
+    "ground_truth": "27272.25",
+    "operands": [
+      "153",
+      "178"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-9306ad7d02",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-9306ad7d02",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "Find hours and rate for emp-9306ad7d02, then return their product.",
+    "split": "test_ood",
+    "task_id": "test_ood-00038",
+    "template_id": "D-D-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-9306ad7d02": {
+        "department": "synthetic",
+        "hours": "153",
+        "rate": "178.25"
+      },
+      "emp-9306ad7d02-other": {
+        "hours": "156",
+        "rate": "182"
+      }
+    },
+    "world_id": "9306ad7d02ca82ea2ea21738"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 0,
+    "distractor_type": "similar_entity",
+    "domain": "synthetic_payroll",
+    "family_id": "E",
+    "ground_truth": "28",
+    "operands": [
+      "14",
+      "28"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-59ba0d0e2e",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "For emp-59ba0d0e2e, retrieve the value stored in rate. Record emp-59ba0d0e2e-other is unrelated to this request.",
+    "split": "test_ood",
+    "task_id": "test_ood-00044",
+    "template_id": "E-B-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-59ba0d0e2e": {
+        "department": "synthetic",
+        "hours": "14",
+        "rate": "28"
+      },
+      "emp-59ba0d0e2e-other": {
+        "hours": "17",
+        "rate": "32"
+      }
+    },
+    "world_id": "59ba0d0e2e52a7a41506c2f3"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "C",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "C",
+    "ground_truth": "1364",
+    "operands": [
+      "44",
+      "31"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "A batch contains 44 units at 31 each. Give the total.",
+    "split": "test_ood",
+    "task_id": "test_ood-00022",
+    "template_id": "C-C-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-e0654bdddc": {
+        "department": "synthetic",
+        "hours": "44",
+        "rate": "31"
+      },
+      "emp-e0654bdddc-other": {
+        "hours": "47",
+        "rate": "35"
+      }
+    },
+    "world_id": "e0654bdddcae49f9676b4c0e"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 1,
+    "distractor_type": "similar_entity",
+    "domain": "synthetic_payroll",
+    "family_id": "E",
+    "ground_truth": "19545.75",
+    "operands": [
+      "119",
+      "164"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-e927f468ba",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-e927f468ba",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "Find hours and rate for emp-e927f468ba, then return their product. Record emp-e927f468ba-other is unrelated to this request.",
+    "split": "test_ood",
+    "task_id": "test_ood-00019",
+    "template_id": "E-D-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-e927f468ba": {
+        "department": "synthetic",
+        "hours": "119",
+        "rate": "164.25"
+      },
+      "emp-e927f468ba-other": {
+        "hours": "122",
+        "rate": "168"
+      }
+    },
+    "world_id": "e927f468baba984317c074d6"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "C",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "C",
+    "ground_truth": "17801.25",
+    "operands": [
+      "141",
+      "126.25"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "A batch contains 141 units at 126.25 each. Give the total.",
+    "split": "test_ood",
+    "task_id": "test_ood-00007",
+    "template_id": "C-C-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-0a34885068": {
+        "department": "synthetic",
+        "hours": "141",
+        "rate": "126.25"
+      },
+      "emp-0a34885068-other": {
+        "hours": "144",
+        "rate": "130"
+      }
+    },
+    "world_id": "0a34885068f56576c6c2b33e"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "B",
+    "ground_truth": "43",
+    "operands": [
+      "45",
+      "43"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-47f9a91ff5",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "For emp-47f9a91ff5, retrieve the value stored in rate.",
+    "split": "test_ood",
+    "task_id": "test_ood-00091",
+    "template_id": "B-B-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-47f9a91ff5": {
+        "department": "synthetic",
+        "hours": "45",
+        "rate": "43"
+      },
+      "emp-47f9a91ff5-other": {
+        "hours": "48",
+        "rate": "47"
+      }
+    },
+    "world_id": "47f9a91ff56f5c4b0715c4cf"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "A",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "A",
+    "ground_truth": "180",
+    "operands": [
+      "180",
+      "110"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Return the maximum of 180 and 110.",
+    "split": "test_ood",
+    "task_id": "test_ood-00065",
+    "template_id": "A-A-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-aac48d0127": {
+        "department": "synthetic",
+        "hours": "180",
+        "rate": "110.25"
+      },
+      "emp-aac48d0127-other": {
+        "hours": "183",
+        "rate": "114"
+      }
+    },
+    "world_id": "aac48d0127e7bce7906dbf0a"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "A",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "A",
+    "ground_truth": "45",
+    "operands": [
+      "45",
+      "30"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Return the maximum of 45 and 30.",
+    "split": "test_ood",
+    "task_id": "test_ood-00040",
+    "template_id": "A-A-heldout",
+    "tolerance": "0",
+    "world": {
+      "emp-646a9a2244": {
+        "department": "synthetic",
+        "hours": "45",
+        "rate": "30"
+      },
+      "emp-646a9a2244-other": {
+        "hours": "48",
+        "rate": "34"
+      }
+    },
+    "world_id": "646a9a2244c71e1dcfcbf2e5"
+  }
+]
