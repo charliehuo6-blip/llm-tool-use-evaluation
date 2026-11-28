@@ -1,0 +1,34 @@
+{
+  "kind": "synthetic_fixture_portability_check",
+  "status": "passed",
+  "python": "3.13.2",
+  "torch_installed": false,
+  "transformers_installed": false,
+  "dependency_installation": "local wheel, no dependencies, offline",
+  "working_directory": "outside repository",
+  "source_sha256": "8f5efff7c332eb420e6d1bc2334697d9ca235196ac4d433e6d9071673aa9724a",
+  "result": {
+    "schema_version": 1,
+    "group_count": 3,
+    "findings": {
+      "NO_REWARD_CONTRAST": 1,
+      "NO_PARAMETER_CHANGE": 2,
+      "GRADIENT_WITHOUT_UPDATE": 1
+    },
+    "informative_groups": 2,
+    "interpretation": {
+      "NO_REWARD_CONTRAST": "All sampled returns match. This group's normalized reward advantages are zero. Inspect correctness/reward diversity before increasing training length.",
+      "NO_PARAMETER_CHANGE": "The reported maximum parameter delta is zero; no measured change at that observation scope.",
+      "GRADIENT_WITHOUT_UPDATE": "A gradient was recorded but parameters did not change. Check optimizer membership, step execution, learning rate, skipped steps and precision."
+    },
+    "limitations": [
+      "Self-reported telemetry does not verify model execution or provenance.",
+      "Reward contrast is necessary for this normalized reward term, not sufficient for an update.",
+      "KL, auxiliary terms, optimizer state and weight decay can also affect updates.",
+      "No update or capability conclusion is inferred from scalar loss.",
+      "Expected advantages assume per-group sample std plus 1e-4; other GRPO variants differ.",
+      "Advantage comparison checks the complete group multiset, not sample alignment."
+    ],
+    "evidence_source": "external self-reported telemetry; not independently replayed"
+  }
+}

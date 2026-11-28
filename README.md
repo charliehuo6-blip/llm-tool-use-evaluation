@@ -2,10 +2,59 @@
 
 [![CPU tests](https://github.com/charliehuo6-blip/llm-tool-use-evaluation/actions/workflows/tests.yml/badge.svg)](https://github.com/charliehuo6-blip/llm-tool-use-evaluation/actions/workflows/tests.yml)
 
-Auditable local-GPU experiments in tool-use reward design with Qwen2.5-1.5B-Instruct,
-LoRA and TRL GRPO. Built and run on an RTX 3060 Laptop (6 GB), without paid APIs or cloud GPUs.
+A research engineering case study: **a GRPO job can finish without changing its
+adapter. How do you detect that, locate the missing signal, and verify a recovery?**
 
-**v0.2.0: completed controlled G=8, temperature=1.0 comparison.** R1-R4 each ran 20
+Actual Qwen2.5-1.5B / LoRA / TRL experiments on an RTX 3060 Laptop (6 GB), with
+independent trace audits and no paid APIs or cloud GPUs. Includes a small CPU-only
+[GRPO Doctor](research/grpo-doctor.md) utility for recorded group telemetry.
+
+## Start with the failure and its evidence
+
+| Observation | Original G=2 runs | G=8, temperature 1.0 runs |
+|---|---:|---:|
+| Groups with different sampled rewards | 0/80 | 32/80 |
+| Nonzero-gradient steps | 0/80 | 80/80 |
+| Changed adapter tensors per run | 0 | 224 |
+
+Four reward conditions, 20 steps each. Gradients can include KL terms, so 80
+nonzero gradients do not mean 80 reward-informative groups. These sequential
+training runs do not isolate sampling size from the evolving policy.
+
+Read the [technical case study](research/diagnostic-case-study.md), then verify
+the old and new R1 records yourself (CPU only, after `uv sync --locked`):
+
+```sh
+uv run python -m tooluse.grpo_doctor --run experiments/local-pilot-v1/train-R1 --summary
+uv run python -m tooluse.grpo_doctor --run experiments/local-g8-v2/train-R1 --summary
+```
+
+The [portable JSONL contract](research/grpo-doctor.md#bring-your-own-telemetry)
+also accepts external telemetry. Missing measurements remain unknown. This is an
+experimental inspector; no external adoption or production-readiness is claimed.
+
+```mermaid
+flowchart LR
+    A[Per-prompt rewards] --> B[Actual advantages]
+    B --> C[Policy token mask and gradients]
+    C --> D[Parameter changes]
+    D --> E[Held-out behavior]
+```
+
+Each arrow needs its own evidence. A low loss, a saved checkpoint, or a completed
+optimizer loop alone is not proof of useful learning. See the
+[technical walkthrough](research/technical-walkthrough.md).
+TRL already logs reward variance and zero-variance fractions. The contribution here
+is the inspectable debugging/replay workflow, not a novel detection metric.
+
+**Fixed-policy follow-up:** on 10 train prompts and three sampling seeds, nested
+G=2/4/8 prefixes exposed R1 reward contrast in 3/30, 5/30 and 8/30 blocks. Generated
+tokens per informative block increased from 852 to about 1269. Larger G exposed
+more contrast in this sample, at a higher measured token cost; it is not established
+as an optimal training setting. [Results, figure and limitations](reports/diagnostic-case-study/sampling-results.md).
+All 248 trajectories passed replay, and model parameters stayed unchanged as intended.
+
+**Published v0.2.0 comparison:** R1-R4 each ran 20
 optimizer steps from the same SFT initialization, with real parameter changes and
 independent trajectory/advantage audits. This remains a single-seed local pilot;
 the original larger multi-seed study is a roadmap.
@@ -87,6 +136,7 @@ uv run ruff check .
 uv run ruff format --check .
 uv run python scripts/check_release.py
 uv run python scripts/check_release.py --config configs/local-g8-v2.json --runs experiments/local-g8-v2 --report reports/local-g8-v2
+uv run python scripts/check_diagnostic_case.py
 ```
 
 The release audit checks frozen source hashes, every held-out episode by deterministic

@@ -1,0 +1,3 @@
+{"schema_version":1,"run_id":"synthetic-schema-demo","group_id":"no-reward-signal","rewards":[1,1],"gradient_norm":0.0,"max_parameter_delta":0.0,"generated_tokens":[40,42]}
+{"schema_version":1,"run_id":"synthetic-schema-demo","group_id":"gradient-without-update","rewards":[0,1],"gradient_norm":0.8,"max_parameter_delta":0.0}
+{"schema_version":1,"run_id":"synthetic-schema-demo","group_id":"zero-loss-with-update","rewards":[0,1],"loss":0.0,"gradient_norm":0.8,"max_parameter_delta":0.001}

@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "run_id": "train-R1",
+      "group_id": "0",
+      "size": 8,
+      "reward_contrast": true,
+      "expected_advantages": [
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        -2.474173932086831,
+        0.35345341886954723
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.999999825611107,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "1",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.005508528659505493,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "2",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 3.2217526658272784e-09,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "3",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 2.7655335952594424e-09,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "4",
+      "size": 8,
+      "reward_contrast": true,
+      "expected_advantages": [
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        -2.474173932086831,
+        0.35345341886954723
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.8325151914147583,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "5",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 1.0419831243237568e-07,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "6",
+      "size": 8,
+      "reward_contrast": true,
+      "expected_advantages": [
+        0.5399450833980923,
+        0.5399450833980923,
+        0.5399450833980923,
+        -1.6198352501942768,
+        0.5399450833980923,
+        0.5399450833980923,
+        0.5399450833980923,
+        -1.6198352501942768
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.999999819944933,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "7",
+      "size": 8,
+      "reward_contrast": true,
+      "expected_advantages": [
+        -1.2073814405913603,
+        0.7244288643548162,
+        0.7244288643548162,
+        0.7244288643548162,
+        0.7244288643548162,
+        -1.2073814405913603,
+        0.7244288643548162,
+        -1.2073814405913603
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.3749215291433193,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "8",
+      "size": 8,
+      "reward_contrast": true,
+      "expected_advantages": [
+        2.474173932086831,
+        -0.35345341886954723,
+        -0.35345341886954723,
+        -0.35345341886954723,
+        -0.35345341886954723,
+        -0.35345341886954723,
+        -0.35345341886954723,
+        -0.35345341886954723
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.12871133391390943,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "9",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 9.455294991993196e-08,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "10",
+      "size": 8,
+      "reward_contrast": true,
+      "expected_advantages": [
+        0.35345341886954723,
+        0.35345341886954723,
+        -2.474173932086831,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.9999994497629912,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "11",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.0033993743461378048,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "12",
+      "size": 8,
+      "reward_contrast": true,
+      "expected_advantages": [
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        0.35345341886954723,
+        -2.474173932086831,
+        0.35345341886954723
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.32306898640861753,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "13",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.0169108699363518,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "14",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.0030296985937451025,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "15",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.0030967919707524756,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "16",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.0016773746113212878,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "17",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 9.355571801422375e-09,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "18",
+      "size": 8,
+      "reward_contrast": false,
+      "expected_advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 1.0845821861024893e-08,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "NO_REWARD_CONTRAST",
+        "GRADIENT_WITHOUT_REWARD_CONTRAST",
+        "UPDATE_NOT_MEASURED"
+      ]
+    },
+    {
+      "run_id": "train-R1",
+      "group_id": "19",
+      "size": 8,
+      "reward_contrast": true,
+      "expected_advantages": [
+        -1.6198352501942768,
+        0.5399450833980923,
+        0.5399450833980923,
+        0.5399450833980923,
+        0.5399450833980923,
+        -1.6198352501942768,
+        0.5399450833980923,
+        0.5399450833980923
+      ],
+      "actual_advantages_match": true,
+      "gradient_norm": 0.5634103805754234,
+      "max_parameter_delta": null,
+      "generated_tokens": null,
+      "findings": [
+        "UPDATE_NOT_MEASURED"
+      ]
+    }
+  ],
+  "group_count": 20,
+  "findings": {
+    "UPDATE_NOT_MEASURED": 20,
+    "NO_REWARD_CONTRAST": 12,
+    "GRADIENT_WITHOUT_REWARD_CONTRAST": 12
+  },
+  "informative_groups": 8,
+  "interpretation": {
+    "UPDATE_NOT_MEASURED": "Parameter change is unknown. Compare the same trainable tensors immediately before and after an optimizer step.",
+    "NO_REWARD_CONTRAST": "All sampled returns match. This group's normalized reward advantages are zero. Inspect correctness/reward diversity before increasing training length.",
+    "GRADIENT_WITHOUT_REWARD_CONTRAST": "A gradient exists despite equal rewards. KL or other terms may contribute; do not label this reward-driven learning."
+  },
+  "limitations": [
+    "Self-reported telemetry does not verify model execution or provenance.",
+    "Reward contrast is necessary for this normalized reward term, not sufficient for an update.",
+    "KL, auxiliary terms, optimizer state and weight decay can also affect updates.",
+    "No update or capability conclusion is inferred from scalar loss.",
+    "Expected advantages assume per-group sample std plus 1e-4; other GRPO variants differ.",
+    "Advantage comparison checks the complete group multiset, not sample alignment."
+  ],
+  "evidence_source": "repository event/reward/group/token-mask replay",
+  "run_evidence": {
+    "condition": "R1",
+    "changed_adapter_tensors": 224,
+    "max_adapter_abs_change": 7.714319508522749e-05,
+    "nonzero_gradient_steps": 20,
+    "adapter_reload_exact": true,
+    "frozen_weights_unchanged": true,
+    "actual_advantages_verified": true,
+    "parameter_measurement_scope": "start versus end of run, not individual steps"
+  }
+}

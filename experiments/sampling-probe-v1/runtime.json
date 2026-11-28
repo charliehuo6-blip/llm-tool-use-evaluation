@@ -1,0 +1,268 @@
+{
+  "kind": "fixed_policy_sampling_probe_v1",
+  "status": "completed",
+  "config_sha256": "e454a11228bfa4c51c35eadcd0e52cca7fb40b1a7ccb7a46c0d2bad07e46b9cb",
+  "blocks": [
+    {
+      "task_id": "train-00070",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "0",
+      "effective_seed": 2655451242,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00070",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "1",
+      "effective_seed": 2094852190,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00070",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "2",
+      "effective_seed": 2473378684,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00015",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "3",
+      "effective_seed": 3111817925,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00015",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "4",
+      "effective_seed": 1856228632,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00015",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "5",
+      "effective_seed": 1047486858,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00116",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "6",
+      "effective_seed": 983051586,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00116",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "7",
+      "effective_seed": 226244373,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00116",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "8",
+      "effective_seed": 1843161868,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00121",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "9",
+      "effective_seed": 3312454612,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00121",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "10",
+      "effective_seed": 142557617,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00121",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "11",
+      "effective_seed": 1845606037,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00017",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "12",
+      "effective_seed": 2946097638,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00017",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "13",
+      "effective_seed": 1595413625,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00017",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "14",
+      "effective_seed": 933756074,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00002",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "15",
+      "effective_seed": 1191639787,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00002",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "16",
+      "effective_seed": 1606340802,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00002",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "17",
+      "effective_seed": 808282130,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00103",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "18",
+      "effective_seed": 2308462048,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00103",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "19",
+      "effective_seed": 2258938629,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00103",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "20",
+      "effective_seed": 241028604,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00063",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "21",
+      "effective_seed": 132816229,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00063",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "22",
+      "effective_seed": 1247212425,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00063",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "23",
+      "effective_seed": 1094411852,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00064",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "24",
+      "effective_seed": 676760702,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00064",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "25",
+      "effective_seed": 1557065832,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00064",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "26",
+      "effective_seed": 2868035189,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00059",
+      "sampling_seed": 42,
+      "repeat": false,
+      "group_id": "27",
+      "effective_seed": 796529333,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00059",
+      "sampling_seed": 123,
+      "repeat": false,
+      "group_id": "28",
+      "effective_seed": 3354366499,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00059",
+      "sampling_seed": 2027,
+      "repeat": false,
+      "group_id": "29",
+      "effective_seed": 1658666511,
+      "episodes": 8
+    },
+    {
+      "task_id": "train-00070",
+      "sampling_seed": 42,
+      "repeat": true,
+      "group_id": "30",
+      "effective_seed": 2655451242,
+      "episodes": 8
+    }
+  ],
+  "parameter_hash_before": "9b8f137af33f232e37010206cd5b9935a5feaa15dc394ed2772793236322785e",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "peft": "0.22.0",
+    "trl": "1.19.0",
+    "transformers": "5.24.1"
+  },
+  "model_training_performed": false,
+  "paid_services_used": false,
+  "parameter_hash_after": "9b8f137af33f232e37010206cd5b9935a5feaa15dc394ed2772793236322785e",
+  "peak_allocated_mib": 3027.208984375,
+  "elapsed_seconds": 1874.9719605999999
+}

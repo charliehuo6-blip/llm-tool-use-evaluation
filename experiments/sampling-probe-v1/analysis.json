@@ -1,0 +1,5461 @@
+{
+  "kind": "audited_fixed_policy_sampling_probe",
+  "episodes_replayed": 248,
+  "unique_tasks": 10,
+  "family_counts": {
+    "A": 2,
+    "B": 2,
+    "C": 2,
+    "D": 2,
+    "E": 2
+  },
+  "same_seed_repeat_token_identical": true,
+  "parameters_unchanged": true,
+  "summaries": [
+    {
+      "condition": "R1",
+      "group_size": 2,
+      "informative_blocks": 3,
+      "total_blocks": 30,
+      "generated_tokens": 2556,
+      "tokens_per_informative_block": 852.0,
+      "by_seed": {
+        "42": 1,
+        "123": 1,
+        "2027": 1
+      }
+    },
+    {
+      "condition": "R1",
+      "group_size": 4,
+      "informative_blocks": 5,
+      "total_blocks": 30,
+      "generated_tokens": 5095,
+      "tokens_per_informative_block": 1019.0,
+      "by_seed": {
+        "42": 2,
+        "123": 2,
+        "2027": 1
+      }
+    },
+    {
+      "condition": "R1",
+      "group_size": 8,
+      "informative_blocks": 8,
+      "total_blocks": 30,
+      "generated_tokens": 10150,
+      "tokens_per_informative_block": 1268.75,
+      "by_seed": {
+        "42": 3,
+        "123": 3,
+        "2027": 2
+      }
+    },
+    {
+      "condition": "R2",
+      "group_size": 2,
+      "informative_blocks": 4,
+      "total_blocks": 30,
+      "generated_tokens": 2556,
+      "tokens_per_informative_block": 639.0,
+      "by_seed": {
+        "42": 1,
+        "123": 2,
+        "2027": 1
+      }
+    },
+    {
+      "condition": "R2",
+      "group_size": 4,
+      "informative_blocks": 5,
+      "total_blocks": 30,
+      "generated_tokens": 5095,
+      "tokens_per_informative_block": 1019.0,
+      "by_seed": {
+        "42": 2,
+        "123": 2,
+        "2027": 1
+      }
+    },
+    {
+      "condition": "R2",
+      "group_size": 8,
+      "informative_blocks": 8,
+      "total_blocks": 30,
+      "generated_tokens": 10150,
+      "tokens_per_informative_block": 1268.75,
+      "by_seed": {
+        "42": 3,
+        "123": 3,
+        "2027": 2
+      }
+    },
+    {
+      "condition": "R3",
+      "group_size": 2,
+      "informative_blocks": 4,
+      "total_blocks": 30,
+      "generated_tokens": 2556,
+      "tokens_per_informative_block": 639.0,
+      "by_seed": {
+        "42": 1,
+        "123": 2,
+        "2027": 1
+      }
+    },
+    {
+      "condition": "R3",
+      "group_size": 4,
+      "informative_blocks": 5,
+      "total_blocks": 30,
+      "generated_tokens": 5095,
+      "tokens_per_informative_block": 1019.0,
+      "by_seed": {
+        "42": 2,
+        "123": 2,
+        "2027": 1
+      }
+    },
+    {
+      "condition": "R3",
+      "group_size": 8,
+      "informative_blocks": 8,
+      "total_blocks": 30,
+      "generated_tokens": 10150,
+      "tokens_per_informative_block": 1268.75,
+      "by_seed": {
+        "42": 3,
+        "123": 3,
+        "2027": 2
+      }
+    },
+    {
+      "condition": "R4",
+      "group_size": 2,
+      "informative_blocks": 4,
+      "total_blocks": 30,
+      "generated_tokens": 2556,
+      "tokens_per_informative_block": 639.0,
+      "by_seed": {
+        "42": 1,
+        "123": 2,
+        "2027": 1
+      }
+    },
+    {
+      "condition": "R4",
+      "group_size": 4,
+      "informative_blocks": 5,
+      "total_blocks": 30,
+      "generated_tokens": 5095,
+      "tokens_per_informative_block": 1019.0,
+      "by_seed": {
+        "42": 2,
+        "123": 2,
+        "2027": 1
+      }
+    },
+    {
+      "condition": "R4",
+      "group_size": 8,
+      "informative_blocks": 8,
+      "total_blocks": 30,
+      "generated_tokens": 10150,
+      "tokens_per_informative_block": 1268.75,
+      "by_seed": {
+        "42": 3,
+        "123": 3,
+        "2027": 2
+      }
+    }
+  ],
+  "groups": [
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 18
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 36
+    },
+    {
+      "task_id": "train-00070",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 72
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 20
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 40
+    },
+    {
+      "task_id": "train-00015",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 80
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "tokens": 190
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 386
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        1.08,
+        1.08,
+        0.0,
+        1.08
+      ],
+      "tokens": 190
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.08,
+        1.08,
+        0.0,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 386
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.97,
+        0.97,
+        -0.03,
+        0.97
+      ],
+      "tokens": 190
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.97,
+        0.97,
+        -0.03,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 386
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.97,
+        0.97,
+        -0.03,
+        0.97
+      ],
+      "tokens": 190
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.97,
+        0.97,
+        -0.03,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 386
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 196
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "tokens": 383
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 196
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        0.0,
+        1.08
+      ],
+      "tokens": 383
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 196
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        -0.03,
+        0.97
+      ],
+      "tokens": 383
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 196
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        -0.03,
+        0.97
+      ],
+      "tokens": 383
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 196
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 392
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 196
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 392
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 196
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 392
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 98
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 196
+    },
+    {
+      "task_id": "train-00116",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 392
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 90
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 180
+    },
+    {
+      "task_id": "train-00121",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 360
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 30
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 60
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 120
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 30
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 60
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 120
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 30
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 60
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 120
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 30
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 60
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 120
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 30
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 60
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 120
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 30
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 60
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 120
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 30
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 60
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 120
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 30
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 60
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 120
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 39
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 69
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 129
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 39
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 69
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 129
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 39
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 69
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 129
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 39
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 69
+    },
+    {
+      "task_id": "train-00017",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 129
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 22
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 44
+    },
+    {
+      "task_id": "train-00002",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 632
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 632
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 632
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 632
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 632
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 632
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 632
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 632
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 634
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        0.0,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 634
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        -0.06,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 634
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 158
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 316
+    },
+    {
+      "task_id": "train-00103",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        -0.06,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 634
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 154
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 308
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "tokens": 616
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16
+      ],
+      "tokens": 154
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 308
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        0.08
+      ],
+      "tokens": 616
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 154
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 308
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        -0.03
+      ],
+      "tokens": 616
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 154
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 308
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        -0.03
+      ],
+      "tokens": 616
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        0.0
+      ],
+      "tokens": 157
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 311
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 592
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        0.08
+      ],
+      "tokens": 157
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        0.08,
+        1.16,
+        1.16
+      ],
+      "tokens": 311
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        0.08,
+        1.16,
+        1.16,
+        0.08,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 592
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.03
+      ],
+      "tokens": 157
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.03,
+        0.94,
+        0.94
+      ],
+      "tokens": 311
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.03,
+        0.94,
+        0.94,
+        -0.03,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 592
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.03
+      ],
+      "tokens": 157
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.03,
+        0.94,
+        0.94
+      ],
+      "tokens": 311
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.03,
+        0.94,
+        0.94,
+        -0.03,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 592
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 154
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 308
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 616
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16
+      ],
+      "tokens": 154
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 308
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "tokens": 616
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 154
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 308
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 616
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94
+      ],
+      "tokens": 154
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 308
+    },
+    {
+      "task_id": "train-00063",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94,
+        0.94
+      ],
+      "tokens": 616
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08,
+        1.08
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97
+      ],
+      "tokens": 88
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 176
+    },
+    {
+      "task_id": "train-00064",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": false,
+      "rewards": [
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97,
+        0.97
+      ],
+      "tokens": 352
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        0.0
+      ],
+      "tokens": 171
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 341
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 682
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        0.16
+      ],
+      "tokens": 171
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        0.16,
+        0.16,
+        0.16
+      ],
+      "tokens": 341
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        0.16,
+        0.16,
+        0.16,
+        0.16,
+        1.16,
+        0.16,
+        0.16
+      ],
+      "tokens": 682
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06
+      ],
+      "tokens": 171
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06,
+        -0.06,
+        -0.06
+      ],
+      "tokens": 341
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06,
+        -0.06,
+        -0.06,
+        -0.06,
+        0.94,
+        -0.06,
+        -0.06
+      ],
+      "tokens": 682
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06
+      ],
+      "tokens": 171
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06,
+        -0.06,
+        -0.06
+      ],
+      "tokens": 341
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 42,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06,
+        -0.06,
+        -0.06,
+        -0.06,
+        0.94,
+        -0.06,
+        -0.06
+      ],
+      "tokens": 682
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": false,
+      "rewards": [
+        0.0,
+        0.0
+      ],
+      "tokens": 169
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "tokens": 339
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "tokens": 679
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        0.08,
+        0.16
+      ],
+      "tokens": 169
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.08,
+        0.16,
+        1.16,
+        0.08
+      ],
+      "tokens": 339
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.08,
+        0.16,
+        1.16,
+        0.08,
+        1.16,
+        0.16,
+        1.16,
+        0.16
+      ],
+      "tokens": 679
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        -0.03,
+        -0.06
+      ],
+      "tokens": 169
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        -0.03,
+        -0.06,
+        0.94,
+        -0.03
+      ],
+      "tokens": 339
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        -0.03,
+        -0.06,
+        0.94,
+        -0.03,
+        0.94,
+        -0.06,
+        0.94,
+        -0.06
+      ],
+      "tokens": 679
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        -0.03,
+        -0.06
+      ],
+      "tokens": 169
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        -0.03,
+        -0.06,
+        0.94,
+        -0.03
+      ],
+      "tokens": 339
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 123,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        -0.03,
+        -0.06,
+        0.94,
+        -0.03,
+        0.94,
+        -0.06,
+        0.94,
+        -0.06
+      ],
+      "tokens": 679
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        0.0
+      ],
+      "tokens": 170
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 341
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R1",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tokens": 681
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        0.16
+      ],
+      "tokens": 170
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        0.16,
+        0.08,
+        0.16
+      ],
+      "tokens": 341
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R2",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        1.16,
+        0.16,
+        0.08,
+        0.16,
+        0.16,
+        0.16,
+        0.16,
+        0.16
+      ],
+      "tokens": 681
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06
+      ],
+      "tokens": 170
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06,
+        -0.03,
+        -0.06
+      ],
+      "tokens": 341
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R3",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06,
+        -0.03,
+        -0.06,
+        -0.06,
+        -0.06,
+        -0.06,
+        -0.06
+      ],
+      "tokens": 681
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 2,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06
+      ],
+      "tokens": 170
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 4,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06,
+        -0.03,
+        -0.06
+      ],
+      "tokens": 341
+    },
+    {
+      "task_id": "train-00059",
+      "seed": 2027,
+      "condition": "R4",
+      "group_size": 8,
+      "contrast": true,
+      "rewards": [
+        0.94,
+        -0.06,
+        -0.03,
+        -0.06,
+        -0.06,
+        -0.06,
+        -0.06,
+        -0.06
+      ],
+      "tokens": 681
+    }
+  ],
+  "limitations": [
+    "Nested prefixes share samples; 30 blocks are not 30 independent tasks.",
+    "Monotonic contrast with G is built into nested prefixes; magnitude is descriptive.",
+    "No gradients or optimizer steps measured; contrast is not proof of an update.",
+    "One repeat check cannot explain cross-run R3/R4 variability.",
+    "Training tasks seen by SFT; not a held-out capability benchmark."
+  ]
+}

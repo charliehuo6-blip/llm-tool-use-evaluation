@@ -1,0 +1,407 @@
+{
+  "kind": "fixed_policy_sampling_probe_v1",
+  "created_utc": "2026-11-28T03:16:13.039081+00:00",
+  "model_path": "../../work/models/Qwen2.5-1.5B-Instruct/989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "initial_adapter": "experiments/development-sft-02/adapter",
+  "adapter_sha256": "62e2c0dc0ff18ade1cb1faeded6867ed2db5768a6d41c83630048fba5fe97bb3",
+  "base_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "data_path": "data/generated/pilot-baseline",
+  "tasks": [
+    {
+      "answer_type": "decimal",
+      "base_family": "A",
+      "difficulty": 0,
+      "distractor_type": null,
+      "domain": "synthetic_payroll",
+      "family_id": "A",
+      "ground_truth": "46",
+      "operands": [
+        "46",
+        "24"
+      ],
+      "oracle_lookups": [],
+      "oracle_min_lookups": 0,
+      "question": "Which value is larger, 46 or 24? Return the value.",
+      "split": "train",
+      "task_id": "train-00070",
+      "template_id": "A-A-id",
+      "tolerance": "0",
+      "world": {
+        "emp-756344039f": {
+          "department": "synthetic",
+          "hours": "46",
+          "rate": "24"
+        },
+        "emp-756344039f-other": {
+          "hours": "49",
+          "rate": "28"
+        }
+      },
+      "world_id": "756344039fb94c961ae363f0"
+    },
+    {
+      "answer_type": "decimal",
+      "base_family": "A",
+      "difficulty": 1,
+      "distractor_type": null,
+      "domain": "synthetic_payroll",
+      "family_id": "A",
+      "ground_truth": "145",
+      "operands": [
+        "145",
+        "128"
+      ],
+      "oracle_lookups": [],
+      "oracle_min_lookups": 0,
+      "question": "Which value is larger, 145 or 128? Return the value.",
+      "split": "train",
+      "task_id": "train-00015",
+      "template_id": "A-A-id",
+      "tolerance": "0",
+      "world": {
+        "emp-80dda747c8": {
+          "department": "synthetic",
+          "hours": "145",
+          "rate": "128.25"
+        },
+        "emp-80dda747c8-other": {
+          "hours": "148",
+          "rate": "132"
+        }
+      },
+      "world_id": "80dda747c8507d4524156416"
+    },
+    {
+      "answer_type": "decimal",
+      "base_family": "B",
+      "difficulty": 1,
+      "distractor_type": null,
+      "domain": "synthetic_payroll",
+      "family_id": "B",
+      "ground_truth": "171.25",
+      "operands": [
+        "64",
+        "171"
+      ],
+      "oracle_lookups": [
+        {
+          "entity": "emp-186c69c9f0",
+          "field": "rate"
+        }
+      ],
+      "oracle_min_lookups": 1,
+      "question": "What is the rate for emp-186c69c9f0?",
+      "split": "train",
+      "task_id": "train-00116",
+      "template_id": "B-B-id",
+      "tolerance": "0",
+      "world": {
+        "emp-186c69c9f0": {
+          "department": "synthetic",
+          "hours": "64",
+          "rate": "171.25"
+        },
+        "emp-186c69c9f0-other": {
+          "hours": "67",
+          "rate": "175"
+        }
+      },
+      "world_id": "186c69c9f00e4103ca53a051"
+    },
+    {
+      "answer_type": "decimal",
+      "base_family": "B",
+      "difficulty": 0,
+      "distractor_type": null,
+      "domain": "synthetic_payroll",
+      "family_id": "B",
+      "ground_truth": "40",
+      "operands": [
+        "58",
+        "40"
+      ],
+      "oracle_lookups": [
+        {
+          "entity": "emp-7d0d3e7257",
+          "field": "rate"
+        }
+      ],
+      "oracle_min_lookups": 1,
+      "question": "What is the rate for emp-7d0d3e7257?",
+      "split": "train",
+      "task_id": "train-00121",
+      "template_id": "B-B-id",
+      "tolerance": "0",
+      "world": {
+        "emp-7d0d3e7257": {
+          "department": "synthetic",
+          "hours": "58",
+          "rate": "40"
+        },
+        "emp-7d0d3e7257-other": {
+          "hours": "61",
+          "rate": "44"
+        }
+      },
+      "world_id": "7d0d3e725799f67aa8f99d61"
+    },
+    {
+      "answer_type": "decimal",
+      "base_family": "C",
+      "difficulty": 1,
+      "distractor_type": null,
+      "domain": "synthetic_payroll",
+      "family_id": "C",
+      "ground_truth": "12201.75",
+      "operands": [
+        "187",
+        "65.25"
+      ],
+      "oracle_lookups": [],
+      "oracle_min_lookups": 0,
+      "question": "Compute 187 multiplied by 65.25.",
+      "split": "train",
+      "task_id": "train-00017",
+      "template_id": "C-C-id",
+      "tolerance": "0",
+      "world": {
+        "emp-6c421e0263": {
+          "department": "synthetic",
+          "hours": "187",
+          "rate": "65.25"
+        },
+        "emp-6c421e0263-other": {
+          "hours": "190",
+          "rate": "69"
+        }
+      },
+      "world_id": "6c421e02639d6fe11eb9871d"
+    },
+    {
+      "answer_type": "decimal",
+      "base_family": "C",
+      "difficulty": 0,
+      "distractor_type": null,
+      "domain": "synthetic_payroll",
+      "family_id": "C",
+      "ground_truth": "2160",
+      "operands": [
+        "54",
+        "40"
+      ],
+      "oracle_lookups": [],
+      "oracle_min_lookups": 0,
+      "question": "Compute 54 multiplied by 40.",
+      "split": "train",
+      "task_id": "train-00002",
+      "template_id": "C-C-id",
+      "tolerance": "0",
+      "world": {
+        "emp-2ead1259c6": {
+          "department": "synthetic",
+          "hours": "54",
+          "rate": "40"
+        },
+        "emp-2ead1259c6-other": {
+          "hours": "57",
+          "rate": "44"
+        }
+      },
+      "world_id": "2ead1259c660c11f8be5c29e"
+    },
+    {
+      "answer_type": "decimal",
+      "base_family": "D",
+      "difficulty": 0,
+      "distractor_type": null,
+      "domain": "synthetic_payroll",
+      "family_id": "D",
+      "ground_truth": "1152",
+      "operands": [
+        "24",
+        "48"
+      ],
+      "oracle_lookups": [
+        {
+          "entity": "emp-c79eef8202",
+          "field": "hours"
+        },
+        {
+          "entity": "emp-c79eef8202",
+          "field": "rate"
+        }
+      ],
+      "oracle_min_lookups": 2,
+      "question": "What is weekly pay for emp-c79eef8202 (hours times rate)?",
+      "split": "train",
+      "task_id": "train-00103",
+      "template_id": "D-D-id",
+      "tolerance": "0",
+      "world": {
+        "emp-c79eef8202": {
+          "department": "synthetic",
+          "hours": "24",
+          "rate": "48"
+        },
+        "emp-c79eef8202-other": {
+          "hours": "27",
+          "rate": "52"
+        }
+      },
+      "world_id": "c79eef8202bca1b97aed6d6d"
+    },
+    {
+      "answer_type": "decimal",
+      "base_family": "D",
+      "difficulty": 0,
+      "distractor_type": null,
+      "domain": "synthetic_payroll",
+      "family_id": "D",
+      "ground_truth": "1176",
+      "operands": [
+        "42",
+        "28"
+      ],
+      "oracle_lookups": [
+        {
+          "entity": "emp-1ca4fdc82a",
+          "field": "hours"
+        },
+        {
+          "entity": "emp-1ca4fdc82a",
+          "field": "rate"
+        }
+      ],
+      "oracle_min_lookups": 2,
+      "question": "What is weekly pay for emp-1ca4fdc82a (hours times rate)?",
+      "split": "train",
+      "task_id": "train-00063",
+      "template_id": "D-D-id",
+      "tolerance": "0",
+      "world": {
+        "emp-1ca4fdc82a": {
+          "department": "synthetic",
+          "hours": "42",
+          "rate": "28"
+        },
+        "emp-1ca4fdc82a-other": {
+          "hours": "45",
+          "rate": "32"
+        }
+      },
+      "world_id": "1ca4fdc82ae39ddc173af348"
+    },
+    {
+      "answer_type": "decimal",
+      "base_family": "B",
+      "difficulty": 0,
+      "distractor_type": "similar_entity",
+      "domain": "synthetic_payroll",
+      "family_id": "E",
+      "ground_truth": "55",
+      "operands": [
+        "29",
+        "55"
+      ],
+      "oracle_lookups": [
+        {
+          "entity": "emp-e288a1f128",
+          "field": "rate"
+        }
+      ],
+      "oracle_min_lookups": 1,
+      "question": "What is the rate for emp-e288a1f128? Record emp-e288a1f128-other is unrelated to this request.",
+      "split": "train",
+      "task_id": "train-00064",
+      "template_id": "E-B-id",
+      "tolerance": "0",
+      "world": {
+        "emp-e288a1f128": {
+          "department": "synthetic",
+          "hours": "29",
+          "rate": "55"
+        },
+        "emp-e288a1f128-other": {
+          "hours": "32",
+          "rate": "59"
+        }
+      },
+      "world_id": "e288a1f128b7794cb4df3a22"
+    },
+    {
+      "answer_type": "decimal",
+      "base_family": "D",
+      "difficulty": 1,
+      "distractor_type": "similar_entity",
+      "domain": "synthetic_payroll",
+      "family_id": "E",
+      "ground_truth": "17031.25",
+      "operands": [
+        "109",
+        "156"
+      ],
+      "oracle_lookups": [
+        {
+          "entity": "emp-00e1624ebe",
+          "field": "hours"
+        },
+        {
+          "entity": "emp-00e1624ebe",
+          "field": "rate"
+        }
+      ],
+      "oracle_min_lookups": 2,
+      "question": "What is weekly pay for emp-00e1624ebe (hours times rate)? Record emp-00e1624ebe-other is unrelated to this request.",
+      "split": "train",
+      "task_id": "train-00059",
+      "template_id": "E-D-id",
+      "tolerance": "0",
+      "world": {
+        "emp-00e1624ebe": {
+          "department": "synthetic",
+          "hours": "109",
+          "rate": "156.25"
+        },
+        "emp-00e1624ebe-other": {
+          "hours": "112",
+          "rate": "160"
+        }
+      },
+      "world_id": "00e1624ebe9c0b52e810de57"
+    }
+  ],
+  "task_digest": "7152a6f1e905695fa25b3eac0f7b583333ded9eb41a308081caa4821efe6b29d",
+  "sampling_seeds": [
+    42,
+    123,
+    2027
+  ],
+  "samples": 8,
+  "prefixes": [
+    2,
+    4,
+    8
+  ],
+  "temperature": 1.0,
+  "model_tokens": 512,
+  "sources": {
+    "src/tooluse/train.py": "3c417564a585c0526d29a173ee1b2e369e748d025088b658e1b07ac955ed2428",
+    "src/tooluse/prepare.py": "3c98b0749cd4a5f371abf2456f6d37657f1a09c1df478781d59d7cc2308febac",
+    "src/tooluse/environment.py": "3d55597afb070985db33791ba8d6b5a1d01b2ea4da285cdc350c6992c93c9ff6",
+    "src/tooluse/tools.py": "530d5da5dda1c32bfdd33dbbbef2653896d0fd81e2f5b0d896a4beb19e3ede67",
+    "src/tooluse/qwen_protocol.py": "be431ffe715e69ff165f64e0d671dae3765b2a1e25459f9076294344360eab31",
+    "src/tooluse/rewards.py": "7be61b44fef81934db770a3b6e9b43f41501296342800e184387dfe628b63634",
+    "src/tooluse/scoring.py": "00fe318cef124513ddbf6ae7caf8fc144b71119af507b8c95da004f714c391be",
+    "src/tooluse/audit.py": "ce861f972adcdeea5e2dce96d35ba20f63ce685f544f2eb891663621004c8ed6",
+    "src/tooluse/diagnose_grpo.py": "94743483f8e9cf8e6f752601b8aefd9024112e2523c803c5b4e98c12c40c661b",
+    "scripts/run_pilot.py": "56fc2f9a632a7a89ed75fd28a1f230191e96091bac18505b917883d9d0a3cf5b",
+    "src/tooluse/sampling_probe.py": "12f49e018652f22acbcd25e2846b74d326a7f7c187aa0a2237e8caff74d24a36"
+  },
+  "repeat_control": {
+    "task_id": "train-00070",
+    "sampling_seed": 42
+  },
+  "primary": "R1 within-prompt reward contrast in nested G=2/4/8 prefixes",
+  "secondary": "R2-R4 reward contrast; tokens; same-seed first-block repeat",
+  "limits": "10 train tasks, 3 sampling seeds, fixed SFT policy; no optimizer; no test scores"
+}
