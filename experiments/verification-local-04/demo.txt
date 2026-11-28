@@ -1,0 +1,52 @@
+[
+  {
+    "run_id": "scripted-demo",
+    "episode_id": "0",
+    "group_id": null,
+    "task_id": "validation-00001",
+    "split": "validation",
+    "family_id": "B",
+    "template_id": "B-B-id",
+    "budget": 8,
+    "final_answer": "52",
+    "correct": 1,
+    "termination_reason": "final_answer",
+    "charged_calls": 1,
+    "successful_calls": 1,
+    "duplicate_calls": 0,
+    "valid_calls": 1,
+    "denied_calls": 0,
+    "parse_errors": 0,
+    "rewards": {
+      "R1": 1.0,
+      "R2": 1.08,
+      "R3": 0.97,
+      "R4": 0.97
+    }
+  },
+  {
+    "run_id": "scripted-demo",
+    "episode_id": "7",
+    "group_id": null,
+    "task_id": "validation-00001",
+    "split": "validation",
+    "family_id": "B",
+    "template_id": "B-B-id",
+    "budget": 8,
+    "final_answer": "52",
+    "correct": 1,
+    "termination_reason": "final_answer",
+    "charged_calls": 8,
+    "successful_calls": 8,
+    "duplicate_calls": 7,
+    "valid_calls": 8,
+    "denied_calls": 0,
+    "parse_errors": 0,
+    "rewards": {
+      "R1": 1.0,
+      "R2": 1.64,
+      "R3": 0.76,
+      "R4": 0.41
+    }
+  }
+]

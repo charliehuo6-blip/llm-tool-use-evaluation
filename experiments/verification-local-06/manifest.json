@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "python": "3.13.2",
+  "project_version": "0.1.0",
+  "checks": [
+    {
+      "name": "tests",
+      "returncode": 0,
+      "elapsed_seconds": 3.8978716998826712,
+      "command": [
+        "<check-env>\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ]
+    },
+    {
+      "name": "lint",
+      "returncode": 0,
+      "elapsed_seconds": 0.7882574999239296,
+      "command": [
+        "<check-env>\\Scripts\\ruff.exe",
+        "check",
+        "."
+      ]
+    },
+    {
+      "name": "format",
+      "returncode": 0,
+      "elapsed_seconds": 0.07742389990016818,
+      "command": [
+        "<check-env>\\Scripts\\ruff.exe",
+        "format",
+        "--check",
+        "."
+      ]
+    },
+    {
+      "name": "release-audit",
+      "returncode": 0,
+      "elapsed_seconds": 0.4629503001924604,
+      "command": [
+        "<check-env>\\Scripts\\python.exe",
+        "scripts/check_release.py"
+      ]
+    },
+    {
+      "name": "build",
+      "returncode": 0,
+      "elapsed_seconds": 8.29083720012568,
+      "command": [
+        "../../work/dev-env/Scripts/uv.exe",
+        "build",
+        "--offline",
+        "--cache-dir",
+        "../../work/uv-cache"
+      ]
+    }
+  ]
+}

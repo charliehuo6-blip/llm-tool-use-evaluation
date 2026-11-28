@@ -1,0 +1,1865 @@
+{
+  "kind": "model_evaluation",
+  "condition": "R3",
+  "training_seed": 42,
+  "evaluation_seed": 42,
+  "budget": 1,
+  "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+  "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+  "checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+  "dataset_sha256": "c62daf788cf262f1152c3cd51635c338163ba9618fd7c1ca278edc3fb36a5238",
+  "run_id": "eval-R3-test_id-k1",
+  "split": "test_id",
+  "episodes": [
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00001",
+        "group_id": null,
+        "task_id": "test_id-00001",
+        "split": "test_id",
+        "family_id": "B",
+        "template_id": "B-B-id",
+        "budget": 1,
+        "final_answer": "45",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 44,
+        "prompt_and_tool_tokens": 721,
+        "peak_context_tokens": 404,
+        "elapsed_ms": 2574.9415000900626
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00001",
+          "group_id": null,
+          "task_id": "test_id-00001",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-43e52cde3c",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-43e52cde3c",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "45",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-43e52cde3c\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            19,
+            18,
+            68,
+            20,
+            17,
+            66,
+            450,
+            18,
+            66,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"45\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            19,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00084",
+        "group_id": null,
+        "task_id": "test_id-00084",
+        "split": "test_id",
+        "family_id": "E",
+        "template_id": "E-B-id",
+        "budget": 1,
+        "final_answer": "29",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 44,
+        "prompt_and_tool_tokens": 759,
+        "peak_context_tokens": 423,
+        "elapsed_ms": 2574.179300107062
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00084",
+          "group_id": null,
+          "task_id": "test_id-00084",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-372d41ee47",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-372d41ee47",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "29",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-372d41ee47\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            18,
+            22,
+            17,
+            67,
+            19,
+            16,
+            2127,
+            19,
+            22,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"29\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            17,
+            24,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00095",
+        "group_id": null,
+        "task_id": "test_id-00095",
+        "split": "test_id",
+        "family_id": "A",
+        "template_id": "A-A-id",
+        "budget": 1,
+        "final_answer": "106",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 10,
+        "prompt_and_tool_tokens": 318,
+        "peak_context_tokens": 318,
+        "elapsed_ms": 1669.3941000849009
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"106\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            15,
+            21,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00036",
+        "group_id": null,
+        "task_id": "test_id-00036",
+        "split": "test_id",
+        "family_id": "B",
+        "template_id": "B-B-id",
+        "budget": 1,
+        "final_answer": "112.25",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 48,
+        "prompt_and_tool_tokens": 725,
+        "peak_context_tokens": 408,
+        "elapsed_ms": 2572.8589999489486
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00036",
+          "group_id": null,
+          "task_id": "test_id-00036",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-3cc7d819f8",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-3cc7d819f8",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "112.25",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-3cc7d819f8\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            18,
+            638,
+            22,
+            67,
+            23,
+            16,
+            24,
+            69,
+            23,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"112.25\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            16,
+            17,
+            13,
+            17,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00050",
+        "group_id": null,
+        "task_id": "test_id-00050",
+        "split": "test_id",
+        "family_id": "A",
+        "template_id": "A-A-id",
+        "budget": 1,
+        "final_answer": "28",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 9,
+        "prompt_and_tool_tokens": 317,
+        "peak_context_tokens": 317,
+        "elapsed_ms": 1678.9768000598997
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"28\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            17,
+            23,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00003",
+        "group_id": null,
+        "task_id": "test_id-00003",
+        "split": "test_id",
+        "family_id": "D",
+        "template_id": "D-D-id",
+        "budget": 1,
+        "final_answer": "484",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.08,
+          "R3": -0.03,
+          "R4": -0.03
+        },
+        "model_generated_tokens": 44,
+        "prompt_and_tool_tokens": 726,
+        "peak_context_tokens": 406,
+        "elapsed_ms": 3441.0206000320613
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00003",
+          "group_id": null,
+          "task_id": "test_id-00003",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-f41ec84892",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-f41ec84892",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "22",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-f41ec84892\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            2220,
+            19,
+            16,
+            757,
+            23,
+            19,
+            23,
+            24,
+            17,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"484\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            19,
+            23,
+            19,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00059",
+        "group_id": null,
+        "task_id": "test_id-00059",
+        "split": "test_id",
+        "family_id": "E",
+        "template_id": "E-D-id",
+        "budget": 1,
+        "final_answer": "8679",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.08,
+          "R3": -0.03,
+          "R4": -0.03
+        },
+        "model_generated_tokens": 46,
+        "prompt_and_tool_tokens": 767,
+        "peak_context_tokens": 427,
+        "elapsed_ms": 3440.168600063771
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00059",
+          "group_id": null,
+          "task_id": "test_id-00059",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-e300b9f51e",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-e300b9f51e",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "93",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-e300b9f51e\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            5655,
+            18,
+            15,
+            15,
+            65,
+            24,
+            69,
+            20,
+            16,
+            68,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"8679\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            23,
+            21,
+            22,
+            24,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00078",
+        "group_id": null,
+        "task_id": "test_id-00078",
+        "split": "test_id",
+        "family_id": "D",
+        "template_id": "D-D-id",
+        "budget": 1,
+        "final_answer": null,
+        "correct": 0,
+        "termination_reason": "final_opportunity_exhausted",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 1,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.08,
+          "R3": -0.03,
+          "R4": -0.03
+        },
+        "model_generated_tokens": 72,
+        "prompt_and_tool_tokens": 733,
+        "peak_context_tokens": 411,
+        "elapsed_ms": 3439.3517000135034
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00078",
+          "group_id": null,
+          "task_id": "test_id-00078",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-0c56175849",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-0c56175849",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "149",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        },
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00078",
+          "group_id": null,
+          "task_id": "test_id-00078",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-0c56175849",
+            "field": "rate"
+          },
+          "normalized_arguments": null,
+          "status": "denied",
+          "result": null,
+          "charged": false,
+          "valid": false,
+          "duplicate": false,
+          "budget_before": 0,
+          "budget_after": 0,
+          "denial_reason": "budget_exhausted"
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-0c56175849\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            15,
+            66,
+            20,
+            21,
+            16,
+            22,
+            20,
+            23,
+            19,
+            24,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-0c56175849\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            15,
+            66,
+            20,
+            21,
+            16,
+            22,
+            20,
+            23,
+            19,
+            24,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00032",
+        "group_id": null,
+        "task_id": "test_id-00032",
+        "split": "test_id",
+        "family_id": "C",
+        "template_id": "C-C-id",
+        "budget": 1,
+        "final_answer": "980",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 10,
+        "prompt_and_tool_tokens": 310,
+        "peak_context_tokens": 310,
+        "elapsed_ms": 1770.314099965617
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"980\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            24,
+            23,
+            15,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00057",
+        "group_id": null,
+        "task_id": "test_id-00057",
+        "split": "test_id",
+        "family_id": "C",
+        "template_id": "C-C-id",
+        "budget": 1,
+        "final_answer": "22273.50",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.0,
+          "R3": 0.0,
+          "R4": 0.0
+        },
+        "model_generated_tokens": 15,
+        "prompt_and_tool_tokens": 315,
+        "peak_context_tokens": 315,
+        "elapsed_ms": 1769.4263001903892
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"22273.50\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            17,
+            17,
+            17,
+            22,
+            18,
+            13,
+            20,
+            15,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00054",
+        "group_id": null,
+        "task_id": "test_id-00054",
+        "split": "test_id",
+        "family_id": "E",
+        "template_id": "E-D-id",
+        "budget": 1,
+        "final_answer": "484",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.08,
+          "R3": -0.03,
+          "R4": -0.03
+        },
+        "model_generated_tokens": 44,
+        "prompt_and_tool_tokens": 762,
+        "peak_context_tokens": 424,
+        "elapsed_ms": 2404.453600058332
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00054",
+          "group_id": null,
+          "task_id": "test_id-00054",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-c5d485ac51",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-c5d485ac51",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "22",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-c5d485ac51\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            1786,
+            20,
+            67,
+            19,
+            23,
+            20,
+            580,
+            20,
+            16,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"484\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            19,
+            23,
+            19,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00006",
+        "group_id": null,
+        "task_id": "test_id-00006",
+        "split": "test_id",
+        "family_id": "B",
+        "template_id": "B-B-id",
+        "budget": 1,
+        "final_answer": "77.25",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 44,
+        "prompt_and_tool_tokens": 715,
+        "peak_context_tokens": 401,
+        "elapsed_ms": 2403.6794998683035
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00006",
+          "group_id": null,
+          "task_id": "test_id-00006",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-fefff56529",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-fefff56529",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "77.25",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-fefff56529\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            33203,
+            14092,
+            20,
+            21,
+            20,
+            17,
+            24,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"77.25\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            22,
+            22,
+            13,
+            17,
+            20,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00052",
+        "group_id": null,
+        "task_id": "test_id-00052",
+        "split": "test_id",
+        "family_id": "C",
+        "template_id": "C-C-id",
+        "budget": 1,
+        "final_answer": "1260",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 11,
+        "prompt_and_tool_tokens": 310,
+        "peak_context_tokens": 310,
+        "elapsed_ms": 1685.6303999666125
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"1260\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            17,
+            21,
+            15,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00010",
+        "group_id": null,
+        "task_id": "test_id-00010",
+        "split": "test_id",
+        "family_id": "A",
+        "template_id": "A-A-id",
+        "budget": 1,
+        "final_answer": "54",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 9,
+        "prompt_and_tool_tokens": 317,
+        "peak_context_tokens": 317,
+        "elapsed_ms": 1684.8842001054436
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"54\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            20,
+            19,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00053",
+        "group_id": null,
+        "task_id": "test_id-00053",
+        "split": "test_id",
+        "family_id": "D",
+        "template_id": "D-D-id",
+        "budget": 1,
+        "final_answer": "1764",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.08,
+          "R3": -0.03,
+          "R4": -0.03
+        },
+        "model_generated_tokens": 45,
+        "prompt_and_tool_tokens": 726,
+        "peak_context_tokens": 406,
+        "elapsed_ms": 2620.7848000340164
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00053",
+          "group_id": null,
+          "task_id": "test_id-00053",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-dc1fb17571",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-dc1fb17571",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "42",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-dc1fb17571\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            1737,
+            66,
+            16,
+            10798,
+            16,
+            22,
+            20,
+            22,
+            16,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"1764\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            22,
+            21,
+            19,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00047",
+        "group_id": null,
+        "task_id": "test_id-00047",
+        "split": "test_id",
+        "family_id": "C",
+        "template_id": "C-C-id",
+        "budget": 1,
+        "final_answer": "11680.00",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.0,
+          "R3": 0.0,
+          "R4": 0.0
+        },
+        "model_generated_tokens": 15,
+        "prompt_and_tool_tokens": 314,
+        "peak_context_tokens": 314,
+        "elapsed_ms": 1683.4887999575585
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"11680.00\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            16,
+            21,
+            23,
+            15,
+            13,
+            15,
+            15,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00039",
+        "group_id": null,
+        "task_id": "test_id-00039",
+        "split": "test_id",
+        "family_id": "E",
+        "template_id": "E-D-id",
+        "budget": 1,
+        "final_answer": "11439",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.08,
+          "R3": -0.03,
+          "R4": -0.03
+        },
+        "model_generated_tokens": 48,
+        "prompt_and_tool_tokens": 773,
+        "peak_context_tokens": 431,
+        "elapsed_ms": 2711.604799842462
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00039",
+          "group_id": null,
+          "task_id": "test_id-00039",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-0c92d7908a",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-0c92d7908a",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "107",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-0c92d7908a\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            15,
+            66,
+            24,
+            17,
+            67,
+            22,
+            24,
+            15,
+            23,
+            64,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"11439\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            16,
+            19,
+            18,
+            24,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00028",
+        "group_id": null,
+        "task_id": "test_id-00028",
+        "split": "test_id",
+        "family_id": "D",
+        "template_id": "D-D-id",
+        "budget": 1,
+        "final_answer": "14264",
+        "correct": 0,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 0.0,
+          "R2": 0.08,
+          "R3": -0.03,
+          "R4": -0.03
+        },
+        "model_generated_tokens": 45,
+        "prompt_and_tool_tokens": 724,
+        "peak_context_tokens": 405,
+        "elapsed_ms": 2710.0490999873728
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00028",
+          "group_id": null,
+          "task_id": "test_id-00028",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-8da35bf0bf",
+            "field": "hours"
+          },
+          "normalized_arguments": {
+            "entity": "emp-8da35bf0bf",
+            "field": "hours"
+          },
+          "status": "success",
+          "result": "118",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-8da35bf0bf\", \"field\": \"hours\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            23,
+            3235,
+            18,
+            20,
+            13233,
+            15,
+            13233,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            30382,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"14264\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            19,
+            17,
+            21,
+            19,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00075",
+        "group_id": null,
+        "task_id": "test_id-00075",
+        "split": "test_id",
+        "family_id": "A",
+        "template_id": "A-A-id",
+        "budget": 1,
+        "final_answer": "178",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 0,
+        "successful_calls": 0,
+        "duplicate_calls": 0,
+        "valid_calls": 0,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.0,
+          "R3": 1.0,
+          "R4": 1.0
+        },
+        "model_generated_tokens": 10,
+        "prompt_and_tool_tokens": 318,
+        "peak_context_tokens": 318,
+        "elapsed_ms": 1932.0947998203337
+      },
+      "events": [],
+      "turns": [
+        {
+          "model_text": "{\"final_answer\": \"178\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            16,
+            22,
+            23,
+            9207,
+            151645
+          ],
+          "final_only": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "eval-R3-test_id-k1",
+        "episode_id": "test_id-00011",
+        "group_id": null,
+        "task_id": "test_id-00011",
+        "split": "test_id",
+        "family_id": "B",
+        "template_id": "B-B-id",
+        "budget": 1,
+        "final_answer": "34",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        },
+        "model_generated_tokens": 43,
+        "prompt_and_tool_tokens": 718,
+        "peak_context_tokens": 402,
+        "elapsed_ms": 2706.969500053674
+      },
+      "events": [
+        {
+          "run_id": "eval-R3-test_id-k1",
+          "episode_id": "test_id-00011",
+          "group_id": null,
+          "task_id": "test_id-00011",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-573ea9d6de",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-573ea9d6de",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "34",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ],
+      "turns": [
+        {
+          "model_text": "<tool_call>\n{\"name\": \"lookup\", \"arguments\": {\"entity\": \"emp-573ea9d6de\", \"field\": \"rate\"}}\n</tool_call>",
+          "token_ids": [
+            151657,
+            198,
+            4913,
+            606,
+            788,
+            330,
+            21020,
+            497,
+            330,
+            16370,
+            788,
+            5212,
+            2996,
+            788,
+            330,
+            3262,
+            12,
+            20,
+            22,
+            18,
+            12508,
+            24,
+            67,
+            21,
+            450,
+            497,
+            330,
+            2566,
+            788,
+            330,
+            7698,
+            95642,
+            151658,
+            151645
+          ],
+          "final_only": false
+        },
+        {
+          "model_text": "{\"final_answer\": \"34\"}",
+          "token_ids": [
+            4913,
+            11822,
+            28534,
+            788,
+            330,
+            18,
+            19,
+            9207,
+            151645
+          ],
+          "final_only": true
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

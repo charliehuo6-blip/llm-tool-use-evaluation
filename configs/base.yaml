@@ -1,0 +1,23 @@
+# Proposed settings only. No installed TRL mapping has been validated.
+status: proposed_not_executable
+model: Qwen/Qwen2.5-1.5B-Instruct
+model_revision: null
+tokenizer_revision: null
+chat_template_sha256: null
+dtype: bf16_if_supported_otherwise_test_fp16
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.0
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+num_generations: 4
+learning_rate: 0.00001
+max_completion_length: 1536
+final_answer_token_reserve: 128
+max_context_tokens: 4096
+max_regular_turns: 10
+beta: 0.04
+temperature: 0.8
+max_tool_calls: 8
+training_seeds: [42, 123, 2027]
+formal_prompt_groups_per_seed: 1000

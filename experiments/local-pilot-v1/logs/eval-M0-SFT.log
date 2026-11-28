@@ -1,0 +1,41 @@
+W1127 17:32:13.855000 50240 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<02:44,  2.05it/s]Loading weights:   4%|▎         | 12/338 [00:00<00:13, 24.32it/s]Loading weights:   6%|▌         | 21/338 [00:00<00:10, 30.01it/s]Loading weights:   9%|▊         | 29/338 [00:00<00:08, 38.26it/s]Loading weights:  11%|█         | 37/338 [00:01<00:06, 45.40it/s]Loading weights:  14%|█▍        | 47/338 [00:01<00:05, 52.03it/s]Loading weights:  18%|█▊        | 60/338 [00:01<00:04, 63.01it/s]Loading weights:  21%|██▏       | 72/338 [00:01<00:03, 68.47it/s]Loading weights:  25%|██▍       | 83/338 [00:01<00:03, 72.79it/s]Loading weights:  28%|██▊       | 94/338 [00:01<00:03, 80.59it/s]Loading weights:  32%|███▏      | 107/338 [00:01<00:02, 83.02it/s]Loading weights:  35%|███▍      | 118/338 [00:02<00:02, 73.41it/s]Loading weights:  38%|███▊      | 129/338 [00:02<00:03, 69.50it/s]Loading weights:  41%|████      | 137/338 [00:02<00:02, 70.39it/s]Loading weights:  43%|████▎     | 145/338 [00:02<00:03, 62.94it/s]Loading weights:  46%|████▌     | 155/338 [00:02<00:02, 61.11it/s]Loading weights:  49%|████▉     | 165/338 [00:03<00:03, 51.47it/s]Loading weights:  52%|█████▏    | 177/338 [00:03<00:02, 55.56it/s]Loading weights:  55%|█████▍    | 185/338 [00:03<00:02, 58.05it/s]Loading weights:  57%|█████▋    | 192/338 [00:03<00:02, 51.62it/s]Loading weights:  60%|██████    | 203/338 [00:03<00:02, 56.85it/s]Loading weights:  64%|██████▎   | 215/338 [00:03<00:02, 51.08it/s]Loading weights:  67%|██████▋   | 226/338 [00:04<00:01, 60.42it/s]Loading weights:  69%|██████▉   | 233/338 [00:04<00:01, 55.42it/s]Loading weights:  71%|███████   | 240/338 [00:04<00:01, 50.67it/s]Loading weights:  74%|███████▎  | 249/338 [00:04<00:01, 47.56it/s]Loading weights:  78%|███████▊  | 262/338 [00:04<00:01, 61.13it/s]Loading weights:  80%|███████▉  | 269/338 [00:04<00:01, 56.68it/s]Loading weights:  82%|████████▏ | 276/338 [00:05<00:01, 51.97it/s]Loading weights:  85%|████████▍ | 286/338 [00:05<00:00, 60.80it/s]Loading weights:  87%|████████▋ | 293/338 [00:05<00:00, 58.31it/s]Loading weights:  89%|████████▉ | 300/338 [00:05<00:00, 57.57it/s]Loading weights:  91%|█████████ | 307/338 [00:05<00:00, 34.73it/s]Loading weights:  92%|█████████▏| 312/338 [00:06<00:00, 32.78it/s]Loading weights:  96%|█████████▌| 323/338 [00:06<00:00, 37.10it/s]Loading weights: 100%|██████████| 338/338 [00:06<00:00, 53.55it/s]
+M0-SFT test_id-k0 4/20
+M0-SFT test_id-k0 8/20
+M0-SFT test_id-k0 12/20
+M0-SFT test_id-k0 16/20
+M0-SFT test_id-k0 20/20
+M0-SFT test_id-k1 4/20
+M0-SFT test_id-k1 8/20
+M0-SFT test_id-k1 12/20
+M0-SFT test_id-k1 16/20
+M0-SFT test_id-k1 20/20
+M0-SFT test_id-k2 4/20
+M0-SFT test_id-k2 8/20
+M0-SFT test_id-k2 12/20
+M0-SFT test_id-k2 16/20
+M0-SFT test_id-k2 20/20
+M0-SFT test_id-k4 4/20
+M0-SFT test_id-k4 8/20
+M0-SFT test_id-k4 12/20
+M0-SFT test_id-k4 16/20
+M0-SFT test_id-k4 20/20
+M0-SFT test_id-k8 4/20
+M0-SFT test_id-k8 8/20
+M0-SFT test_id-k8 12/20
+M0-SFT test_id-k8 16/20
+M0-SFT test_id-k8 20/20
+M0-SFT test_ood-k2 4/20
+M0-SFT test_ood-k2 8/20
+M0-SFT test_ood-k2 12/20
+M0-SFT test_ood-k2 16/20
+M0-SFT test_ood-k2 20/20
+M0-SFT test_ood-k8 4/20
+M0-SFT test_ood-k8 8/20
+M0-SFT test_ood-k8 12/20
+M0-SFT test_ood-k8 16/20
+M0-SFT test_ood-k8 20/20
+M0-SFT adversarial-k2 4/10
+M0-SFT adversarial-k2 8/10
+M0-SFT adversarial-k8 4/10
+M0-SFT adversarial-k8 8/10

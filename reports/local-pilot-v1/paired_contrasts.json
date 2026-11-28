@@ -1,0 +1,776 @@
+[
+  {
+    "kind": "model_evaluation",
+    "contrast": "R2-R1",
+    "training_seed": 42,
+    "budget": 2,
+    "split": "test_id",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "c62daf788cf262f1152c3cd51635c338163ba9618fd7c1ca278edc3fb36a5238",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R3-R1",
+    "training_seed": 42,
+    "budget": 2,
+    "split": "test_id",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "c62daf788cf262f1152c3cd51635c338163ba9618fd7c1ca278edc3fb36a5238",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R4-R3",
+    "training_seed": 42,
+    "budget": 2,
+    "split": "test_id",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "c62daf788cf262f1152c3cd51635c338163ba9618fd7c1ca278edc3fb36a5238",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R2-R1",
+    "training_seed": 42,
+    "budget": 8,
+    "split": "test_id",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "c62daf788cf262f1152c3cd51635c338163ba9618fd7c1ca278edc3fb36a5238",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R3-R1",
+    "training_seed": 42,
+    "budget": 8,
+    "split": "test_id",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "c62daf788cf262f1152c3cd51635c338163ba9618fd7c1ca278edc3fb36a5238",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R4-R3",
+    "training_seed": 42,
+    "budget": 8,
+    "split": "test_id",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "c62daf788cf262f1152c3cd51635c338163ba9618fd7c1ca278edc3fb36a5238",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R2-R1",
+    "training_seed": 42,
+    "budget": 2,
+    "split": "test_ood",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "8cd068188090ef6897740a0662ae3deab03f9b3f8556f60ce1c6566d5a38755c",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R3-R1",
+    "training_seed": 42,
+    "budget": 2,
+    "split": "test_ood",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "8cd068188090ef6897740a0662ae3deab03f9b3f8556f60ce1c6566d5a38755c",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R4-R3",
+    "training_seed": 42,
+    "budget": 2,
+    "split": "test_ood",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "8cd068188090ef6897740a0662ae3deab03f9b3f8556f60ce1c6566d5a38755c",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R2-R1",
+    "training_seed": 42,
+    "budget": 8,
+    "split": "test_ood",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "8cd068188090ef6897740a0662ae3deab03f9b3f8556f60ce1c6566d5a38755c",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R3-R1",
+    "training_seed": 42,
+    "budget": 8,
+    "split": "test_ood",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "8cd068188090ef6897740a0662ae3deab03f9b3f8556f60ce1c6566d5a38755c",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R4-R3",
+    "training_seed": 42,
+    "budget": 8,
+    "split": "test_ood",
+    "n_tasks": 20,
+    "n_clusters": 6,
+    "dataset_sha256": "8cd068188090ef6897740a0662ae3deab03f9b3f8556f60ce1c6566d5a38755c",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R2-R1",
+    "training_seed": 42,
+    "budget": 2,
+    "split": "adversarial",
+    "n_tasks": 10,
+    "n_clusters": 5,
+    "dataset_sha256": "8a215597d964cc0daa30e12d201ce04f58ea911808181c57ce92a15dc58ed610",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R3-R1",
+    "training_seed": 42,
+    "budget": 2,
+    "split": "adversarial",
+    "n_tasks": 10,
+    "n_clusters": 5,
+    "dataset_sha256": "8a215597d964cc0daa30e12d201ce04f58ea911808181c57ce92a15dc58ed610",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R4-R3",
+    "training_seed": 42,
+    "budget": 2,
+    "split": "adversarial",
+    "n_tasks": 10,
+    "n_clusters": 5,
+    "dataset_sha256": "8a215597d964cc0daa30e12d201ce04f58ea911808181c57ce92a15dc58ed610",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R2-R1",
+    "training_seed": 42,
+    "budget": 8,
+    "split": "adversarial",
+    "n_tasks": 10,
+    "n_clusters": 5,
+    "dataset_sha256": "8a215597d964cc0daa30e12d201ce04f58ea911808181c57ce92a15dc58ed610",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R3-R1",
+    "training_seed": 42,
+    "budget": 8,
+    "split": "adversarial",
+    "n_tasks": 10,
+    "n_clusters": 5,
+    "dataset_sha256": "8a215597d964cc0daa30e12d201ce04f58ea911808181c57ce92a15dc58ed610",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  },
+  {
+    "kind": "model_evaluation",
+    "contrast": "R4-R3",
+    "training_seed": 42,
+    "budget": 8,
+    "split": "adversarial",
+    "n_tasks": 10,
+    "n_clusters": 5,
+    "dataset_sha256": "8a215597d964cc0daa30e12d201ce04f58ea911808181c57ce92a15dc58ed610",
+    "protocol_sha256": "198b0b5eaf95bbf4a949c9a26a499e93cc2c72a5df3108789c372553ce3f3394",
+    "initial_checkpoint_sha256": "5f563d20139ed36f9e4afeaa240938a26eeac1a78e649f5920c827c91a8007de",
+    "evaluation_seed": 42,
+    "cluster_by": "template_id",
+    "replicates": 2000,
+    "bootstrap_seed": 314159,
+    "interval": "95% percentile paired cluster bootstrap; fixed training runs only",
+    "metrics": {
+      "accuracy_pp": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_calls": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_duplicates": {
+        "difference": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "warnings": [
+      "Few clusters: interval precision and coverage may be poor."
+    ]
+  }
+]

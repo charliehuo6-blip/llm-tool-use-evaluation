@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "started_utc": "2026-11-27T18:43:36.199079+00:00",
+  "completed": [
+    "train-R1",
+    "audit-R1",
+    "train-R2",
+    "audit-R2",
+    "train-R3",
+    "audit-R3",
+    "train-R4",
+    "audit-R4",
+    "eval-M0",
+    "eval-M0-SFT",
+    "eval-R1",
+    "eval-R2",
+    "eval-R3",
+    "eval-R4",
+    "report"
+  ],
+  "active_job": null,
+  "command": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "tooluse.report",
+    "--config",
+    "configs\\local-pilot-v1.json",
+    "--runs",
+    "experiments\\local-pilot-v1",
+    "--output",
+    "reports\\local-pilot-v1"
+  ],
+  "finished_utc": "2026-11-27T22:46:48.825894+00:00"
+}

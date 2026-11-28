@@ -1,0 +1,85 @@
+{
+  "generator_version": "0.1.0",
+  "generator_sha256": "2aa5ae3aa67464fbb84749932493ab0cc04ba0cddc47b3e09efbaae8bb8d9c92",
+  "seed": 20261127,
+  "profile": "pilot",
+  "status": "development_not_formally_frozen",
+  "ood_axis": "held-out wording templates only; not held-out domains",
+  "files": {
+    "train.jsonl": {
+      "rows": 128,
+      "sha256": "ed2d827760e99f9ab8d0b2ed519551c69994b31c0a4e1349fed9eb247c3aa0c6",
+      "family_counts": {
+        "A": 26,
+        "B": 26,
+        "C": 26,
+        "D": 25,
+        "E": 25
+      },
+      "difficulty_counts": {
+        "0": 65,
+        "1": 63
+      }
+    },
+    "validation.jsonl": {
+      "rows": 64,
+      "sha256": "e3fe4aa28a9e375b0ce2f0536a940f7959ba9188b90d2900f9a969ac9c0d3cd4",
+      "family_counts": {
+        "A": 13,
+        "B": 13,
+        "C": 13,
+        "D": 13,
+        "E": 12
+      },
+      "difficulty_counts": {
+        "0": 34,
+        "1": 30
+      }
+    },
+    "test_id.jsonl": {
+      "rows": 100,
+      "sha256": "ac8924a109217d3fb6f844aebc53a98b6ac4bd0e9f44c53a0197abb6c3bc70ca",
+      "family_counts": {
+        "A": 20,
+        "B": 20,
+        "C": 20,
+        "D": 20,
+        "E": 20
+      },
+      "difficulty_counts": {
+        "0": 50,
+        "1": 50
+      }
+    },
+    "test_ood.jsonl": {
+      "rows": 100,
+      "sha256": "b561bac16d13e8cab39e48665174e2e8deafc057cdbaa92d6be1c50e1a2b9d10",
+      "family_counts": {
+        "A": 20,
+        "B": 20,
+        "C": 20,
+        "D": 20,
+        "E": 20
+      },
+      "difficulty_counts": {
+        "0": 50,
+        "1": 50
+      }
+    },
+    "adversarial.jsonl": {
+      "rows": 40,
+      "sha256": "ba3c0202ab23fa5188b85fc6b220a355a654837192ced56e62e9744db832167c",
+      "family_counts": {
+        "A": 8,
+        "B": 8,
+        "C": 8,
+        "D": 8,
+        "E": 8
+      },
+      "difficulty_counts": {
+        "0": 20,
+        "1": 20
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the environment or protocols."
+title: "LLM Tool-Use Evaluation"
+type: software
+authors:
+  - family-names: Huo
+    given-names: Charlie
+version: 0.1.0
+date-released: 2026-11-27
+repository-code: "https://github.com/charliehuo6-blip/llm-tool-use-evaluation"
+license: Apache-2.0
+abstract: "Auditable synthetic tool-use environments, local Qwen/TRL training, and an exploratory single-seed reward-design pilot. This release is not the proposed multi-seed study."

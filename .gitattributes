@@ -1,0 +1,2 @@
+# Preserve byte-exact source/data fingerprints across checkouts.
+* -text

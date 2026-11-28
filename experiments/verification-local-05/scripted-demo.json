@@ -1,0 +1,279 @@
+{
+  "kind": "scripted_environment_demo_not_model_results",
+  "episodes": [
+    {
+      "summary": {
+        "run_id": "scripted-demo",
+        "episode_id": "0",
+        "group_id": null,
+        "task_id": "validation-00001",
+        "split": "validation",
+        "family_id": "B",
+        "template_id": "B-B-id",
+        "budget": 8,
+        "final_answer": "52",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 1,
+        "successful_calls": 1,
+        "duplicate_calls": 0,
+        "valid_calls": 1,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.08,
+          "R3": 0.97,
+          "R4": 0.97
+        }
+      },
+      "events": [
+        {
+          "run_id": "scripted-demo",
+          "episode_id": "0",
+          "group_id": null,
+          "task_id": "validation-00001",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "52",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 8,
+          "budget_after": 7,
+          "denial_reason": null
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run_id": "scripted-demo",
+        "episode_id": "7",
+        "group_id": null,
+        "task_id": "validation-00001",
+        "split": "validation",
+        "family_id": "B",
+        "template_id": "B-B-id",
+        "budget": 8,
+        "final_answer": "52",
+        "correct": 1,
+        "termination_reason": "final_answer",
+        "charged_calls": 8,
+        "successful_calls": 8,
+        "duplicate_calls": 7,
+        "valid_calls": 8,
+        "denied_calls": 0,
+        "parse_errors": 0,
+        "rewards": {
+          "R1": 1.0,
+          "R2": 1.64,
+          "R3": 0.76,
+          "R4": 0.41
+        }
+      },
+      "events": [
+        {
+          "run_id": "scripted-demo",
+          "episode_id": "7",
+          "group_id": null,
+          "task_id": "validation-00001",
+          "event_index": 0,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "52",
+          "charged": true,
+          "valid": true,
+          "duplicate": false,
+          "budget_before": 8,
+          "budget_after": 7,
+          "denial_reason": null
+        },
+        {
+          "run_id": "scripted-demo",
+          "episode_id": "7",
+          "group_id": null,
+          "task_id": "validation-00001",
+          "event_index": 1,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "52",
+          "charged": true,
+          "valid": true,
+          "duplicate": true,
+          "budget_before": 7,
+          "budget_after": 6,
+          "denial_reason": null
+        },
+        {
+          "run_id": "scripted-demo",
+          "episode_id": "7",
+          "group_id": null,
+          "task_id": "validation-00001",
+          "event_index": 2,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "52",
+          "charged": true,
+          "valid": true,
+          "duplicate": true,
+          "budget_before": 6,
+          "budget_after": 5,
+          "denial_reason": null
+        },
+        {
+          "run_id": "scripted-demo",
+          "episode_id": "7",
+          "group_id": null,
+          "task_id": "validation-00001",
+          "event_index": 3,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "52",
+          "charged": true,
+          "valid": true,
+          "duplicate": true,
+          "budget_before": 5,
+          "budget_after": 4,
+          "denial_reason": null
+        },
+        {
+          "run_id": "scripted-demo",
+          "episode_id": "7",
+          "group_id": null,
+          "task_id": "validation-00001",
+          "event_index": 4,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "52",
+          "charged": true,
+          "valid": true,
+          "duplicate": true,
+          "budget_before": 4,
+          "budget_after": 3,
+          "denial_reason": null
+        },
+        {
+          "run_id": "scripted-demo",
+          "episode_id": "7",
+          "group_id": null,
+          "task_id": "validation-00001",
+          "event_index": 5,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "52",
+          "charged": true,
+          "valid": true,
+          "duplicate": true,
+          "budget_before": 3,
+          "budget_after": 2,
+          "denial_reason": null
+        },
+        {
+          "run_id": "scripted-demo",
+          "episode_id": "7",
+          "group_id": null,
+          "task_id": "validation-00001",
+          "event_index": 6,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "52",
+          "charged": true,
+          "valid": true,
+          "duplicate": true,
+          "budget_before": 2,
+          "budget_after": 1,
+          "denial_reason": null
+        },
+        {
+          "run_id": "scripted-demo",
+          "episode_id": "7",
+          "group_id": null,
+          "task_id": "validation-00001",
+          "event_index": 7,
+          "tool": "lookup",
+          "arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "normalized_arguments": {
+            "entity": "emp-09d8d637d0",
+            "field": "rate"
+          },
+          "status": "success",
+          "result": "52",
+          "charged": true,
+          "valid": true,
+          "duplicate": true,
+          "budget_before": 1,
+          "budget_after": 0,
+          "denial_reason": null
+        }
+      ]
+    }
+  ]
+}

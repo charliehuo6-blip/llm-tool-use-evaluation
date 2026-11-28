@@ -1,0 +1,17 @@
+{
+  "kind": "environment_probe",
+  "python": "3.13.2",
+  "platform": "Windows",
+  "packages": {
+    "torch": null,
+    "transformers": null,
+    "trl": null,
+    "peft": null,
+    "pytest": "8.4.2",
+    "ruff": "0.14.6"
+  },
+  "training_validated": false,
+  "model_revision": null,
+  "nvidia_smi": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 596.47",
+  "nvidia_smi_exit_code": 0
+}

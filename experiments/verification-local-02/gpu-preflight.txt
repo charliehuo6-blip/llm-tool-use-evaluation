@@ -1,0 +1,8 @@
+BLOCKED: Missing package: torch
+BLOCKED: Missing package: transformers
+BLOCKED: Missing package: trl
+BLOCKED: Missing package: peft
+BLOCKED: Installed training-stack imports have not passed
+BLOCKED: PyTorch has not confirmed a usable CUDA device
+BLOCKED: GRPOTrainer environment_factory API not verified
+BLOCKED: GRPOConfig tool-turn limit API not verified

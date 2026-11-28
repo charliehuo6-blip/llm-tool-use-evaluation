@@ -1,0 +1,13 @@
+status: proposed_not_executable
+base: base.yaml
+reward_condition: R1
+optimizer_steps: 5
+required_evidence:
+  - finite_loss
+  - nonzero_gradient
+  - lora_weights_changed
+  - frozen_base_unchanged
+  - save_reload_agreement
+  - tool_token_loss_mask
+  - shared_group_task_and_isolated_state
+  - single_reward_computation

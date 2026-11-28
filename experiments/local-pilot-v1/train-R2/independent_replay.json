@@ -1,0 +1,10 @@
+{
+  "kind": "independent_cpu_replay_of_actual_gpu_training",
+  "status": "passed",
+  "episodes_replayed": 40,
+  "groups_checked": 20,
+  "environment_tokens": 1560,
+  "model_generated_tokens": 1921,
+  "original_training_gate_status": "passed",
+  "scope": "event/scoring/group/mask accounting, not statistical model evaluation"
+}

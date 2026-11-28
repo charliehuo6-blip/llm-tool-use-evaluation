@@ -1,0 +1,171 @@
+{
+  "kind": "actual_local_gpu_engineering_smoke_not_formal_study",
+  "status": "passed",
+  "started_utc": "2026-11-27T17:30:39.722070+00:00",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "seed": 42,
+  "condition": "R2",
+  "planned_steps": 5,
+  "lora_r": 4,
+  "group_size": 2,
+  "model_token_limit": 128,
+  "script_sha256": "e70917d4704003c48befa201aa0fd8c26ec7e08debcef2be0b89d09c33fb86c6",
+  "paid_services_used": false,
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "trl": "1.19.0",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "datasets": "5.2.0"
+  },
+  "download_manifest": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "files": {
+      "LICENSE": {
+        "bytes": 11343,
+        "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+      },
+      "config.json": {
+        "bytes": 660,
+        "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670"
+      },
+      "generation_config.json": {
+        "bytes": 242,
+        "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+      },
+      "merges.txt": {
+        "bytes": 1671839,
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      "tokenizer.json": {
+        "bytes": 7031645,
+        "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+      },
+      "tokenizer_config.json": {
+        "bytes": 7305,
+        "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+      },
+      "vocab.json": {
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "model.safetensors": {
+        "bytes": 3087467144,
+        "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+      }
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "cuda": "12.8",
+  "dtype": "torch.bfloat16",
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "trainable_parameters": 1089536,
+  "task_bank_sha256": "1c5b5e73ec19868140d5cfa4da76a198cbca816002cd644e818c04d7e1e5c7ba",
+  "frozen_parameter_count": 562,
+  "frozen_base_before": "ff2a902bf4be29ece8aca7ac59862404fd6b7209cd65cdc7e384176dbc7a78bc",
+  "actual_steps": 5,
+  "train_loss": 3.815834643319249e-05,
+  "gradient_norms": [
+    0.2718290766186064,
+    0.004267367725291291,
+    0.41436653547755903,
+    0.0030195894127979395,
+    0.0018343820560055958
+  ],
+  "adapter_tensors_changed": 224,
+  "max_adapter_abs_change": 2.930176560766995e-05,
+  "frozen_base_after": "ff2a902bf4be29ece8aca7ac59862404fd6b7209cd65cdc7e384176dbc7a78bc",
+  "peak_allocated_mib": 3623.98876953125,
+  "peak_reserved_mib": 4168.0,
+  "rollouts": 10,
+  "reward_calls": 10,
+  "model_generated_tokens": 1120,
+  "successful_tool_calls": 2,
+  "generation_seconds": 405.1845843999181,
+  "mask_checks": [
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 65
+    },
+    {
+      "environment_tokens_excluded": 131,
+      "policy_tokens": 111
+    },
+    {
+      "environment_tokens_excluded": 130,
+      "policy_tokens": 104
+    },
+    {
+      "environment_tokens_excluded": 91,
+      "policy_tokens": 108
+    },
+    {
+      "environment_tokens_excluded": 126,
+      "policy_tokens": 119
+    },
+    {
+      "environment_tokens_excluded": 131,
+      "policy_tokens": 103
+    },
+    {
+      "environment_tokens_excluded": 93,
+      "policy_tokens": 128
+    },
+    {
+      "environment_tokens_excluded": 99,
+      "policy_tokens": 126
+    },
+    {
+      "environment_tokens_excluded": 93,
+      "policy_tokens": 128
+    },
+    {
+      "environment_tokens_excluded": 130,
+      "policy_tokens": 128
+    }
+  ],
+  "groups": [
+    {
+      "step": 0,
+      "task_ids": [
+        "train-00021",
+        "train-00021"
+      ]
+    },
+    {
+      "step": 1,
+      "task_ids": [
+        "train-00001",
+        "train-00001"
+      ]
+    },
+    {
+      "step": 2,
+      "task_ids": [
+        "train-00011",
+        "train-00011"
+      ]
+    },
+    {
+      "step": 3,
+      "task_ids": [
+        "train-00043",
+        "train-00043"
+      ]
+    },
+    {
+      "step": 4,
+      "task_ids": [
+        "train-00014",
+        "train-00014"
+      ]
+    }
+  ],
+  "adapter_sha256": "f3e00ffac2999c4066313fdd73e8d33df830ac3b8a197bf1485800a776d24cae",
+  "adapter_reload_exact": true,
+  "finished_utc": "2026-11-27T17:38:08.619394+00:00",
+  "elapsed_seconds": 448.89735130011104
+}

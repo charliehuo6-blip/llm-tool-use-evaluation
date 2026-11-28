@@ -1,0 +1,42 @@
+{
+  "kind": "environment_probe",
+  "python": "3.13.2",
+  "platform": "Windows",
+  "packages": {
+    "torch": null,
+    "transformers": null,
+    "trl": null,
+    "peft": null,
+    "pytest": "8.4.2",
+    "ruff": "0.14.6"
+  },
+  "training_validated": false,
+  "model_revision": null,
+  "nvidia_smi": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 596.47",
+  "nvidia_smi_exit_code": 0,
+  "import_probe": "missing_dependencies",
+  "readiness": {
+    "ready_for_template_and_rollout_probes": false,
+    "ready_for_formal_training": false,
+    "blockers": [
+      "Missing package: torch",
+      "Missing package: transformers",
+      "Missing package: trl",
+      "Missing package: peft",
+      "Installed training-stack imports have not passed",
+      "PyTorch has not confirmed a usable CUDA device",
+      "GRPOTrainer environment_factory API not verified",
+      "GRPOConfig tool-turn limit API not verified"
+    ],
+    "remaining_gates": [
+      "pinned_model_and_tokenizer_revision",
+      "native_template_and_parser",
+      "group_task_identity_and_state_isolation",
+      "per_request_budget",
+      "final_answer_opportunity",
+      "single_reward_hook",
+      "tool_token_policy_loss_mask",
+      "real_optimizer_updates_and_reload"
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "kind": "actual_cpu_verification_not_model_experiment",
+  "started_utc": "2026-11-27T18:05:19.289702+00:00",
+  "finished_utc": "2026-11-27T18:05:27.732555+00:00",
+  "python": "3.13.2",
+  "platform": "Windows",
+  "checks": [
+    {
+      "check": "pytest",
+      "returncode": 0,
+      "check_passed": true,
+      "diagnostic": null
+    },
+    {
+      "check": "ruff-check",
+      "returncode": 0,
+      "check_passed": true,
+      "diagnostic": null
+    },
+    {
+      "check": "ruff-format",
+      "returncode": 0,
+      "check_passed": true,
+      "diagnostic": null
+    },
+    {
+      "check": "probe",
+      "returncode": 0,
+      "check_passed": true,
+      "diagnostic": null
+    },
+    {
+      "check": "gpu-preflight",
+      "returncode": 2,
+      "check_passed": true,
+      "diagnostic": {
+        "ready_for_template_and_rollout_probes": false,
+        "ready_for_formal_training": false,
+        "blockers": [
+          "Missing package: torch",
+          "Missing package: transformers",
+          "Missing package: trl",
+          "Missing package: peft",
+          "Installed training-stack imports have not passed",
+          "PyTorch has not confirmed a usable CUDA device",
+          "GRPOTrainer environment_factory API not verified",
+          "GRPOConfig tool-turn limit API not verified"
+        ],
+        "remaining_gates": [
+          "pinned_model_and_tokenizer_revision",
+          "native_template_and_parser",
+          "group_task_identity_and_state_isolation",
+          "per_request_budget",
+          "final_answer_opportunity",
+          "single_reward_hook",
+          "tool_token_policy_loss_mask",
+          "real_optimizer_updates_and_reload"
+        ]
+      }
+    },
+    {
+      "check": "demo",
+      "returncode": 0,
+      "check_passed": true,
+      "diagnostic": null
+    },
+    {
+      "check": "data",
+      "returncode": 0,
+      "check_passed": true,
+      "diagnostic": null
+    },
+    {
+      "check": "prepare",
+      "returncode": 0,
+      "check_passed": true,
+      "diagnostic": null
+    }
+  ],
+  "source_sha256": {
+    "src/tooluse/__init__.py": "d9203921b0dcf605bdf7afc89bb5e347687c02dad858cdbbe9117c6410c0f609",
+    "src/tooluse/analyze.py": "6287fc56aeda34c2c2f717d682a4b9ceaf16fd5c94d8fc6e59fa762b1236e4e8",
+    "src/tooluse/audit.py": "ce861f972adcdeea5e2dce96d35ba20f63ce685f544f2eb891663621004c8ed6",
+    "src/tooluse/demo.py": "74080a0df51fe821cd55043c987afd6001b11ae72b4f0131777fd57816191d03",
+    "src/tooluse/environment.py": "3d55597afb070985db33791ba8d6b5a1d01b2ea4da285cdc350c6992c93c9ff6",
+    "src/tooluse/evaluate.py": "2becb61e21853b581c9d0009284f0ca47a3567e2690314ad7ae0eed9c05dbb85",
+    "src/tooluse/generate_data.py": "2aa5ae3aa67464fbb84749932493ab0cc04ba0cddc47b3e09efbaae8bb8d9c92",
+    "src/tooluse/metrics.py": "a21fc0e9fe7d3afa9b3a485703ac692d69761e16c3138359857a81dbaeb318f5",
+    "src/tooluse/preflight.py": "add0f4adf31f6ca41ea35557ad455d86c80137cc5b7d7bbb796716a391eab089",
+    "src/tooluse/prepare.py": "3c98b0749cd4a5f371abf2456f6d37657f1a09c1df478781d59d7cc2308febac",
+    "src/tooluse/probe.py": "8fe4c76f1122b01695adc4e098b9303a870c5d5bd5d979b1808eb889b050f15c",
+    "src/tooluse/qwen_protocol.py": "be431ffe715e69ff165f64e0d671dae3765b2a1e25459f9076294344360eab31",
+    "src/tooluse/rewards.py": "7be61b44fef81934db770a3b6e9b43f41501296342800e184387dfe628b63634",
+    "src/tooluse/rollout.py": "1a1891e47658f1ae6efec9f9e8c1598d960e735b95f2596299cc2a0597f6fc88",
+    "src/tooluse/scoring.py": "00fe318cef124513ddbf6ae7caf8fc144b71119af507b8c95da004f714c391be",
+    "src/tooluse/sft_data.py": "b9e3aee3df2cc6e88e662f17123cbaf83592289b1c0e74ac81c7b1ca1429abb4",
+    "src/tooluse/statistics.py": "7dfd5481ab5ce5283dadbb7a63c9aaceae1975919d717cca1ba91fad26339e63",
+    "src/tooluse/tools.py": "530d5da5dda1c32bfdd33dbbbef2653896d0fd81e2f5b0d896a4beb19e3ede67",
+    "src/tooluse/train.py": "798470f0b967bcac922e523cf1bdcfe63b5199a657a95fafef76008ea5ffb5b3",
+    "tests/test_analysis.py": "7519b459793a04e7e0f1e4ea2fad3be6d878fcd8a5db7a0bbbc6bd30f06bca84",
+    "tests/test_core.py": "d555e1a36ebaf641db851a8dc4d081fcfc63a5cfe937414e342b526ed5c4e0fb",
+    "tests/test_evaluate.py": "8fe9c2e129bbf0e3b2f5609eb1824921d63256c650756b5ffcb5ee28eaa6f43b",
+    "tests/test_preparation.py": "729be342d9b2a6d51aefa98e7d4717e81cde9796044f52c8c8fe01749dccb78c",
+    "tests/test_qwen_protocol.py": "0dd9d8c33360ede552c8a6b57f325462d843322194b573532554ba79113c9452",
+    "tests/test_sft_data.py": "a3953a71ab5ab037b630d5f5bbbf9d58f6f432c280924c9301056c5ed6bb4403",
+    "configs/accuracy_only.yaml": "f1c2937aa0fb55ccd9d4d6babc50da519bca18c4fd0e2b361f3294b4f33b16cc",
+    "configs/base.yaml": "a311e5b0ca0ab9be3a6e59aec835ee901fc9969cd7344c4cec3111cc7b6a805e",
+    "configs/call_bonus.yaml": "b89c0528cf9cd840123e7541797b28ff634e138346ee2a0db9820768a4873405",
+    "configs/call_cost.yaml": "129c534098a594071ce09361dbc3bf655a2da5f14db320122175b13789c93905",
+    "configs/gpu-local-windows-freeze.txt": "28bc4892dbd5b16a6bc0ce006db71c00a49a3858b63f677bf2f355a96ff094b8",
+    "configs/redundancy_cost.yaml": "8b144d61c871f6ca5da9fdd3e5558c57bda41b2459e4c25a59f6376191611438",
+    "configs/smoke.yaml": "cd6e525f9eae27b4c855f3e964130b0cf7e3b5369abe9577023732a4ee3652d0",
+    "scripts/audit_smoke.py": "beefbcecdc3f72f6767b3377eba87242ed65f724ba2eaac8ef203909d4b20158",
+    "scripts/evaluate_sft.py": "f7559f9db56c00669144ecce962557a4e83b6c4ecf6245e48d357e3f8d746427",
+    "scripts/local_gpu_smoke.py": "e70917d4704003c48befa201aa0fd8c26ec7e08debcef2be0b89d09c33fb86c6",
+    "scripts/local_sft.py": "5047e897faba027925fe19d9659a56fa80a6e0ffbf86838ce38c01fba41ccb6a",
+    "scripts/verify.py": "6d66b8e65608de1c75aee3d42d1e798af74d715f465bf6916bfebb3147ea3348",
+    "research/analysis-interface.md": "b63d2645dc7dd2599be592ddd6da8b7ead6431e55f1afe5912cc11c31debaf54",
+    "research/compute-access.md": "ff25b3086ba44977c2033b930ca2fe0d564ed6f9c4eabb944bb98cac151b7422",
+    "research/experiment-notes.md": "66eb493ac9f48bc00c63bb643f2a97c7fe5863955c16b466a1e83c2cb4e2fa13",
+    "research/gpu-smoke-plan.md": "8deb118247c566ad66b13d46c35ab1100b6d54f955270a891fb8e9ab965d13fc",
+    "research/local-baseline.md": "be10801276c585a5449545351b0295f0bbbe44a29f11e544dd9074d579c4ab9f",
+    "research/local-gpu-smoke.md": "c47031b01e84449ed4ad5d2d891c703e37c31f6d4fcdf0f9fc5f8d4d0ca9ee41",
+    "research/pre-analysis-plan.md": "e7d4b13d55dcb18fe2768663cd80deed5fb30ebd20be6b5338dd7335f1019a78",
+    "research/proposal.md": "c68f609e3599aa6b8397cd933e32ba72d34958a9d5e12b9b34abdf0ebd89b709",
+    "research/references.md": "570b75a61beb3e8251bb1599e0b94db3ea0fb68ddfd16f31e4065085f22e4a5a",
+    ".github/workflows/tests.yml": "cca51b3efb39e25418a172e9704baea70361ae20ddffc5e85d6c942059feb023",
+    "pyproject.toml": "4f6bdc0d9cb4716eeb4c38983d29d5a5ff39f823acfc0e6e6fa994f0d78ce318",
+    "uv.lock": "8612a0af4732ffba1d0368cd507dc0b503e869a14ae4cd2493fa93e89a11a34a",
+    "README.md": "41e99a9029d2515af23e3c51d72b77f53fb425f2fa064d4f597f19f64a96dfbe",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "Makefile": "b8342bdd49af922c62b311f12daadcbaf52b663bc8e4ec2eae4e4be7c6dfabf1"
+  },
+  "model_training_performed": false,
+  "checkpoint": null,
+  "gpu_stack_validated": false,
+  "status": "passed"
+}

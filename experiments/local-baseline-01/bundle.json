@@ -1,0 +1,272 @@
+{
+  "kind": "model_evaluation",
+  "condition": "M0",
+  "training_seed": 0,
+  "evaluation_seed": 42,
+  "budget": 8,
+  "protocol_sha256": "88a3042c44076ab43990cd7a83fc3c9808ef774a9c5fc2dfc3cd78ef5eff237b",
+  "initial_checkpoint_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "checkpoint_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "dataset_sha256": "568fbe6f3610ff39cea1756156a05ab4744db555d493884e9a95940a4a2346c3",
+  "run_id": "local-baseline-01",
+  "split": "validation",
+  "episodes": [],
+  "missing": [
+    {
+      "task_id": "validation-00000",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00001",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00002",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00003",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00004",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00005",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00006",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00007",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00008",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00009",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00010",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00011",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00012",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00013",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00014",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00015",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00016",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00017",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00018",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00019",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00020",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00021",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00022",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00023",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00024",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00025",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00026",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00027",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00028",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00029",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00030",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00031",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00032",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00033",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00034",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00035",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00036",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00037",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00038",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00039",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00040",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00041",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00042",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00043",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00044",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00045",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00046",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00047",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00048",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00049",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00050",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00051",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00053",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00054",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00055",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00056",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00057",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00058",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00059",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00060",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00061",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00062",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00063",
+      "reason": "run interrupted"
+    },
+    {
+      "task_id": "validation-00072",
+      "reason": "run interrupted"
+    }
+  ]
+}

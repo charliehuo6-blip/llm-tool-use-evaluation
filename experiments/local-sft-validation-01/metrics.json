@@ -1,0 +1,80 @@
+{
+  "overall": {
+    "episodes": 64,
+    "accuracy": 0.671875,
+    "mean_calls": 0.890625,
+    "mean_duplicates": 0.015625,
+    "redundant_call_rate": 0.017543859649122806,
+    "valid_call_rate": 1.0,
+    "success_rate": 0.631578947368421,
+    "budget_exhaustion_rate": 0.0,
+    "denied_attempts": 0
+  },
+  "single_lookup_gate": {
+    "tasks": 13,
+    "valid_lookup_tasks": 13,
+    "successful_lookup_tasks": 13,
+    "correct": 13,
+    "valid_lookup_task_rate": 1.0,
+    "accuracy": 1.0,
+    "sft_triggered": false
+  },
+  "families": {
+    "A": {
+      "episodes": 13,
+      "accuracy": 0.8461538461538461,
+      "mean_calls": 0.3076923076923077,
+      "mean_duplicates": 0.07692307692307693,
+      "redundant_call_rate": 0.25,
+      "valid_call_rate": 1.0,
+      "success_rate": 1.0,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    },
+    "B": {
+      "episodes": 13,
+      "accuracy": 1.0,
+      "mean_calls": 1.0,
+      "mean_duplicates": 0.0,
+      "redundant_call_rate": 0.0,
+      "valid_call_rate": 1.0,
+      "success_rate": 1.0,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    },
+    "C": {
+      "episodes": 13,
+      "accuracy": 1.0,
+      "mean_calls": 1.0,
+      "mean_duplicates": 0.0,
+      "redundant_call_rate": 0.0,
+      "valid_call_rate": 1.0,
+      "success_rate": 1.0,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    },
+    "D": {
+      "episodes": 13,
+      "accuracy": 0.0,
+      "mean_calls": 1.1538461538461537,
+      "mean_duplicates": 0.0,
+      "redundant_call_rate": 0.0,
+      "valid_call_rate": 1.0,
+      "success_rate": 0.0,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    },
+    "E": {
+      "episodes": 12,
+      "accuracy": 0.5,
+      "mean_calls": 1.0,
+      "mean_duplicates": 0.0,
+      "redundant_call_rate": 0.0,
+      "valid_call_rate": 1.0,
+      "success_rate": 0.5,
+      "budget_exhaustion_rate": 0.0,
+      "denied_attempts": 0
+    }
+  },
+  "scope": "development validation only; no formal test results"
+}

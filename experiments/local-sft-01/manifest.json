@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "started_utc": "2026-11-27T18:01:41.586310+00:00",
+  "kind": "development_shared_sft",
+  "seed": 42,
+  "unique_train_tasks": 128,
+  "epochs": 2,
+  "example_exposures": 256,
+  "base_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "train_digest": "873ef045a103acffe6d3cec2393425e52a77fe837194fb39c28eecb1afaa4eb6",
+  "tokenized_examples_sha256": "7700eea8efb37a75637be7b0dc0cc5ffbe240d1aa21a0899f79fa6165eb11357",
+  "gate": {
+    "tasks": 13,
+    "valid_lookup_tasks": 13,
+    "successful_lookup_tasks": 13,
+    "correct": 4,
+    "valid_lookup_task_rate": 1.0,
+    "accuracy": 0.3076923076923077,
+    "sft_triggered": true
+  },
+  "source_sha256": "5047e897faba027925fe19d9659a56fa80a6e0ffbf86838ce38c01fba41ccb6a",
+  "maximum_sequence_length": 507,
+  "supervised_tokens": 5396,
+  "masked_tokens": 45392,
+  "finished_utc": "2026-11-27T18:04:45.467585+00:00",
+  "optimizer_steps": 32,
+  "changed_adapter_tensors": 224,
+  "metrics": {
+    "train_runtime": 175.074,
+    "train_samples_per_second": 1.462,
+    "train_steps_per_second": 0.183,
+    "total_flos": 799258969841664.0,
+    "train_loss": 0.4340740079060197,
+    "epoch": 2.0
+  },
+  "peak_allocated_mib": 3522.5458984375,
+  "frozen_before": "0c3ae1523076dff8a236e88eae1d80673755e336b0ec98305bcfa7cc876e2645",
+  "frozen_after": "0c3ae1523076dff8a236e88eae1d80673755e336b0ec98305bcfa7cc876e2645",
+  "adapter_reload_exact": true,
+  "collator_labels_verified": true
+}

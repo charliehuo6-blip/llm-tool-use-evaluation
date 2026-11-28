@@ -1,0 +1,71 @@
+{
+  "kind": "actual_cpu_verification_not_model_experiment",
+  "started_utc": "2026-11-27T15:57:16.332809+00:00",
+  "finished_utc": "2026-11-27T15:57:23.921866+00:00",
+  "python": "3.13.2",
+  "platform": "Windows",
+  "checks": [
+    {
+      "check": "pytest",
+      "returncode": 0
+    },
+    {
+      "check": "ruff-check",
+      "returncode": 0
+    },
+    {
+      "check": "ruff-format",
+      "returncode": 0
+    },
+    {
+      "check": "probe",
+      "returncode": 0
+    },
+    {
+      "check": "demo",
+      "returncode": 0
+    },
+    {
+      "check": "data",
+      "returncode": 0
+    }
+  ],
+  "source_sha256": {
+    "src/tooluse/__init__.py": "d9203921b0dcf605bdf7afc89bb5e347687c02dad858cdbbe9117c6410c0f609",
+    "src/tooluse/demo.py": "74080a0df51fe821cd55043c987afd6001b11ae72b4f0131777fd57816191d03",
+    "src/tooluse/environment.py": "6f9529c0c775c20951121646a2a81c4c51fa82ef5662cc28f9898792c4db4173",
+    "src/tooluse/evaluate.py": "ce781a944f8e799c564631a010ac02bdce12036db31082c7b15a5d9653f22f45",
+    "src/tooluse/generate_data.py": "2aa5ae3aa67464fbb84749932493ab0cc04ba0cddc47b3e09efbaae8bb8d9c92",
+    "src/tooluse/metrics.py": "a21fc0e9fe7d3afa9b3a485703ac692d69761e16c3138359857a81dbaeb318f5",
+    "src/tooluse/probe.py": "9212b2c5d8884e3fe69be44f8172a4122e1fdf0e70e945fe43107098709b98e1",
+    "src/tooluse/rewards.py": "7be61b44fef81934db770a3b6e9b43f41501296342800e184387dfe628b63634",
+    "src/tooluse/rollout.py": "1a1891e47658f1ae6efec9f9e8c1598d960e735b95f2596299cc2a0597f6fc88",
+    "src/tooluse/scoring.py": "00fe318cef124513ddbf6ae7caf8fc144b71119af507b8c95da004f714c391be",
+    "src/tooluse/tools.py": "530d5da5dda1c32bfdd33dbbbef2653896d0fd81e2f5b0d896a4beb19e3ede67",
+    "src/tooluse/train.py": "798470f0b967bcac922e523cf1bdcfe63b5199a657a95fafef76008ea5ffb5b3",
+    "tests/test_core.py": "d555e1a36ebaf641db851a8dc4d081fcfc63a5cfe937414e342b526ed5c4e0fb",
+    "configs/accuracy_only.yaml": "f1c2937aa0fb55ccd9d4d6babc50da519bca18c4fd0e2b361f3294b4f33b16cc",
+    "configs/base.yaml": "a311e5b0ca0ab9be3a6e59aec835ee901fc9969cd7344c4cec3111cc7b6a805e",
+    "configs/call_bonus.yaml": "b89c0528cf9cd840123e7541797b28ff634e138346ee2a0db9820768a4873405",
+    "configs/call_cost.yaml": "129c534098a594071ce09361dbc3bf655a2da5f14db320122175b13789c93905",
+    "configs/redundancy_cost.yaml": "8b144d61c871f6ca5da9fdd3e5558c57bda41b2459e4c25a59f6376191611438",
+    "configs/smoke.yaml": "cd6e525f9eae27b4c855f3e964130b0cf7e3b5369abe9577023732a4ee3652d0",
+    "scripts/verify.py": "31238af3e1db72642c9556bc9eb0c06b8df78591862fa90d80230bf7beb47f5e",
+    "research/compute-access.md": "ff25b3086ba44977c2033b930ca2fe0d564ed6f9c4eabb944bb98cac151b7422",
+    "research/experiment-notes.md": "fe0fdc8ecc8355c5c446e0ad47d7aeef5b47f51c221ad007fdeb3b489f0f3414",
+    "research/gpu-smoke-plan.md": "9e6bdd11df73ec25942c55d4549e53e7694fd99ecf31cd9b73cd93f6752c236a",
+    "research/pre-analysis-plan.md": "e7d4b13d55dcb18fe2768663cd80deed5fb30ebd20be6b5338dd7335f1019a78",
+    "research/proposal.md": "c68f609e3599aa6b8397cd933e32ba72d34958a9d5e12b9b34abdf0ebd89b709",
+    "research/references.md": "570b75a61beb3e8251bb1599e0b94db3ea0fb68ddfd16f31e4065085f22e4a5a",
+    ".github/workflows/tests.yml": "cca51b3efb39e25418a172e9704baea70361ae20ddffc5e85d6c942059feb023",
+    "pyproject.toml": "4f6bdc0d9cb4716eeb4c38983d29d5a5ff39f823acfc0e6e6fa994f0d78ce318",
+    "uv.lock": "8612a0af4732ffba1d0368cd507dc0b503e869a14ae4cd2493fa93e89a11a34a",
+    "README.md": "be8bdea0497ebf7e76fad84e285c14e5a32087d23fb55a8afc66650c01f7acb3",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "Makefile": "b8342bdd49af922c62b311f12daadcbaf52b663bc8e4ec2eae4e4be7c6dfabf1"
+  },
+  "model_training_performed": false,
+  "checkpoint": null,
+  "gpu_stack_validated": false,
+  "status": "passed"
+}

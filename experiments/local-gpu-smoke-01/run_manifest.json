@@ -1,0 +1,113 @@
+{
+  "kind": "actual_local_gpu_engineering_smoke_not_formal_study",
+  "status": "failed_evidence_gate",
+  "started_utc": "2026-11-27T16:26:57.592108+00:00",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "seed": 42,
+  "condition": "R2",
+  "planned_steps": 5,
+  "lora_r": 4,
+  "paid_services_used": false,
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "trl": "1.19.0",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "datasets": "5.2.0"
+  },
+  "download_manifest": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "files": {
+      "LICENSE": {
+        "bytes": 11343,
+        "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+      },
+      "config.json": {
+        "bytes": 660,
+        "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670"
+      },
+      "generation_config.json": {
+        "bytes": 242,
+        "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+      },
+      "merges.txt": {
+        "bytes": 1671839,
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      "tokenizer.json": {
+        "bytes": 7031645,
+        "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+      },
+      "tokenizer_config.json": {
+        "bytes": 7305,
+        "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+      },
+      "vocab.json": {
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "model.safetensors": {
+        "bytes": 3087467144,
+        "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+      }
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "cuda": "12.8",
+  "dtype": "torch.bfloat16",
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "trainable_parameters": 1089536,
+  "frozen_base_before": "9d0e583d4aba4c490d8205af9ffa82ea6f60a8d72f61bb4cd67fcf360e1b362e",
+  "task_bank_sha256": "1c5b5e73ec19868140d5cfa4da76a198cbca816002cd644e818c04d7e1e5c7ba",
+  "actual_steps": 1,
+  "train_loss": 0.0,
+  "gradient_norms": [
+    0.1992387939239546
+  ],
+  "adapter_tensors_changed": 112,
+  "max_adapter_abs_change": 9.999990652431734e-06,
+  "frozen_base_after": "ff2a902bf4be29ece8aca7ac59862404fd6b7209cd65cdc7e384176dbc7a78bc",
+  "peak_allocated_mib": 3676.25048828125,
+  "peak_reserved_mib": 3762.0,
+  "rollouts": 4,
+  "reward_calls": 4,
+  "model_generated_tokens": 583,
+  "successful_tool_calls": 2,
+  "generation_seconds": 3690.0753102998715,
+  "mask_checks": [
+    {
+      "environment_tokens_excluded": 74,
+      "policy_tokens": 65
+    },
+    {
+      "environment_tokens_excluded": 126,
+      "policy_tokens": 142
+    },
+    {
+      "environment_tokens_excluded": 130,
+      "policy_tokens": 168
+    },
+    {
+      "environment_tokens_excluded": 130,
+      "policy_tokens": 208
+    }
+  ],
+  "groups": [
+    {
+      "step": 0,
+      "task_ids": [
+        "train-00021",
+        "train-00021",
+        "train-00021",
+        "train-00021"
+      ]
+    }
+  ],
+  "adapter_sha256": "871c8600a8b59a10915819ca906a89a655b62f3494f147a15b880391ac93a615",
+  "adapter_reload_exact": true,
+  "finished_utc": "2026-11-27T17:29:06.648040+00:00",
+  "elapsed_seconds": 3729.055968799861
+}

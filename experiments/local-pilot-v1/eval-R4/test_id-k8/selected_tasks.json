@@ -1,0 +1,730 @@
+[
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "B",
+    "ground_truth": "45",
+    "operands": [
+      "45",
+      "45"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-43e52cde3c",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "What is the rate for emp-43e52cde3c?",
+    "split": "test_id",
+    "task_id": "test_id-00001",
+    "template_id": "B-B-id",
+    "tolerance": "0",
+    "world": {
+      "emp-43e52cde3c": {
+        "department": "synthetic",
+        "hours": "45",
+        "rate": "45"
+      },
+      "emp-43e52cde3c-other": {
+        "hours": "48",
+        "rate": "49"
+      }
+    },
+    "world_id": "43e52cde3c4c5e06a4c07286"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 0,
+    "distractor_type": "similar_entity",
+    "domain": "synthetic_payroll",
+    "family_id": "E",
+    "ground_truth": "29",
+    "operands": [
+      "45",
+      "29"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-372d41ee47",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "What is the rate for emp-372d41ee47? Record emp-372d41ee47-other is unrelated to this request.",
+    "split": "test_id",
+    "task_id": "test_id-00084",
+    "template_id": "E-B-id",
+    "tolerance": "0",
+    "world": {
+      "emp-372d41ee47": {
+        "department": "synthetic",
+        "hours": "45",
+        "rate": "29"
+      },
+      "emp-372d41ee47-other": {
+        "hours": "48",
+        "rate": "33"
+      }
+    },
+    "world_id": "372d41ee47d41440336b85b6"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "A",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "A",
+    "ground_truth": "106",
+    "operands": [
+      "72",
+      "106"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Which value is larger, 72 or 106? Return the value.",
+    "split": "test_id",
+    "task_id": "test_id-00095",
+    "template_id": "A-A-id",
+    "tolerance": "0",
+    "world": {
+      "emp-5a721c99c0": {
+        "department": "synthetic",
+        "hours": "72",
+        "rate": "106.25"
+      },
+      "emp-5a721c99c0-other": {
+        "hours": "75",
+        "rate": "110"
+      }
+    },
+    "world_id": "5a721c99c0e3ddd91b0397d5"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "B",
+    "ground_truth": "112.25",
+    "operands": [
+      "162",
+      "112"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-3cc7d819f8",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "What is the rate for emp-3cc7d819f8?",
+    "split": "test_id",
+    "task_id": "test_id-00036",
+    "template_id": "B-B-id",
+    "tolerance": "0",
+    "world": {
+      "emp-3cc7d819f8": {
+        "department": "synthetic",
+        "hours": "162",
+        "rate": "112.25"
+      },
+      "emp-3cc7d819f8-other": {
+        "hours": "165",
+        "rate": "116"
+      }
+    },
+    "world_id": "3cc7d819f8b584f6434cde7e"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "A",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "A",
+    "ground_truth": "28",
+    "operands": [
+      "28",
+      "19"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Which value is larger, 28 or 19? Return the value.",
+    "split": "test_id",
+    "task_id": "test_id-00050",
+    "template_id": "A-A-id",
+    "tolerance": "0",
+    "world": {
+      "emp-670565e8a4": {
+        "department": "synthetic",
+        "hours": "28",
+        "rate": "19"
+      },
+      "emp-670565e8a4-other": {
+        "hours": "31",
+        "rate": "23"
+      }
+    },
+    "world_id": "670565e8a458fe217cdfacef"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "D",
+    "ground_truth": "396",
+    "operands": [
+      "22",
+      "18"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-f41ec84892",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-f41ec84892",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "What is weekly pay for emp-f41ec84892 (hours times rate)?",
+    "split": "test_id",
+    "task_id": "test_id-00003",
+    "template_id": "D-D-id",
+    "tolerance": "0",
+    "world": {
+      "emp-f41ec84892": {
+        "department": "synthetic",
+        "hours": "22",
+        "rate": "18"
+      },
+      "emp-f41ec84892-other": {
+        "hours": "25",
+        "rate": "22"
+      }
+    },
+    "world_id": "f41ec8489238c11fc9269a1f"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 1,
+    "distractor_type": "similar_entity",
+    "domain": "synthetic_payroll",
+    "family_id": "E",
+    "ground_truth": "18065.25",
+    "operands": [
+      "93",
+      "194"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-e300b9f51e",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-e300b9f51e",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "What is weekly pay for emp-e300b9f51e (hours times rate)? Record emp-e300b9f51e-other is unrelated to this request.",
+    "split": "test_id",
+    "task_id": "test_id-00059",
+    "template_id": "E-D-id",
+    "tolerance": "0",
+    "world": {
+      "emp-e300b9f51e": {
+        "department": "synthetic",
+        "hours": "93",
+        "rate": "194.25"
+      },
+      "emp-e300b9f51e-other": {
+        "hours": "96",
+        "rate": "198"
+      }
+    },
+    "world_id": "e300b9f51e2d349ec0ff8cab"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "D",
+    "ground_truth": "12255.25",
+    "operands": [
+      "149",
+      "82"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-0c56175849",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-0c56175849",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "What is weekly pay for emp-0c56175849 (hours times rate)?",
+    "split": "test_id",
+    "task_id": "test_id-00078",
+    "template_id": "D-D-id",
+    "tolerance": "0",
+    "world": {
+      "emp-0c56175849": {
+        "department": "synthetic",
+        "hours": "149",
+        "rate": "82.25"
+      },
+      "emp-0c56175849-other": {
+        "hours": "152",
+        "rate": "86"
+      }
+    },
+    "world_id": "0c561758491b1d9bda8a8aa1"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "C",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "C",
+    "ground_truth": "980",
+    "operands": [
+      "35",
+      "28"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Compute 35 multiplied by 28.",
+    "split": "test_id",
+    "task_id": "test_id-00032",
+    "template_id": "C-C-id",
+    "tolerance": "0",
+    "world": {
+      "emp-f15ce953f1": {
+        "department": "synthetic",
+        "hours": "35",
+        "rate": "28"
+      },
+      "emp-f15ce953f1-other": {
+        "hours": "38",
+        "rate": "32"
+      }
+    },
+    "world_id": "f15ce953f1b25a2ad6dbff05"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "C",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "C",
+    "ground_truth": "22295.00",
+    "operands": [
+      "140",
+      "159.25"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Compute 140 multiplied by 159.25.",
+    "split": "test_id",
+    "task_id": "test_id-00057",
+    "template_id": "C-C-id",
+    "tolerance": "0",
+    "world": {
+      "emp-aaff2cdeb6": {
+        "department": "synthetic",
+        "hours": "140",
+        "rate": "159.25"
+      },
+      "emp-aaff2cdeb6-other": {
+        "hours": "143",
+        "rate": "163"
+      }
+    },
+    "world_id": "aaff2cdeb67da7fa5a978bf8"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 0,
+    "distractor_type": "similar_entity",
+    "domain": "synthetic_payroll",
+    "family_id": "E",
+    "ground_truth": "1232",
+    "operands": [
+      "22",
+      "56"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-c5d485ac51",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-c5d485ac51",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "What is weekly pay for emp-c5d485ac51 (hours times rate)? Record emp-c5d485ac51-other is unrelated to this request.",
+    "split": "test_id",
+    "task_id": "test_id-00054",
+    "template_id": "E-D-id",
+    "tolerance": "0",
+    "world": {
+      "emp-c5d485ac51": {
+        "department": "synthetic",
+        "hours": "22",
+        "rate": "56"
+      },
+      "emp-c5d485ac51-other": {
+        "hours": "25",
+        "rate": "60"
+      }
+    },
+    "world_id": "c5d485ac51ca095eeee008b3"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "B",
+    "ground_truth": "77.25",
+    "operands": [
+      "101",
+      "77"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-fefff56529",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "What is the rate for emp-fefff56529?",
+    "split": "test_id",
+    "task_id": "test_id-00006",
+    "template_id": "B-B-id",
+    "tolerance": "0",
+    "world": {
+      "emp-fefff56529": {
+        "department": "synthetic",
+        "hours": "101",
+        "rate": "77.25"
+      },
+      "emp-fefff56529-other": {
+        "hours": "104",
+        "rate": "81"
+      }
+    },
+    "world_id": "fefff5652977460b5001dd64"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "C",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "C",
+    "ground_truth": "1260",
+    "operands": [
+      "30",
+      "42"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Compute 30 multiplied by 42.",
+    "split": "test_id",
+    "task_id": "test_id-00052",
+    "template_id": "C-C-id",
+    "tolerance": "0",
+    "world": {
+      "emp-50289fc602": {
+        "department": "synthetic",
+        "hours": "30",
+        "rate": "42"
+      },
+      "emp-50289fc602-other": {
+        "hours": "33",
+        "rate": "46"
+      }
+    },
+    "world_id": "50289fc60285a353282cbe22"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "A",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "A",
+    "ground_truth": "54",
+    "operands": [
+      "37",
+      "54"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Which value is larger, 37 or 54? Return the value.",
+    "split": "test_id",
+    "task_id": "test_id-00010",
+    "template_id": "A-A-id",
+    "tolerance": "0",
+    "world": {
+      "emp-dbcbdde56f": {
+        "department": "synthetic",
+        "hours": "37",
+        "rate": "54"
+      },
+      "emp-dbcbdde56f-other": {
+        "hours": "40",
+        "rate": "58"
+      }
+    },
+    "world_id": "dbcbdde56f6d376e81a005b0"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "D",
+    "ground_truth": "1428",
+    "operands": [
+      "42",
+      "34"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-dc1fb17571",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-dc1fb17571",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "What is weekly pay for emp-dc1fb17571 (hours times rate)?",
+    "split": "test_id",
+    "task_id": "test_id-00053",
+    "template_id": "D-D-id",
+    "tolerance": "0",
+    "world": {
+      "emp-dc1fb17571": {
+        "department": "synthetic",
+        "hours": "42",
+        "rate": "34"
+      },
+      "emp-dc1fb17571-other": {
+        "hours": "45",
+        "rate": "38"
+      }
+    },
+    "world_id": "dc1fb17571b6a4960d75acea"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "C",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "C",
+    "ground_truth": "11660.00",
+    "operands": [
+      "176",
+      "66.25"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Compute 176 multiplied by 66.25.",
+    "split": "test_id",
+    "task_id": "test_id-00047",
+    "template_id": "C-C-id",
+    "tolerance": "0",
+    "world": {
+      "emp-a5d98dc941": {
+        "department": "synthetic",
+        "hours": "176",
+        "rate": "66.25"
+      },
+      "emp-a5d98dc941-other": {
+        "hours": "179",
+        "rate": "70"
+      }
+    },
+    "world_id": "a5d98dc9418f3c3b47344077"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 1,
+    "distractor_type": "similar_entity",
+    "domain": "synthetic_payroll",
+    "family_id": "E",
+    "ground_truth": "18430.75",
+    "operands": [
+      "107",
+      "172"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-0c92d7908a",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-0c92d7908a",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "What is weekly pay for emp-0c92d7908a (hours times rate)? Record emp-0c92d7908a-other is unrelated to this request.",
+    "split": "test_id",
+    "task_id": "test_id-00039",
+    "template_id": "E-D-id",
+    "tolerance": "0",
+    "world": {
+      "emp-0c92d7908a": {
+        "department": "synthetic",
+        "hours": "107",
+        "rate": "172.25"
+      },
+      "emp-0c92d7908a-other": {
+        "hours": "110",
+        "rate": "176"
+      }
+    },
+    "world_id": "0c92d7908a116826670228d5"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "D",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "D",
+    "ground_truth": "21505.50",
+    "operands": [
+      "118",
+      "182"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-8da35bf0bf",
+        "field": "hours"
+      },
+      {
+        "entity": "emp-8da35bf0bf",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 2,
+    "question": "What is weekly pay for emp-8da35bf0bf (hours times rate)?",
+    "split": "test_id",
+    "task_id": "test_id-00028",
+    "template_id": "D-D-id",
+    "tolerance": "0",
+    "world": {
+      "emp-8da35bf0bf": {
+        "department": "synthetic",
+        "hours": "118",
+        "rate": "182.25"
+      },
+      "emp-8da35bf0bf-other": {
+        "hours": "121",
+        "rate": "186"
+      }
+    },
+    "world_id": "8da35bf0bf21e0f63b580563"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "A",
+    "difficulty": 1,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "A",
+    "ground_truth": "178",
+    "operands": [
+      "178",
+      "87"
+    ],
+    "oracle_lookups": [],
+    "oracle_min_lookups": 0,
+    "question": "Which value is larger, 178 or 87? Return the value.",
+    "split": "test_id",
+    "task_id": "test_id-00075",
+    "template_id": "A-A-id",
+    "tolerance": "0",
+    "world": {
+      "emp-cc0d143614": {
+        "department": "synthetic",
+        "hours": "178",
+        "rate": "87.25"
+      },
+      "emp-cc0d143614-other": {
+        "hours": "181",
+        "rate": "91"
+      }
+    },
+    "world_id": "cc0d1436145fbf82fb424122"
+  },
+  {
+    "answer_type": "decimal",
+    "base_family": "B",
+    "difficulty": 0,
+    "distractor_type": null,
+    "domain": "synthetic_payroll",
+    "family_id": "B",
+    "ground_truth": "34",
+    "operands": [
+      "47",
+      "34"
+    ],
+    "oracle_lookups": [
+      {
+        "entity": "emp-573ea9d6de",
+        "field": "rate"
+      }
+    ],
+    "oracle_min_lookups": 1,
+    "question": "What is the rate for emp-573ea9d6de?",
+    "split": "test_id",
+    "task_id": "test_id-00011",
+    "template_id": "B-B-id",
+    "tolerance": "0",
+    "world": {
+      "emp-573ea9d6de": {
+        "department": "synthetic",
+        "hours": "47",
+        "rate": "34"
+      },
+      "emp-573ea9d6de-other": {
+        "hours": "50",
+        "rate": "38"
+      }
+    },
+    "world_id": "573ea9d6dead58e4db62c0c8"
+  }
+]
