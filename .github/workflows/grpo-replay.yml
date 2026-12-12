@@ -1,0 +1,84 @@
+name: GRPO CPU reproduction
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CUDA_VISIBLE_DEVICES: '-1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_OFFLINE: '1'
+      HF_DATASETS_OFFLINE: '1'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    steps:
+      - name: Read the selected public snapshot
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Set up CPython
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.13.2'
+          architecture: x64
+      - name: Replay 248 archived responses and verify the fixed-budget comparison
+        run: python research/replay_fixed_budget.py
+      - name: Install the CPU research environment
+        run: |
+          python -m venv "$RUNNER_TEMP/grpo"
+          source "$RUNNER_TEMP/grpo/bin/activate"
+          python -m pip install --retries 3 'torch==2.11.0+cpu' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --retries 3 'transformers==5.24.1' 'trl==1.19.0' \
+            'peft==0.22.0' 'accelerate==1.16.0' 'datasets==5.2.0' \
+            'tokenizers==0.23.3' 'huggingface-hub==2.5.0' 'safetensors==0.8.0' \
+            'numpy==2.5.5' 'Jinja2==3.1.6'
+          python -m pip check
+          python -m pip freeze
+          echo "$VIRTUAL_ENV/bin" >> "$GITHUB_PATH"
+      - name: Check the loss derivatives on a tiny random CPU model
+        run: |
+          python scripts/check_trl_loss_mask.py
+      - name: Fetch only the pinned tokenizer and verify SHA-256
+        if: ${{ !cancelled() }}
+        id: tokenizer
+        run: |
+          curl -fsSL --retry 3 --connect-timeout 15 --max-time 90 \
+            'https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer.json' \
+            -o "$RUNNER_TEMP/tokenizer.json"
+          echo "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539  $RUNNER_TEMP/tokenizer.json" | sha256sum --check
+      - name: Reconstruct the archived spans and test deliberate corruptions
+        if: ${{ !cancelled() && steps.tokenizer.outcome == 'success' }}
+        working-directory: research/alignment
+        run: |
+          python audit_alignment.py --repo ../.. --tokenizer "$RUNNER_TEMP/tokenizer.json" --check results.json
+          python check_controls.py --repo ../.. --tokenizer "$RUNNER_TEMP/tokenizer.json"
+      - name: Verify the TRL padding, shuffle and microbatch replay
+        if: ${{ !cancelled() && steps.tokenizer.outcome == 'success' }}
+        working-directory: research/alignment
+        run: |
+          python prospective_gate.py --repo ../.. --tokenizer "$RUNNER_TEMP/tokenizer.json" > "$RUNNER_TEMP/replay.json"
+          python - "$RUNNER_TEMP/replay.json" <<'PY'
+          import json, pathlib, sys
+          actual = json.loads(pathlib.Path(sys.argv[1]).read_bytes())
+          print(json.dumps(actual, indent=2))
+          if actual != json.loads(pathlib.Path("gate-results.json").read_bytes()):
+              raise SystemExit("The TRL replay differs from the archived CPU reference")
+          PY
+      - name: Record verified scope
+        run: |
+          {
+            echo "## Historical GRPO checks"
+            echo "Commit $GITHUB_SHA"
+            echo "Verified 248 archived draws including 8 controls, 800 training trajectories, 70,595 unpadded positions and 800 replayed CPU microbatches."
+            echo "The loss test used a random miniature model. No pretrained weights, GPU, optimizer updates or new evaluation scores."
+          } >> "$GITHUB_STEP_SUMMARY"

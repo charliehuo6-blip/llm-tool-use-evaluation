@@ -6,6 +6,8 @@ This is a consistency check within a recorded experiment. It does not establish 
 
 ## Reproduction
 
+For a [manual Linux CPU run](../../.github/workflows/grpo-replay.yml), open Actions, select **GRPO CPU reproduction** and run it on main. The job uses the archived records, downloads just the public Qwen tokenizer from the model repository and verifies its SHA-256. It also checks the [fixed-budget calculation](../temperature-study.md) and the [loss derivatives](../trl-loss-mask.md). The derivative check uses a tiny randomly initialized model. No pretrained weights or GPU are needed.
+
 The archive inputs are pinned to the [study snapshot](https://github.com/charliehuo6-blip/llm-tool-use-evaluation/tree/d1f8db48ed6e38b09093321f79f81b37390a590b) and the [tokenizer.json at the pinned model revision](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/blob/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/tokenizer.json). Preserve file bytes, including line endings. The script uses only the sixteen pinned JSON and JSONL files in `inputs.json` and the tokenizer. It checks Git blob IDs and the tokenizer's SHA-256. No model weights or network access are required.
 
 Use a checkout that includes this directory and the archived experiments. The original snapshot identifies the input data and predates these scripts. Use Python 3.11 or newer with `tokenizers==0.23.3`. The measured environment used Python 3.13.2.
