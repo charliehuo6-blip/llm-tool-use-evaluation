@@ -3,7 +3,9 @@
 The useful result of this project is an inspectable debugging chain, with explicit
 limits on what each measurement establishes. The work uses Qwen2.5-1.5B-Instruct,
 a shared SFT LoRA adapter and native TRL GRPO, on one 6 GB RTX 3060 Laptop.
-See the [technical walkthrough](technical-walkthrough.md) for the diagnostic chain.
+See the [technical walkthrough](technical-walkthrough.md) for the diagnostic chain
+and the [loss-mask test](trl-loss-mask.md) for a case where two masks produced
+the same loss but sent gradients to different tokens.
 
 ## The failure that a completed job concealed
 
