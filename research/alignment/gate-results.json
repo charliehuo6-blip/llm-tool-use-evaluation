@@ -1,0 +1,14 @@
+{
+  "results": {
+    "groups": 160,
+    "microbatches": 800,
+    "padding_positions": 9141,
+    "reordered_groups": 115,
+    "same_count_rejections": 440,
+    "valid_positions": 70595
+  },
+  "seed": 123,
+  "source": "d1f8db48ed6e38b09093321f79f81b37390a590b",
+  "torch": "2.11.0",
+  "trl": "1.19.0"
+}

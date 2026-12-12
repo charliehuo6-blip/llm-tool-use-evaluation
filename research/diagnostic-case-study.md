@@ -7,6 +7,10 @@ See the [technical walkthrough](technical-walkthrough.md) for the diagnostic cha
 and the [loss-mask test](trl-loss-mask.md) for a case where two masks produced
 the same loss but sent gradients to different tokens.
 
+I went back to the [800 recorded trajectories](alignment/README.md) to check
+where tool feedback begins and ends. In a separate analysis I [regrouped 240 answers from a fixed model](temperature-study.md)
+to see how the number of mixed groups changes with a fixed sampling budget.
+
 ## The failure that a completed job concealed
 
 The original four reward conditions each completed 20 optimizer steps. They passed

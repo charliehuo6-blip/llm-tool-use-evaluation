@@ -1,0 +1,18 @@
+{
+  "experiments/local-g8-v2/train-R1/rollouts.jsonl": "69a740a739a0b489b26d54f9d6f4f5b4bc628f91",
+  "experiments/local-g8-v2/train-R1/run_manifest.json": "66c2e3a7da53e72d91846ec62138f36f8150f8ae",
+  "experiments/local-g8-v2/train-R2/rollouts.jsonl": "b78155aeec2b410995228e4f130c51c0779ea71d",
+  "experiments/local-g8-v2/train-R2/run_manifest.json": "42a130879a5776de9d8e48bb381d178cd994b813",
+  "experiments/local-g8-v2/train-R3/rollouts.jsonl": "6595984ed96aa8b00c9ae47ba6d4988fe9b9782c",
+  "experiments/local-g8-v2/train-R3/run_manifest.json": "c5dfbae9a1a56d7e20bbb495bfa5726567dc49ac",
+  "experiments/local-g8-v2/train-R4/rollouts.jsonl": "4fe7ccc5b864f095bb202200cf79af5fac6dbe94",
+  "experiments/local-g8-v2/train-R4/run_manifest.json": "9dd12aaf0723f773035eb184e5b4ecd98caa8e75",
+  "experiments/local-pilot-v1/train-R1/rollouts.jsonl": "85171fc0335ff95df20569e5de425ac542159ecf",
+  "experiments/local-pilot-v1/train-R1/run_manifest.json": "3c2ee8e9447218aeebf3ef09861286e56a7cc8dd",
+  "experiments/local-pilot-v1/train-R2/rollouts.jsonl": "ba755e471cdeff6031bbdc69c9c0f14c6b743404",
+  "experiments/local-pilot-v1/train-R2/run_manifest.json": "9e6e9751560d4edb6f9edce40e0e3a677a7b5b49",
+  "experiments/local-pilot-v1/train-R3/rollouts.jsonl": "b69dfbfac90fbeec34cc39a6b65f965387eaf20f",
+  "experiments/local-pilot-v1/train-R3/run_manifest.json": "f4890029990a9ad8df0bb8bc3cdc0834ec4e5305",
+  "experiments/local-pilot-v1/train-R4/rollouts.jsonl": "a95281dd559de8f8fa9f077985fc404c3b37cb44",
+  "experiments/local-pilot-v1/train-R4/run_manifest.json": "cffa7d13d465319a90e9c24e9d7bae2aba7f5253"
+}
